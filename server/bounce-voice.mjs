@@ -68,6 +68,8 @@ async function localSpeak(text) {
 }
 // The page names the source it wants (?via=api|host); BOUNCE_SOURCES lists the ones this server offers (default: its BOUNCE_VOICE).
 const SOURCES = (E.BOUNCE_SOURCES || (MODE === 'local' ? 'host' : 'api')).split(',').map((x) => x.trim());
+// Why a source is off on this site, shown on the page: BOUNCE_OFF_<SOURCE>="reason" (e.g. BOUNCE_OFF_HOST="this server has no GPU").
+const OFF = Object.fromEntries(['api', 'host', 'device'].filter((k) => !SOURCES.includes(k) && E['BOUNCE_OFF_' + k.toUpperCase()]).map((k) => [k, E['BOUNCE_OFF_' + k.toUpperCase()]]));
 async function speak(text, via) {
   via = via || (MODE === 'local' ? 'host' : 'api');
   if (!SOURCES.includes(via)) { const e = new Error('source ' + via + ' not offered here'); e.code = 409; throw e; }
@@ -92,7 +94,7 @@ createServer(async (req, res) => { try {
     if (!text || text.length > MAX_CHARS) return send(400, { error: `text 1..${MAX_CHARS} characters` });
     try { return send(200, await speak(text, u.searchParams.get('via'))); } catch (e) { if (e.code === 409) return send(409, { error: e.message }); console.error(e.message); return send(502, { error: 'voice unavailable' }); }
   }
-  if (req.method === 'GET' && u.pathname === '/health') return send(200, { ok: true, voice: MODE, sources: SOURCES });
+  if (req.method === 'GET' && u.pathname === '/health') return send(200, { ok: true, voice: MODE, sources: SOURCES, off: OFF });
   if (req.method !== 'GET' || !PUBLIC.test(u.pathname)) return send(404, { error: 'not found' });
   const p = normalize(join(ROOT, u.pathname === '/' ? 'index.html' : u.pathname)); if (!p.startsWith(ROOT) || !existsSync(p)) return send(404, { error: 'not found' });
   res.writeHead(200, { 'content-type': TYPES[extname(p)] || 'application/octet-stream', 'content-length': statSync(p).size }); createReadStream(p).pipe(res);

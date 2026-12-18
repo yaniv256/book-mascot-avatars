@@ -28,7 +28,11 @@ async function playWithTimes(text, wavBuf, words) {
   setTimeout(() => a.play(), 120);
 }
 // enable the sources this server offers
-fetch('health').then((r) => r.json()).then((h) => { for (const s of h.sources || []) { const el = document.querySelector('input[name=via][value=' + s + ']'); if (el) { el.disabled = false; const n = el.parentElement.querySelector('.soon'); if (n) n.remove(); } } }).catch(() => {});
+// the server says which sources it offers, and why any is off (its config: BOUNCE_SOURCES, BOUNCE_OFF_<SOURCE>)
+fetch('health').then((r) => r.json()).then((h) => {
+  for (const s of h.sources || []) { const el = document.querySelector('input[name=via][value=' + s + ']'); if (el) { el.disabled = false; const n = el.parentElement.querySelector('.soon'); if (n) n.remove(); } }
+  for (const [s, why] of Object.entries(h.off || {})) { const el = document.querySelector('input[name=via][value=' + s + ']'), n = el && el.parentElement.querySelector('.soon i'); if (n) n.textContent = 'Turned off on this site by its host: ' + why + '.'; }
+}).catch(() => {});
 const via = () => (document.querySelector('input[name=via]:checked') || {}).value || 'api';
 async function deviceReady() {
   if (device) return;
