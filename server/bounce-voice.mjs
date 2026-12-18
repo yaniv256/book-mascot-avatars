@@ -36,9 +36,20 @@ async function hostedSpeech(text) {
   if (!r.ok) throw new Error('deepinfra speech: ' + r.status + ' ' + (await r.text()).slice(0, 200));
   return Buffer.from(await r.arrayBuffer());
 }
+// Babel3 API secret (b3sk_..., shape per Babel3's plan 2026-12-18-001, names not frozen yet): exchanged for a short-lived scoped
+// voice-api token, reused until 30 s before it expires. Kept in this one function so the exchange can change without touching the rest.
+let tok = null;
+async function babel3Token() {
+  if (tok && Date.now() < tok.until) return tok;
+  const r = await fetch((E.B3_API_URL || 'https://babel3.com') + '/api/v1/token', { method: 'POST', headers: { authorization: 'Bearer ' + need('B3_API_SECRET'), 'content-type': 'application/json' }, body: JSON.stringify({ scope: 'voice:alignments' }) });
+  const d = await r.json().catch(() => ({})); if (!r.ok || !d.token) throw new Error('babel3 token: ' + r.status + ' ' + (d.error || ''));
+  tok = { token: d.token, url: E.B3_VOICE_API_URL || d.voice_api_url || 'https://voice-api.babel3.com', until: new Date(d.expires_at).getTime() - 30000 };
+  return tok;
+}
 async function babel3Align(wav, text) {
+  const t = await babel3Token();
   const fd = new FormData(); fd.append('model', 'forced-aligner'); fd.append('text', text); fd.append('file', new Blob([wav], { type: 'audio/wav' }), 'speech.wav');
-  const r = await fetch((E.B3_VOICE_API_URL || 'https://voice-api.babel3.com') + '/v1/audio/alignments', { method: 'POST', headers: { authorization: 'Bearer ' + need('B3_VOICE_API_TOKEN') }, body: fd });
+  const r = await fetch(t.url + '/v1/audio/alignments', { method: 'POST', headers: { authorization: 'Bearer ' + t.token }, body: fd });
   const d = await r.json(); if (!r.ok) throw new Error('babel3 align: ' + r.status + ' ' + JSON.stringify(d).slice(0, 200));
   // seconds -> ms, the shape frame.html reads: {text, startMs, endMs, phonemes: [{p, startMs, endMs}]}
   const ms = (s) => Math.round(s * 1000);
