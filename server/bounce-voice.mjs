@@ -25,17 +25,17 @@ async function deepinfraVoiceId() {
   const cache = join(ROOT, 'server', '.voice-id'); if (existsSync(cache)) return readFileSync(cache, 'utf8').trim();
   const auth = { authorization: 'Bearer ' + need('DEEPINFRA_API_KEY') }, NAME = 'bounce-avatar-voice';
   // reuse the voice if this account already registered it (a restart without the cache must not register a second copy)
-  const known = await fetch('https://api.deepinfra.com/v1/voices', { headers: auth }).then((r) => r.ok ? r.json() : {}).catch(() => ({}));
+  const known = await fetch((E.DEEPINFRA_URL || 'https://api.deepinfra.com') + '/v1/voices', { headers: auth }).then((r) => r.ok ? r.json() : {}).catch(() => ({}));
   const hit = (known.voices || []).find((v) => v.name === NAME); if (hit && hit.voice_id) { writeFileSync(cache, hit.voice_id); return hit.voice_id; }
   const fd = new FormData(); fd.append('files', new Blob([readFileSync(join(ROOT, 'voice.wav'))], { type: 'audio/wav' }), 'voice.wav');   // field is 'files' (422 with 'audio')
   fd.append('name', NAME); fd.append('description', "Bounce (Dan McCreary's mascot), from the bounce-avatar repo");
-  const r = await fetch('https://api.deepinfra.com/v1/voices/add', { method: 'POST', headers: { authorization: 'Bearer ' + need('DEEPINFRA_API_KEY') }, body: fd });
+  const r = await fetch((E.DEEPINFRA_URL || 'https://api.deepinfra.com') + '/v1/voices/add', { method: 'POST', headers: { authorization: 'Bearer ' + need('DEEPINFRA_API_KEY') }, body: fd });
   const d = await r.json(); if (!r.ok || !d.voice_id) throw new Error('deepinfra voice add: ' + r.status + ' ' + JSON.stringify(d).slice(0, 200));
   writeFileSync(cache, d.voice_id); return d.voice_id;
 }
 async function hostedSpeech(text) {
   const voice = await deepinfraVoiceId();
-  const r = await fetch('https://api.deepinfra.com/v1/openai/audio/speech', { method: 'POST', headers: { authorization: 'Bearer ' + need('DEEPINFRA_API_KEY'), 'content-type': 'application/json' },
+  const r = await fetch((E.DEEPINFRA_URL || 'https://api.deepinfra.com') + '/v1/openai/audio/speech', { method: 'POST', headers: { authorization: 'Bearer ' + need('DEEPINFRA_API_KEY'), 'content-type': 'application/json' },
     body: JSON.stringify({ model: 'ResembleAI/chatterbox-turbo', input: text, voice, response_format: 'wav' }) });
   if (!r.ok) throw new Error('deepinfra speech: ' + r.status + ' ' + (await r.text()).slice(0, 200));
   return Buffer.from(await r.arrayBuffer());

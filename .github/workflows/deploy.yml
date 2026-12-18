@@ -26,6 +26,8 @@ jobs:
           cp /tmp/manifest.keep manifest.json
       - name: page and server scripts parse
         run: node --check host.js && node --check device.js && node --check server/bounce-voice.mjs
+      - name: the voice server recovers when the voice API forgets its token, and uses the reported cost
+        run: node tests/align-retry.mjs
   deploy:
     needs: check
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
