@@ -1,5 +1,5 @@
 # On every push to main: check the page, check that src/ rebuilds the committed frame byte for byte, then publish the site
-# to https://oncejs.org/bounce/ . The deploy key can only receive a tarball into that one folder (a forced command on the server).
+# to https://realtimevoice.dev/bounce/ . The deploy key can only receive a tarball into that one folder (a forced command on the server).
 name: check and deploy
 on:
   push:
@@ -34,11 +34,11 @@ jobs:
       - uses: actions/checkout@v4
       - name: pack the site
         run: tar -czf site.tgz index.html host.html host.js device.js frame.html manifest.json rules.js voice.wav assets LICENSE-ART LICENSE-CODE vendor device
-      - name: publish to oncejs.org/bounce
+      - name: publish to realtimevoice.dev/bounce
         env:
           KEY: ${{ secrets.ONCEJS_DEPLOY_KEY }}
           KNOWN: ${{ secrets.ONCEJS_KNOWN_HOSTS }}
         run: |
           mkdir -p ~/.ssh && printf '%s\n' "$KEY" > ~/.ssh/deploy && chmod 600 ~/.ssh/deploy && printf '%s\n' "$KNOWN" > ~/.ssh/known_hosts
           ssh -i ~/.ssh/deploy bounce-deploy@oncejs.org < site.tgz
-          curl -fsS https://oncejs.org/bounce/frame.html | cmp - frame.html && echo "live frame matches this commit"
+          curl -fsS https://realtimevoice.dev/bounce/frame.html | cmp - frame.html && echo "live frame matches this commit"
