@@ -54,12 +54,21 @@ The live page (`index.html`) offers three sources for his speech and its lip-syn
 - **This device** (`device.js`): both run in the visitor's browser, nothing leaves it. Chatterbox Turbo as ONNX on WebGPU (about
   500 MB, downloaded once) and a wasm forced aligner, from Babel3's open-source browser code (`vendor/babel3/`, Apache-2.0, unmodified).
   Needs Chrome or Edge with WebGPU; the first sentence is slow.
-- **Our host** (planned): speech and times from a speech server we run ourselves (`BOUNCE_VOICE=local`), no outside services.
+- **Our host**: speech and times from a GPU speech server you run yourself (`BOUNCE_VOICE=local`, `BOUNCE_LOCAL_URL`; it answers
+  `POST /speak {text}` with the wav and word/phoneme times), no outside services. Works today on a GPU machine (tested 12-18: a sentence
+  in ~1-2 s, every word aligned); not offered on the public page, whose server has no GPU.
+
+Each server says which sources it offers (`BOUNCE_SOURCES=api,host`) and why one is off (`BOUNCE_OFF_HOST=...`): the page asks
+`GET health` and switches the choices on or explains them. On the API source the page reports each generation's cost in cents
+(speech at DeepInfra's list price per character; lip sync is the charge Babel3's alignment API reports for that job).
 
 To run the server yourself:
 
     cp server/.env.example server/.env    # fill it in; never commit it
-    node server/bounce-voice.mjs          # serves the page and POST /speak on 127.0.0.1:8787
+    node server/bounce-voice.mjs          # serves the page and POST /speak?via=api|host on 127.0.0.1:8787
+
+To show a local server to yourself from anywhere through a Babel3 agent: start that agent's daemon with
+`b3 start --app-port 8787` and open `https://hey-code.ai/app/a/<agent>/index.html` while logged in (only the owner gets in).
 
 With no voice at all, the page moves his mouth to made-up times, silently. `rules.js` lets a visitor edit the word-to-gesture
 rules (`src/art/keys/library.json`, without the drawings) and try them live.
