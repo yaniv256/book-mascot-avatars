@@ -1,0 +1,44 @@
+# On every push to main: check the page, check that src/ rebuilds the committed frame byte for byte, then publish the site
+# to https://oncejs.org/bounce/ . The deploy key can only receive a tarball into that one folder (a forced command on the server).
+name: check and deploy
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: the frame has no generator damage and its scripts parse
+        run: node tests/check-frame.cjs frame.html
+      - name: src/ rebuilds the committed frame exactly
+        run: |
+          cp frame.html /tmp/frame.committed && cp manifest.json /tmp/manifest.keep
+          v=$(python3 -c "import json;print(json.load(open('manifest.json'))['version'])")
+          python3 src/build.py "$v" >/dev/null
+          cmp frame.html /tmp/frame.committed && echo "rebuild identical ($v)"
+          cp /tmp/manifest.keep manifest.json
+      - name: page and server scripts parse
+        run: node --check host.js && node --check device.js && node --check server/bounce-voice.mjs
+  deploy:
+    needs: check
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: pack the site
+        run: tar -czf site.tgz index.html host.html host.js device.js frame.html manifest.json voice.wav assets LICENSE-ART LICENSE-CODE vendor device
+      - name: publish to oncejs.org/bounce
+        env:
+          KEY: ${{ secrets.ONCEJS_DEPLOY_KEY }}
+          KNOWN: ${{ secrets.ONCEJS_KNOWN_HOSTS }}
+        run: |
+          mkdir -p ~/.ssh && printf '%s\n' "$KEY" > ~/.ssh/deploy && chmod 600 ~/.ssh/deploy && printf '%s\n' "$KNOWN" > ~/.ssh/known_hosts
+          ssh -i ~/.ssh/deploy bounce-deploy@oncejs.org < site.tgz
+          curl -fsS https://oncejs.org/bounce/frame.html | cmp - frame.html && echo "live frame matches this commit"

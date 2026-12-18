@@ -11,11 +11,13 @@ button{font:inherit;padding:8px 14px;border:0;border-radius:8px;background:#e845
 and some words bring a gesture ("hmm", "whoa", "great", "over there").</p>
 <iframe id="b" src="frame.html" sandbox="allow-scripts" title="Bounce"></iframe>
 <div class="row"><input id="t" value="Hmm, let me think. Whoa, that's great!" aria-label="Sentence"><button id="go">Speak</button></div>
+<p><button id="dev" style="background:#555">Give him a voice on this device</button> <small>Experimental, not yet working end to end. Downloads about 480 MB once (the voice model), then runs in your browser with no server. Needs a recent Chrome or Edge with WebGPU.</small></p>
 <p id="log"></p>
-<p><small>This page has no voice yet: the times are made up, so you see the speech without hearing it.</small></p>
+<p><small>Until you give him a voice, the times are made up, so you see the speech without hearing it.</small></p>
 <p><small>Character and drawing: <b>Dan McCreary</b> (<a href="https://github.com/dmccreary/book-mascots">book mascots</a>),
 CC BY-NC-SA 4.0. This avatar's artwork is a derivative under the same licence (<a href="LICENSE-ART">LICENSE-ART</a>);
 its code is Apache-2.0 (<a href="LICENSE-CODE">LICENSE-CODE</a>). Source: <a href="https://github.com/yaniv256/bounce-avatar">github.com/yaniv256/bounce-avatar</a>.
-Made with <a href="https://oncejs.org/">Once.js</a>.</small></p>
+Made with <a href="https://oncejs.org/">Once.js</a>. On-device voice and aligner: Babel3's open-source browser engines (Apache-2.0).</small></p>
+<script src="device.js"></script>
 <script src="host.js"></script>
 </body></html>
