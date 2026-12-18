@@ -1,0 +1,80 @@
+// bounce-voice.mjs: Bounce's voice for a plain web page. POST /speak {text} -> {wav (base64), sampleRate, words: [{text, startMs, endMs, phonemes}]}
+// The page plays the wav and sends the words to frame.html as its timeline (see ../host.html). Node 20+, no dependencies.
+//
+// Two ways to make the speech, chosen by BOUNCE_VOICE in .env (see .env.example):
+//   hosted  speech from DeepInfra (Chatterbox Turbo, cloned from ../voice.wav once, the voice id cached in .voice-id),
+//           word and phoneme times from the Babel3 voice API's aligner (/v1/audio/alignments).
+//   local   a speech server on this machine that answers both at once (once.js service/bounce_voice_server.py: Chatterbox Turbo
+//           on a GPU + the forced aligner), at BOUNCE_LOCAL_URL.
+// A third way, on the visitor's own device (Chatterbox Turbo ONNX + a wasm aligner in the browser), needs no server: see README.
+//
+//   node server/bounce-voice.mjs            serves the repo's page and /speak on BOUNCE_PORT (default 8787)
+import { createServer } from 'node:http';
+import { readFileSync, writeFileSync, existsSync, createReadStream, statSync } from 'node:fs';
+import { join, extname, dirname, normalize } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
+function loadEnv(p) { if (!existsSync(p)) return; for (const l of readFileSync(p, 'utf8').split('\n')) { const m = /^\s*([A-Z0-9_]+)\s*=\s*(.*)\s*$/.exec(l); if (m && !(m[1] in process.env)) process.env[m[1]] = m[2].replace(/^["']|["']$/g, ''); } }
+loadEnv(join(ROOT, 'server', '.env'));
+const E = process.env, MODE = E.BOUNCE_VOICE || 'hosted', PORT = Number(E.BOUNCE_PORT || 8787), MAX_CHARS = Number(E.BOUNCE_MAX_CHARS || 400);
+const need = (k) => { if (!E[k]) throw new Error(`${k} is not set (server/.env)`); return E[k]; };
+
+// ---- hosted: DeepInfra speech + Babel3 alignment
+async function deepinfraVoiceId() {
+  const cache = join(ROOT, 'server', '.voice-id'); if (existsSync(cache)) return readFileSync(cache, 'utf8').trim();
+  const fd = new FormData(); fd.append('audio', new Blob([readFileSync(join(ROOT, 'voice.wav'))], { type: 'audio/wav' }), 'voice.wav');
+  fd.append('name', 'bounce'); fd.append('description', "Bounce (Dan McCreary's mascot), from the bounce-avatar repo");
+  const r = await fetch('https://api.deepinfra.com/v1/voices/add', { method: 'POST', headers: { authorization: 'Bearer ' + need('DEEPINFRA_API_KEY') }, body: fd });
+  const d = await r.json(); if (!r.ok || !d.voice_id) throw new Error('deepinfra voice add: ' + r.status + ' ' + JSON.stringify(d).slice(0, 200));
+  writeFileSync(cache, d.voice_id); return d.voice_id;
+}
+async function hostedSpeech(text) {
+  const voice = await deepinfraVoiceId();
+  const r = await fetch('https://api.deepinfra.com/v1/openai/audio/speech', { method: 'POST', headers: { authorization: 'Bearer ' + need('DEEPINFRA_API_KEY'), 'content-type': 'application/json' },
+    body: JSON.stringify({ model: 'ResembleAI/chatterbox-turbo', input: text, voice, response_format: 'wav' }) });
+  if (!r.ok) throw new Error('deepinfra speech: ' + r.status + ' ' + (await r.text()).slice(0, 200));
+  return Buffer.from(await r.arrayBuffer());
+}
+async function babel3Align(wav, text) {
+  const fd = new FormData(); fd.append('model', 'forced-aligner'); fd.append('text', text); fd.append('file', new Blob([wav], { type: 'audio/wav' }), 'speech.wav');
+  const r = await fetch((E.B3_VOICE_API_URL || 'https://voice-api.babel3.com') + '/v1/audio/alignments', { method: 'POST', headers: { authorization: 'Bearer ' + need('B3_VOICE_API_TOKEN') }, body: fd });
+  const d = await r.json(); if (!r.ok) throw new Error('babel3 align: ' + r.status + ' ' + JSON.stringify(d).slice(0, 200));
+  // seconds -> ms, the shape frame.html reads: {text, startMs, endMs, phonemes: [{p, startMs, endMs}]}
+  const ms = (s) => Math.round(s * 1000);
+  return (d.words || []).map((w) => ({ text: w.word ?? w.text, startMs: ms(w.start), endMs: ms(w.end),
+    phonemes: (w.phonemes || []).map((p) => ({ p: p.p ?? p.phoneme, startMs: ms(p.start), endMs: ms(p.end) })) }));
+}
+// ---- local: one call does both
+async function localSpeak(text) {
+  const r = await fetch((E.BOUNCE_LOCAL_URL || 'http://127.0.0.1:18790') + '/speak', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ text }) });
+  const d = await r.json(); if (!r.ok || d.error) throw new Error('local voice: ' + (d.error || r.status));
+  return { wav: d.wav, sampleRate: d.sampleRate, words: d.words };
+}
+async function speak(text) {
+  if (MODE === 'local') return localSpeak(text);
+  if (MODE !== 'hosted') throw new Error('BOUNCE_VOICE must be hosted or local');
+  const wav = await hostedSpeech(text); const words = await babel3Align(wav, text);
+  return { wav: wav.toString('base64'), sampleRate: wav.readUInt32LE(24), words };
+}
+
+// ---- HTTP: the repo's files + /speak (rate-limited per IP: a public page must not be a free speech API)
+const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.mjs': 'text/javascript', '.json': 'application/json', '.wav': 'audio/wav', '.svg': 'image/svg+xml', '.md': 'text/plain' };
+const PUBLIC = /^\/(index\.html|host\.html|frame\.html|manifest\.json|assets\/[\w.-]+\.wav|LICENSE-(ART|CODE))?$/;
+const hits = new Map(), PER_MIN = Number(E.BOUNCE_PER_MINUTE || 6);
+createServer(async (req, res) => { try {
+  const send = (c, o) => { res.writeHead(c, { 'content-type': 'application/json' }); res.end(JSON.stringify(o)); };
+  let u; try { u = new URL(req.url, 'http://x'); } catch { return send(400, { error: 'bad url' }); }   // a request for '//' crashed the first version
+  if (req.method === 'POST' && u.pathname === '/speak') {
+    const ip = req.headers['x-forwarded-for']?.split(',')[0].trim() || req.socket.remoteAddress, now = Date.now();
+    const h = (hits.get(ip) || []).filter((t) => now - t < 60000); if (h.length >= PER_MIN) return send(429, { error: 'too many requests' }); h.push(now); hits.set(ip, h);
+    let body = ''; for await (const c of req) { body += c; if (body.length > 4096) return send(413, { error: 'too long' }); }
+    let text = ''; try { text = String(JSON.parse(body).text || '').trim(); } catch { return send(400, { error: 'bad json' }); }
+    if (!text || text.length > MAX_CHARS) return send(400, { error: `text 1..${MAX_CHARS} characters` });
+    try { return send(200, await speak(text)); } catch (e) { console.error(e.message); return send(502, { error: 'voice unavailable' }); }
+  }
+  if (req.method === 'GET' && u.pathname === '/health') return send(200, { ok: true, voice: MODE });
+  if (req.method !== 'GET' || !PUBLIC.test(u.pathname)) return send(404, { error: 'not found' });
+  const p = normalize(join(ROOT, u.pathname === '/' ? 'host.html' : u.pathname)); if (!p.startsWith(ROOT) || !existsSync(p)) return send(404, { error: 'not found' });
+  res.writeHead(200, { 'content-type': TYPES[extname(p)] || 'application/octet-stream', 'content-length': statSync(p).size }); createReadStream(p).pipe(res);
+} catch (e) { console.error(e.message); if (!res.headersSent) { res.writeHead(500); res.end(); } } }).listen(PORT, E.BOUNCE_HOST || '127.0.0.1', () => console.log(`bounce-voice (${MODE}) on ${E.BOUNCE_HOST || '127.0.0.1'}:${PORT}`));

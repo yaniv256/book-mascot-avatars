@@ -40,6 +40,21 @@ hand-written code, then move the player into its own Apache-2.0 repo that this o
 
 To use him elsewhere, load `frame.html` in an iframe and post it the same messages: `PROTOCOL.md` lists them, and `host.html` is a working plain page that drives him with no server and no Babel3.
 
+## Giving him a voice
+
+`host.html` alone moves his mouth to made-up times, silently. With `server/bounce-voice.mjs` behind it (Node 20+, no dependencies),
+Speak gets real speech in his voice and its measured word and phoneme times:
+
+    cp server/.env.example server/.env    # fill it in; never commit it
+    node server/bounce-voice.mjs          # serves this folder and POST /speak on 127.0.0.1:8787
+
+Two ways to make the speech, set by `BOUNCE_VOICE`:
+- `hosted`: speech from DeepInfra (Chatterbox Turbo, his voice cloned from `voice.wav`), times from the Babel3 voice API's aligner.
+  Needs a DeepInfra key and a Babel3 API secret; Babel3's API secrets are not released yet.
+- `local`: a speech server on your own GPU that returns both (Chatterbox Turbo + a forced aligner).
+A third way, planned: both on the visitor's own device (Chatterbox Turbo ONNX and a wasm aligner in the browser, as Babel3's
+open-source page does), with no server at all.
+
 ## Credit and licence
 
 Two licences, for two kinds of content:
