@@ -16,7 +16,9 @@ async function speakReal(text, via) {
   const t0 = performance.now() + 120, words = d.words || [];
   const pieces = words.map((w) => ({ text: w.text, kind: 'word', startMs: t0 + w.startMs, endMs: t0 + w.endMs, phonemes: (w.phonemes || []).map((p) => ({ p: p.p, startMs: t0 + p.startMs, endMs: t0 + p.endMs })) }));
   send({ b3plugin: 'timeline', value: { segments: [{ text, startMs: t0, endMs: t0 + a.duration * 1000, pieces }] } });
-  setTimeout(() => a.play(), 120); log('speaking with his voice (' + words.length + ' words aligned)');
+  setTimeout(() => a.play(), 120);
+  const c = d.cost, fmt = (x) => (x < 0.001 ? x.toExponential(1) : String(x)) + '¢';
+  log('speaking with his voice (' + words.length + ' words aligned)' + (c ? '. Estimated cost: ' + fmt(c.total_cents) + ' (speech ' + fmt(c.speech_cents) + ' for ' + c.chars + ' characters, lip sync ' + fmt(c.align_cents) + ' for ' + c.audio_seconds + ' s of audio)' : ''));
 }
 let device = false;
 async function playWithTimes(text, wavBuf, words) {

@@ -70,12 +70,23 @@ async function localSpeak(text) {
 const SOURCES = (E.BOUNCE_SOURCES || (MODE === 'local' ? 'host' : 'api')).split(',').map((x) => x.trim());
 // Why a source is off on this site, shown on the page: BOUNCE_OFF_<SOURCE>="reason" (e.g. BOUNCE_OFF_HOST="this server has no GPU").
 const OFF = Object.fromEntries(['api', 'host', 'device'].filter((k) => !SOURCES.includes(k) && E['BOUNCE_OFF_' + k.toUpperCase()]).map((k) => [k, E['BOUNCE_OFF_' + k.toUpperCase()]]));
+// What one API generation cost, in US cents, from the published prices (computed, not read back from a bill):
+// speech: DeepInfra Chatterbox Turbo, $1 per million characters (DEEPINFRA_USD_PER_CHAR to override);
+// alignment: Babel3's price for the forced aligner, 1.2 CPU-s per audio minute at $0.0752/h for 2 vCPUs x3, plus Babel3's 10% markup
+// (b3-common voice_api_prices.rs + provider_tokens.rs; B3_ALIGN_USD_PER_SECOND to override).
+function cost(text, seconds) {
+  const speechUsd = text.length * Number(E.DEEPINFRA_USD_PER_CHAR || 1e-6);
+  const alignUsd = seconds * Number(E.B3_ALIGN_USD_PER_SECOND || (1.2 / 60) * (0.0752 / 3600 / 2) * 3 * 1.1);
+  const c = (usd) => Number((usd * 100).toPrecision(3));
+  return { speech_cents: c(speechUsd), align_cents: c(alignUsd), total_cents: c(speechUsd + alignUsd), chars: text.length, audio_seconds: Number(seconds.toFixed(2)) };
+}
 async function speak(text, via) {
   via = via || (MODE === 'local' ? 'host' : 'api');
   if (!SOURCES.includes(via)) { const e = new Error('source ' + via + ' not offered here'); e.code = 409; throw e; }
   if (via === 'host') return localSpeak(text);
     const wav = await hostedSpeech(text); const words = await babel3Align(wav, text);
-  return { wav: wav.toString('base64'), sampleRate: wav.readUInt32LE(24), words };
+  const seconds = (wav.length - 44) / (wav.readUInt32LE(28) || 48000);   // PCM bytes / byte rate
+  return { wav: wav.toString('base64'), sampleRate: wav.readUInt32LE(24), words, cost: cost(text, seconds) };
 }
 
 // ---- HTTP: the repo's files + /speak (rate-limited per IP: a public page must not be a free speech API)
