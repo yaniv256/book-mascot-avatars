@@ -33,3 +33,5 @@ Two licences, for two kinds of content:
 - **The code** (the player, timing, motion and protocol logic in `frame.html`) is **Apache-2.0** (`LICENSE-CODE`), free for any use including commercial. It is not covered by the artwork's non-commercial terms.
 
 Character and drawing: **Dan McCreary**.
+
+Dan McCreary also holds an additional permission for his textbooks and promotional material, including where ads are shown: see `GRANT-dmccreary.md`.
