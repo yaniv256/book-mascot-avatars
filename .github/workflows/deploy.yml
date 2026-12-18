@@ -33,7 +33,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: pack the site
-        run: tar -czf site.tgz index.html host.html host.js device.js frame.html manifest.json voice.wav assets LICENSE-ART LICENSE-CODE vendor device
+        run: tar -czf site.tgz index.html host.html host.js device.js frame.html manifest.json rules.js voice.wav assets LICENSE-ART LICENSE-CODE vendor device
       - name: publish to oncejs.org/bounce
         env:
           KEY: ${{ secrets.ONCEJS_DEPLOY_KEY }}

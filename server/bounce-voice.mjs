@@ -71,7 +71,7 @@ async function speak(text) {
 
 // ---- HTTP: the repo's files + /speak (rate-limited per IP: a public page must not be a free speech API)
 const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.mjs': 'text/javascript', '.json': 'application/json', '.wav': 'audio/wav', '.svg': 'image/svg+xml', '.md': 'text/plain' };
-const PUBLIC = /^\/(index\.html|host\.js|device\.js|host\.html|frame\.html|manifest\.json|voice\.wav|assets\/[\w.-]+\.wav|LICENSE-(ART|CODE)|vendor\/babel3\/[\w.-]+\.js|device\/api\/avatars\/library\.json|device\/api\/avatars\/bounce\/[0-9a-f]{64}\.json)?$/;
+const PUBLIC = /^\/(index\.html|host\.js|rules\.js|device\.js|host\.html|frame\.html|manifest\.json|voice\.wav|assets\/[\w.-]+\.wav|LICENSE-(ART|CODE)|vendor\/babel3\/[\w.-]+\.js|device\/api\/avatars\/library\.json|device\/api\/avatars\/bounce\/[0-9a-f]{64}\.json)?$/;
 const hits = new Map(), PER_MIN = Number(E.BOUNCE_PER_MINUTE || 6);
 createServer(async (req, res) => { try {
   const send = (c, o) => { res.writeHead(c, { 'content-type': 'application/json' }); res.end(JSON.stringify(o)); };

@@ -5,6 +5,7 @@ body{font:16px/1.45 system-ui,sans-serif;margin:0 auto;padding:16px;max-width:56
 h1{font-size:1.4em;margin:.2em 0}iframe{width:100%;aspect-ratio:1.4;border:0;display:block;background:#fff;border-radius:12px}
 .row{display:flex;gap:8px;margin:10px 0}input{flex:1;font:inherit;padding:8px;border:1px solid #ccc;border-radius:8px}
 button{font:inherit;padding:8px 14px;border:0;border-radius:8px;background:#e8452c;color:#fff}small,#log{color:#666}
+textarea{width:100%;box-sizing:border-box;font:13px/1.4 ui-monospace,monospace;padding:8px;border:1px solid #ccc;border-radius:8px}code{background:#f1ece2;padding:0 3px}summary{cursor:pointer;margin:8px 0}
 </style></head><body>
 <h1>Bounce</h1>
 <p>A cartoon drawn live in your browser, not a video. Type a sentence and press Speak: his mouth takes a drawn shape for each sound,
@@ -13,6 +14,15 @@ and some words bring a gesture ("hmm", "whoa", "great", "over there").</p>
 <div class="row"><input id="t" value="Hmm, let me think. Whoa, that's great!" aria-label="Sentence"><button id="go">Speak</button></div>
 <p><button id="dev" style="background:#555">Give him a voice on this device</button> <small>Experimental, not yet working end to end. Downloads about 480 MB once (the voice model), then runs in your browser with no server. Needs a recent Chrome or Edge with WebGPU.</small></p>
 <p id="log"></p>
+<details id="rules" open><summary><b>Edit how he responds to words</b></summary>
+<p><small>This is his rule file (<a href="https://github.com/yaniv256/bounce-avatar/blob/main/src/art/keys/library.json">src/art/keys/library.json</a>, without the drawings).
+Each rule: <code>words</code> that trigger it (whole words, separated by <code>|</code>), <code>in</code>/<code>hold</code>/<code>out</code> in ms, and the drawn pose to use:
+<code>name</code>, or <code>like</code> to reuse a pose under a new name. Drawn poses: <span id="poses">think, delight, thumbsup</span>. Edit, press Apply, then Speak.
+Your edits stay in this browser; share them with the link button.</small></p>
+<textarea id="lib" spellcheck="false" rows="14" aria-label="Rule file"></textarea>
+<div class="row"><button id="apply">Apply</button><button id="reset" style="background:#777">Reset</button><button id="share" style="background:#555">Copy link</button></div>
+<p id="libmsg"><small></small></p></details>
+
 <p><small>Until you give him a voice, the times are made up, so you see the speech without hearing it.</small></p>
 <p><small>Character and drawing: <b>Dan McCreary</b> (<a href="https://github.com/dmccreary/book-mascots">book mascots</a>),
 CC BY-NC-SA 4.0. This avatar's artwork is a derivative under the same licence (<a href="LICENSE-ART">LICENSE-ART</a>);
@@ -20,4 +30,5 @@ its code is Apache-2.0 (<a href="LICENSE-CODE">LICENSE-CODE</a>). Source: <a hre
 Made with <a href="https://oncejs.org/">Once.js</a>. On-device voice and aligner: Babel3's open-source browser engines (Apache-2.0).</small></p>
 <script src="device.js"></script>
 <script src="host.js"></script>
+<script src="rules.js"></script>
 </body></html>
