@@ -1,7 +1,7 @@
 {
  "id": "bounce",
- "name": "Bounce 0.18.3",
- "version": "0.18.3",
+ "name": "Bounce 0.18.5",
+ "version": "0.18.5",
  "entry": "frame.html",
  "sandbox": "allow-scripts",
  "needs": [
@@ -19,7 +19,7 @@
  "credit": "Character and drawing: Dan McCreary, github.com/dmccreary/book-mascots, CC BY-NC-SA 4.0. Vector tracing and mouth keys: this avatar's maker; same licence.",
  "license": "CC-BY-NC-SA-4.0 (artwork: shapes, voice sample, sounds) AND Apache-2.0 (code)",
  "sha256": {
-  "frame.html": "5aa85ffc07664dbaba546b8209a450099f8874092e7fcc8ac79f23573cae65ad",
+  "frame.html": "b4c040cfdf4d453456741d06a295f8d35acdba044d1ffda0a77cac0e5e17ce26",
   "voice.wav": "d18844d012f7d4d3e584616f46d221dbb90ffecb60968250d530dc1c1197c502",
   "assets/dots-a.wav": "c2b24193ae66ca9875ba82f028e6d230ed4fc787dbac9226d9f4cbaea126fdc6",
   "assets/dots-b.wav": "7592c227acf8e626306a3f541c5cb948b1bb24f0b91e7e783f3c6c7f0efbdd70",

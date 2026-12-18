@@ -15,5 +15,13 @@
   "in": 300,
   "hold": 900,
   "out": 500
+ },
+ {
+  "name": "thumbsup",
+  "file": "gesture-thumbsup.json",
+  "words": "great|perfect|nice|awesome",
+  "in": 300,
+  "hold": 1000,
+  "out": 400
  }
 ]

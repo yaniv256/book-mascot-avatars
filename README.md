@@ -28,10 +28,11 @@ Nothing here is a video. One short reference clip was generated once and used on
 | `src/art/keys/blink.json`, `poses.json`, `body-rest.json` | Closed eyes; the jump's body poses; which shape is which part. |
 | `src/art/keys/gesture-*.json`, `library.json` | Each gesture as a second drawing of the arm shapes, and the words that trigger it. |
 | `src/art/clip-ball.json` | The ball's centre per frame of the reference clip: the height of his jump. |
-| `src/build.py` | Writes `frame.html` (and `manifest.json`) from the above: `python3 src/build.py <version>`. |
+| `src/player.html` | The player: the page, its styles and all the motion, mouth, gesture, jump and sound code, with `{{name}}` slots for the data. |
+| `src/build.py` | Fills the slots from the drawings above and writes `frame.html` (and `manifest.json`): `python3 src/build.py <version>`. |
 
-Rebuilding from `src/` reproduces the published `frame.html` byte for byte. The player code still lives inside `build.py`; pulling it
-out into a separate, reusable runtime (Apache-2.0) is the next step.
+Rebuilding from `src/` reproduces the published `frame.html` byte for byte. The player is its own file now (`src/player.html`); the next step is to read gestures from Once.js trigger rules instead of
+hand-written code, then move the player into its own Apache-2.0 repo that this one brings in.
 
 ## Using him
 
