@@ -1,0 +1,19 @@
+[
+ {
+  "name": "think",
+  "file": "gesture-think.json",
+  "words": "hmm|hmmm|think|wonder|guess",
+  "in": 400,
+  "hold": 1400,
+  "out": 500,
+  "front": "L"
+ },
+ {
+  "name": "delight",
+  "file": "gesture-delight.json",
+  "words": "whoa|wow|woah|yay",
+  "in": 300,
+  "hold": 900,
+  "out": 500
+ }
+]

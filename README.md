@@ -19,6 +19,20 @@ Nothing here is a video. One short reference clip was generated once and used on
 | `LICENSE-ART` | CC BY-NC-SA 4.0, for the artwork. |
 | `LICENSE-CODE` | Apache-2.0, for the code. |
 
+## Sources: frame.html is built, not hand-edited
+
+| Path | What it is |
+|---|---|
+| `src/art/rest.svg` | His resting drawing: the vector shapes traced by hand over the clip. |
+| `src/art/keys/keys.json` | The nine mouth shapes, each a second drawing of the mouth's shapes with the same point counts. |
+| `src/art/keys/blink.json`, `poses.json`, `body-rest.json` | Closed eyes; the jump's body poses; which shape is which part. |
+| `src/art/keys/gesture-*.json`, `library.json` | Each gesture as a second drawing of the arm shapes, and the words that trigger it. |
+| `src/art/clip-ball.json` | The ball's centre per frame of the reference clip: the height of his jump. |
+| `src/build.py` | Writes `frame.html` (and `manifest.json`) from the above: `python3 src/build.py <version>`. |
+
+Rebuilding from `src/` reproduces the published `frame.html` byte for byte. The player code still lives inside `build.py`; pulling it
+out into a separate, reusable runtime (Apache-2.0) is the next step.
+
 ## Using him
 
 `frame.html` speaks the `b3plugin/0` message protocol used by Babel3 avatar slots: the host page loads it in a sandboxed iframe and posts the speech timeline (words and phoneme times) to it. To install in a Babel3 daemon, copy this folder to `~/.b3/plugins/avatars/bounce/` and pick "Bounce" in the avatar menu.
