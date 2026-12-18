@@ -50,11 +50,14 @@ async function babel3Token() {
   tok = { token: d.token, url: (E.B3_VOICE_API_URL || d.base_url || 'https://voice-api.babel3.com').replace(/\/$/, ''), path: d.path || '/v1/audio/alignments', model: d.model || 'forced-aligner', until: new Date(d.expires_at).getTime() - 30000 };
   return tok;
 }
-async function babel3Align(wav, text) {
+async function babel3Align(wav, text, retried) {
   const t = await babel3Token();
   const fd = new FormData(); fd.append('model', t.model); fd.append('text', text); fd.append('file', new Blob([wav], { type: 'audio/wav' }), 'speech.wav');
   const r = await fetch(t.url + t.path, { method: 'POST', headers: { authorization: 'Bearer ' + t.token }, body: fd });
-  const d = await r.json(); if (!r.ok) throw new Error('babel3 align: ' + r.status + ' ' + JSON.stringify(d).slice(0, 200));
+  const d = await r.json().catch(() => ({}));
+  // a voice API restart forgets the tokens it minted (401 unknown_token): mint a new one and try once more
+  if (r.status === 401 && !retried) { tok = null; return babel3Align(wav, text, true); }
+  if (!r.ok) throw new Error('babel3 align: ' + r.status + ' ' + JSON.stringify(d).slice(0, 200));
   // seconds -> ms, the shape frame.html reads: {text, startMs, endMs, phonemes: [{p, startMs, endMs}]}
   const ms = (s) => Math.round(s * 1000);
   lastAlignUsd = typeof d.cost_usd === 'number' ? d.cost_usd : (Number(r.headers.get('x-b3-cost-usd')) || undefined);
