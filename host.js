@@ -8,8 +8,8 @@ addEventListener('message', (e) => { const d = e.data || {}; if (e.source !== f.
 f.onload = () => send({ b3plugin: 'init', timeOrigin: performance.timeOrigin });
 // With server/bounce-voice.mjs behind this page, Speak asks it for real speech and its measured word/phoneme times; without it,
 // the made-up times below drive the mouth silently.
-async function speakReal(text) {
-  const r = await fetch('speak', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ text }) });
+async function speakReal(text, via) {
+  const r = await fetch('speak?via=' + (via || 'api'), { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ text }) });
   if (!r.ok) throw new Error((await r.json().catch(() => ({}))).error || r.status);
   const d = await r.json(), a = new Audio('data:audio/wav;base64,' + d.wav);
   await new Promise((ok) => { a.oncanplaythrough = ok; a.load(); });
@@ -27,6 +27,8 @@ async function playWithTimes(text, wavBuf, words) {
   send({ b3plugin: 'timeline', value: { segments: [{ text, startMs: t0, endMs: t0 + a.duration * 1000, pieces }] } });
   setTimeout(() => a.play(), 120);
 }
+// enable the sources this server offers
+fetch('health').then((r) => r.json()).then((h) => { for (const s of h.sources || []) { const el = document.querySelector('input[name=via][value=' + s + ']'); if (el) { el.disabled = false; const n = el.parentElement.querySelector('.soon'); if (n) n.remove(); } } }).catch(() => {});
 const via = () => (document.querySelector('input[name=via]:checked') || {}).value || 'api';
 async function deviceReady() {
   if (device) return;
@@ -39,7 +41,7 @@ document.getElementById('go').onclick = async () => {
   const text = document.getElementById('t').value, v = via();
   if (v === 'device') { try { await deviceReady(); log('speaking on this device...'); const t = performance.now(); const r = await BounceDevice.speak(text); await playWithTimes(text, r.wav, r.words);
       log('spoken on this device in ' + ((performance.now() - t) / 1000).toFixed(1) + ' s (' + r.words.length + ' words aligned)'); return; } catch (e) { log('on-device voice failed: ' + e.message); return; } }
-  if (v === 'api') { try { log('asking the API...'); await speakReal(text); return; } catch (e) { log('API voice failed (' + e.message + '): made-up times, no sound'); } }
+  if (v === 'api' || v === 'host') { try { log(v === 'api' ? 'asking the API...' : 'asking our host...'); await speakReal(text, v); return; } catch (e) { log((v === 'api' ? 'API' : 'Host') + ' voice failed (' + e.message + '): made-up times, no sound'); } }
   const t0 = performance.now() + 300, pieces = []; let t = t0;
   for (const m of text.matchAll(/[A-Za-z']+/g)) { const ms = 180 + 45 * m[0].length; pieces.push({ text: m[0], kind: 'word', startMs: t, endMs: t + ms, charStart: m.index, charEnd: m.index + m[0].length }); t += ms + 70; }
   send({ b3plugin: 'timeline', value: { segments: [{ text, startMs: t0, endMs: t + 200, pieces }] } });
