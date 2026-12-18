@@ -81,6 +81,7 @@ createServer(async (req, res) => { try {
   const send = (c, o) => { res.writeHead(c, { 'content-type': 'application/json' }); res.end(JSON.stringify(o)); };
   let u; try { u = new URL(req.url, 'http://x'); } catch { return send(400, { error: 'bad url' }); }   // a request for '//' crashed the first version
   if (req.method === 'POST' && u.pathname === '/speak') {
+    if (E.BOUNCE_REQUIRE_CLIENT === '1' && !req.headers['x-bounce-client']) return send(403, { error: 'only through the proxy' });
     const ip = req.headers['x-bounce-client'] || req.socket.remoteAddress   /* set by the proxy (nginx: the visitor's address as Cloudflare saw it); never a header the visitor can write */, now = Date.now();
     const h = (hits.get(ip) || []).filter((t) => now - t < 60000); if (h.length >= PER_MIN) return send(429, { error: 'too many requests' }); h.push(now); hits.set(ip, h);
     let body = ''; for await (const c of req) { body += c; if (body.length > 4096) return send(413, { error: 'too long' }); }
