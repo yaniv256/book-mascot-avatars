@@ -15,6 +15,8 @@ Nothing here is a video. One short reference clip was generated once and used on
 | File | What it is |
 |---|---|
 | `frame.html` | The whole avatar: one self-contained page (vector shapes, motion, triggers). |
+| `index.html`, `host.js`, `rules.js`, `device.js` | The live page: speak box, voice sources, gesture-rule editor, on-device voice. |
+| `server/bounce-voice.mjs` | The voice server behind the API source (Node 20+, no dependencies). |
 | `manifest.json` | Name, version, features, credit, licence, and a sha256 for every file. |
 | `voice.wav` | A 9 s sample of his voice, for voice cloning (e.g. Chatterbox Turbo). |
 | `assets/*.wav` | His sound effects: landings and the springy dots. |
@@ -44,18 +46,23 @@ To use him elsewhere, load `frame.html` in an iframe and post it the same messag
 
 ## Giving him a voice
 
-`host.html` alone moves his mouth to made-up times, silently. With `server/bounce-voice.mjs` behind it (Node 20+, no dependencies),
-Speak gets real speech in his voice and its measured word and phoneme times:
+The live page (`index.html`) offers three sources for his speech and its lip-sync times:
+
+- **API** (live): speech from DeepInfra (Chatterbox Turbo, his voice cloned from `voice.wav`), word and phoneme times from Babel3's
+  alignment API, both called by `server/bounce-voice.mjs`. The server needs a DeepInfra key and a Babel3 API secret (`b3sk_...`,
+  scoped to `voice:alignments`, with its own spending limit), read from `server/.env` (see `server/.env.example`).
+- **This device** (`device.js`): both run in the visitor's browser, nothing leaves it. Chatterbox Turbo as ONNX on WebGPU (about
+  500 MB, downloaded once) and a wasm forced aligner, from Babel3's open-source browser code (`vendor/babel3/`, Apache-2.0, unmodified).
+  Needs Chrome or Edge with WebGPU; the first sentence is slow.
+- **Our host** (planned): speech and times from a speech server we run ourselves (`BOUNCE_VOICE=local`), no outside services.
+
+To run the server yourself:
 
     cp server/.env.example server/.env    # fill it in; never commit it
-    node server/bounce-voice.mjs          # serves this folder and POST /speak on 127.0.0.1:8787
+    node server/bounce-voice.mjs          # serves the page and POST /speak on 127.0.0.1:8787
 
-Two ways to make the speech, set by `BOUNCE_VOICE`:
-- `hosted`: speech from DeepInfra (Chatterbox Turbo, his voice cloned from `voice.wav`), times from the Babel3 voice API's aligner.
-  Needs a DeepInfra key and a Babel3 API secret; Babel3's API secrets are not released yet.
-- `local`: a speech server on your own GPU that returns both (Chatterbox Turbo + a forced aligner).
-A third way, planned: both on the visitor's own device (Chatterbox Turbo ONNX and a wasm aligner in the browser, as Babel3's
-open-source page does), with no server at all.
+With no voice at all, the page moves his mouth to made-up times, silently. `rules.js` lets a visitor edit the word-to-gesture
+rules (`src/art/keys/library.json`, without the drawings) and try them live.
 
 ## Credit and licence
 
