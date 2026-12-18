@@ -60,7 +60,7 @@ async function speak(text) {
 
 // ---- HTTP: the repo's files + /speak (rate-limited per IP: a public page must not be a free speech API)
 const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.mjs': 'text/javascript', '.json': 'application/json', '.wav': 'audio/wav', '.svg': 'image/svg+xml', '.md': 'text/plain' };
-const PUBLIC = /^\/(index\.html|host\.html|frame\.html|manifest\.json|assets\/[\w.-]+\.wav|LICENSE-(ART|CODE))?$/;
+const PUBLIC = /^\/(index\.html|host\.js|host\.html|frame\.html|manifest\.json|assets\/[\w.-]+\.wav|LICENSE-(ART|CODE))?$/;
 const hits = new Map(), PER_MIN = Number(E.BOUNCE_PER_MINUTE || 6);
 createServer(async (req, res) => { try {
   const send = (c, o) => { res.writeHead(c, { 'content-type': 'application/json' }); res.end(JSON.stringify(o)); };
@@ -75,6 +75,6 @@ createServer(async (req, res) => { try {
   }
   if (req.method === 'GET' && u.pathname === '/health') return send(200, { ok: true, voice: MODE });
   if (req.method !== 'GET' || !PUBLIC.test(u.pathname)) return send(404, { error: 'not found' });
-  const p = normalize(join(ROOT, u.pathname === '/' ? 'host.html' : u.pathname)); if (!p.startsWith(ROOT) || !existsSync(p)) return send(404, { error: 'not found' });
+  const p = normalize(join(ROOT, u.pathname === '/' ? 'index.html' : u.pathname)); if (!p.startsWith(ROOT) || !existsSync(p)) return send(404, { error: 'not found' });
   res.writeHead(200, { 'content-type': TYPES[extname(p)] || 'application/octet-stream', 'content-length': statSync(p).size }); createReadStream(p).pipe(res);
 } catch (e) { console.error(e.message); if (!res.headersSent) { res.writeHead(500); res.end(); } } }).listen(PORT, E.BOUNCE_HOST || '127.0.0.1', () => console.log(`bounce-voice (${MODE}) on ${E.BOUNCE_HOST || '127.0.0.1'}:${PORT}`));
