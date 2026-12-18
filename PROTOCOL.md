@@ -11,7 +11,7 @@
 | `level` | `value` (0..1) | The voice's loudness right now. Optional: the mouth follows the phoneme times; loudness only drives the fallback. |
 | `event` | `kind: "place.move"`, `leadMs`, `durationMs` | The host is about to move him on screen: he crouches, jumps and lands with the move. Also `kind: "listening.start"` / `"listening.end"`. |
 
-Gestures fire by themselves from the words in the timeline: "hmm" (a hand to his chin), "whoa" (both arms up), words of emphasis (he points down), "there"/"see"/"over" (he points sideways). They are rationed, so not every trigger word gets one: each gesture at most once in 6 s, never while he is in a jump (he jumps when a reply starts, so a trigger in the first second is usually skipped) and never while another arm gesture plays. In `host.html`'s sample sentence you will see the jump, the mouth, and the sideways point on "there"; "Hmm" falls inside the opening jump.
+Gestures fire by themselves from the words in the timeline: "hmm" (a hand to his chin), "whoa" (both arms up), words of emphasis (he points down), "there"/"see"/"over" (he points sideways). They are rationed, so not every trigger word gets one: each gesture at most once in 6 s, never while he is in a jump (he jumps when a reply starts; a gesture whose word falls in the jump waits and plays after the landing) and never while another arm gesture plays. In `host.html`'s sample sentence you will see the jump, then the hand to his chin for "Hmm" after he lands, the mouth throughout, and later gestures as their 6 s rests allow.
 
 ## Messages he sends back (to `window.parent`)
 
