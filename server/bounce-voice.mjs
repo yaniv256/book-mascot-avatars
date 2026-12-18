@@ -42,7 +42,7 @@ async function hostedSpeech(text) {
 }
 // Babel3 API secret (b3sk_...; contract: Babel3 open-source/docs/api-secrets.md: POST /api/v1/token -> {token, expires_at, base_url, path, model}): exchanged for a short-lived scoped
 // voice-api token, reused until 30 s before it expires. Kept in this one function so the exchange can change without touching the rest.
-let tok = null;
+let tok = null, lastAlignUsd;
 async function babel3Token() {
   if (tok && Date.now() < tok.until) return tok;
   const r = await fetch((E.B3_API_URL || 'https://babel3.com') + '/api/v1/token', { method: 'POST', headers: { authorization: 'Bearer ' + need('B3_API_SECRET'), 'content-type': 'application/json' }, body: JSON.stringify({ scope: 'voice:alignments' }) });
@@ -57,6 +57,7 @@ async function babel3Align(wav, text) {
   const d = await r.json(); if (!r.ok) throw new Error('babel3 align: ' + r.status + ' ' + JSON.stringify(d).slice(0, 200));
   // seconds -> ms, the shape frame.html reads: {text, startMs, endMs, phonemes: [{p, startMs, endMs}]}
   const ms = (s) => Math.round(s * 1000);
+  lastAlignUsd = typeof d.cost_usd === 'number' ? d.cost_usd : (Number(r.headers.get('x-b3-cost-usd')) || undefined);
   return (d.words || []).map((w) => ({ text: w.word ?? w.text, startMs: ms(w.start), endMs: ms(w.end),
     phonemes: (w.phonemes || []).map((p) => ({ p: p.p ?? p.phoneme, startMs: ms(p.start), endMs: ms(p.end) })) }));
 }
@@ -72,13 +73,14 @@ const SOURCES = (E.BOUNCE_SOURCES || (MODE === 'local' ? 'host' : 'api')).split(
 const OFF = Object.fromEntries(['api', 'host', 'device'].filter((k) => !SOURCES.includes(k) && E['BOUNCE_OFF_' + k.toUpperCase()]).map((k) => [k, E['BOUNCE_OFF_' + k.toUpperCase()]]));
 // What one API generation cost, in US cents, from the published prices (computed, not read back from a bill):
 // speech: DeepInfra Chatterbox Turbo, $1 per million characters (DEEPINFRA_USD_PER_CHAR to override);
-// alignment: Babel3's price for the forced aligner, 1.2 CPU-s per audio minute at $0.0752/h for 2 vCPUs x3, plus Babel3's 10% markup
-// (b3-common voice_api_prices.rs + provider_tokens.rs; B3_ALIGN_USD_PER_SECOND to override).
-function cost(text, seconds) {
+// alignment: Babel3 charges the aligner's MEASURED CPU time x $0.0752/h per 2 vCPUs x3, plus a 10% markup. Measured: a 9.04 s clip took
+// 1.06 CPU-s, so the estimate is 0.2 CPU-s per call + 0.12 per audio second (Babel3, 2026-12-18). When the voice API reports the job's
+// own charge (cost_usd), that number is used instead.
+function cost(text, seconds, alignUsdReported) {
   const speechUsd = text.length * Number(E.DEEPINFRA_USD_PER_CHAR || 1e-6);
-  const alignUsd = seconds * Number(E.B3_ALIGN_USD_PER_SECOND || (1.2 / 60) * (0.0752 / 3600 / 2) * 3 * 1.1);
+  const alignUsd = typeof alignUsdReported === 'number' ? alignUsdReported * 1.1 : (0.2 + 0.12 * seconds) * (0.0752 / 3600 / 2) * 3 * 1.1;
   const c = (usd) => Number((usd * 100).toPrecision(3));
-  return { speech_cents: c(speechUsd), align_cents: c(alignUsd), total_cents: c(speechUsd + alignUsd), chars: text.length, audio_seconds: Number(seconds.toFixed(2)) };
+  return { speech_cents: c(speechUsd), align_cents: c(alignUsd), total_cents: c(speechUsd + alignUsd), chars: text.length, audio_seconds: Number(seconds.toFixed(2)), align_measured: typeof alignUsdReported === 'number' };
 }
 async function speak(text, via) {
   via = via || (MODE === 'local' ? 'host' : 'api');
@@ -86,7 +88,7 @@ async function speak(text, via) {
   if (via === 'host') return localSpeak(text);
     const wav = await hostedSpeech(text); const words = await babel3Align(wav, text);
   const seconds = (wav.length - 44) / (wav.readUInt32LE(28) || 48000);   // PCM bytes / byte rate
-  return { wav: wav.toString('base64'), sampleRate: wav.readUInt32LE(24), words, cost: cost(text, seconds) };
+  return { wav: wav.toString('base64'), sampleRate: wav.readUInt32LE(24), words, cost: cost(text, seconds, lastAlignUsd) };
 }
 
 // ---- HTTP: the repo's files + /speak (rate-limited per IP: a public page must not be a free speech API)
