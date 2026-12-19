@@ -45,6 +45,20 @@ blockquote cite{display:block;font-style:normal;font-size:.85em;color:var(--soft
 .row input[type=range]{flex:1;height:32px}
 .note{font-size:.8em;color:var(--soft)}
 .flake{display:block;margin:.4em auto;width:150px;height:150px}
+#tb-status{font-size:.84em;margin:.2em 0 0;color:var(--soft)}
+#tb-status.err{color:#a05a00}
+#tb-status.thinking::after{content:"";display:inline-block;width:.6em;animation:dots 1.2s steps(4) infinite;overflow:hidden;vertical-align:bottom}
+@keyframes dots{0%{width:0}100%{width:1.2em}}
+#talkback{margin:12px 0}
+#talkback[hidden]{display:none}
+#tb-row{display:flex;gap:6px}
+#tb-row input{flex:1;min-width:0;font:inherit;border:1px solid #cfc7b8;border-radius:999px;padding:.55em .9em;min-height:44px}
+#tb-row button{font:inherit;min-height:44px;min-width:44px;border-radius:999px;border:1px solid var(--acc);background:#fff;color:var(--acc)}
+#tb-row button#tb-send{background:var(--acc);color:#fff;font-weight:600;padding:0 1em}
+#tb-row button[aria-pressed=true]{background:#ffe3e3}
+#tb-row button:disabled,#tb-row input:disabled{opacity:.5}
+#tb-you{font-size:.85em;color:var(--soft);margin:.5em 0 0}
+#tb-answer{background:#f4f0ff;border-radius:10px;padding:.5em .8em;margin:.3em 0 0}
 footer{font-size:.78em;color:var(--soft);border-top:1px solid #e8e2d6;margin-top:18px;padding-top:10px}
 footer a{color:inherit}
 </style>
@@ -58,7 +72,7 @@ footer a{color:inherit}
   <div id="character" aria-live="polite">
     <div id="face"></div>
     <div><div class="bar"><span id="who">Bounce</span><button type="button" id="replay" disabled>Replay</button><button type="button" id="mute" aria-pressed="false">Mute</button></div>
-      <p id="cap"></p><p id="soon" hidden>Voice coming soon: read along for now.</p></div>
+      <p id="cap"></p><p id="soon" hidden>Voice coming soon: read along for now.</p><p id="tb-status" hidden role="status"></p></div>
   </div>
   <details id="picker"><summary>Choose your helper</summary>
     <div id="chips"></div>
@@ -131,10 +145,19 @@ footer a{color:inherit}
     <p id="again" hidden><button class="go ghost" onclick="location.reload()">Start over</button></p>
   </section>
 
-  <footer>A sketch for Science is WEIRD by Zara (an AI) and Yaniv, with Bounce by Dan McCreary (art <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>). Bounce's lines are scripted; nothing here is an AI tutor yet.</footer>
+  <section id="talkback" hidden aria-label="Ask your helper">
+    <form id="tb-row"><label for="tb-q" class="note" hidden>Ask a question</label>
+      <input id="tb-q" type="text" placeholder="Ask a question" autocomplete="off" enterkeyhint="send" maxlength="300">
+      <button type="submit" id="tb-send">Ask</button></form>
+    <p id="tb-you" hidden></p>
+    <p id="tb-answer" hidden></p>
+  </section>
+
+  <footer>A sketch for Science is WEIRD by Zara (an AI) and Yaniv, with Bounce by Dan McCreary (art <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>). <span id="foot-ai">Bounce's lines are scripted; nothing here is an AI tutor yet.</span></footer>
 </main>
 
 <script src="face-host.js"></script>
+<script src="talkback.js"></script>
 <script>
 "use strict";
 /* ---- Character: Babel3 library faces (avatars/library.json, release 168), each with its OWN voice.
@@ -177,6 +200,7 @@ var Character = (function () {
     document.querySelectorAll("#chips button[data-id]").forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.id === e.id)); });
     if (voices[e.voice]) IDS.forEach(clip);
     if (lastId) say(lastId, true);
+    if (window.Talkback) Talkback.onPick(e);
   }
   function say(id, silentOnly) {
     lastId = id;
@@ -212,7 +236,8 @@ var Character = (function () {
     crow.innerHTML = "Science is WEIRD crow <small>(coming)</small>"; chips.appendChild(crow);
     pick(list[0]);
   });
-  return { say: function (id) { return ready.then(function () { return say(id); }); }, pick: function (id) {
+  return { ready: ready, entry: function () { return cur; }, host: function () { return host; }, caption: caption,
+    say: function (id) { return ready.then(function () { return say(id); }); }, pick: function (id) {
     return ready.then(function () { pick(lib.avatars.filter(function (e) { return e.id === id; })[0]); }); } };
 })();
 
@@ -227,8 +252,17 @@ window.addEventListener("message", function (e) {
   if (e.data.type === "ice-ready") { simReady = true; simApply(); }
   else if (e.data.type === "ice-state") {
     var d = e.data; want.t = d.temperature; want.bonds = d.bonds; window.iceState = d;
+    if (window.Talkback) Talkback.onState(d);
     document.getElementById("tread").textContent = d.temperature + " °C · " + d.phase + " · density " + Number(d.density).toFixed(2) + " g/cm³ · a cartoon of molecules, not to scale";
   }
+});
+
+/* ---- Talk-back: hidden unless the tutor endpoint answers the probe (talkback.js) ---- */
+Character.ready.then(function () {
+  Talkback.init({ voice: function () { return Character.entry().voice; }, host: Character.host, caption: Character.caption,
+    simState: function () { return window.iceState || null; },
+    simCue: function (a, v) { if (!simReady) return false; if (a === "setTemperature") setTemp(v); else setBonds(v); return true; },
+    showSim: function () { show("s-h2"); show("h2"); } });
 });
 
 /* ---- Lesson flow ---- */

@@ -1,0 +1,585 @@
+{
+ "format": "bounce-clip/1",
+ "text": "If ice sank, lakes would freeze from the bottom up, and the fish would be in big trouble. So thank you, water, for being weird.",
+ "audio": "coda.mp3",
+ "durationMs": 7790,
+ "voice": "babel3/poet (DeepInfra chatterbox-turbo, realtimevoice.dev/bounce/speak)",
+ "segments": [
+  {
+   "text": "If ice sank, lakes would freeze from the bottom up, and the fish would be in big trouble. So thank you, water, for being weird.",
+   "startMs": 0,
+   "pieces": [
+    {
+     "text": "If",
+     "startMs": 90,
+     "endMs": 320,
+     "phonemes": [
+      {
+       "p": "IH1",
+       "startMs": 90,
+       "endMs": 191
+      },
+      {
+       "p": "F",
+       "startMs": 191,
+       "endMs": 320
+      }
+     ]
+    },
+    {
+     "text": "ice",
+     "startMs": 320,
+     "endMs": 540,
+     "phonemes": [
+      {
+       "p": "AY1",
+       "startMs": 320,
+       "endMs": 449
+      },
+      {
+       "p": "S",
+       "startMs": 449,
+       "endMs": 540
+      }
+     ]
+    },
+    {
+     "text": "sank,",
+     "startMs": 540,
+     "endMs": 1060,
+     "phonemes": [
+      {
+       "p": "S",
+       "startMs": 540,
+       "endMs": 688
+      },
+      {
+       "p": "AE1",
+       "startMs": 688,
+       "endMs": 863
+      },
+      {
+       "p": "NG",
+       "startMs": 863,
+       "endMs": 962
+      },
+      {
+       "p": "K",
+       "startMs": 962,
+       "endMs": 1060
+      }
+     ]
+    },
+    {
+     "text": "lakes",
+     "startMs": 1290,
+     "endMs": 1620,
+     "phonemes": [
+      {
+       "p": "L",
+       "startMs": 1290,
+       "endMs": 1344
+      },
+      {
+       "p": "EY1",
+       "startMs": 1344,
+       "endMs": 1462
+      },
+      {
+       "p": "K",
+       "startMs": 1462,
+       "endMs": 1525
+      },
+      {
+       "p": "S",
+       "startMs": 1525,
+       "endMs": 1620
+      }
+     ]
+    },
+    {
+     "text": "would",
+     "startMs": 1620,
+     "endMs": 1740,
+     "phonemes": [
+      {
+       "p": "W",
+       "startMs": 1620,
+       "endMs": 1657
+      },
+      {
+       "p": "UH1",
+       "startMs": 1657,
+       "endMs": 1706
+      },
+      {
+       "p": "D",
+       "startMs": 1706,
+       "endMs": 1740
+      }
+     ]
+    },
+    {
+     "text": "freeze",
+     "startMs": 1740,
+     "endMs": 2150,
+     "phonemes": [
+      {
+       "p": "F",
+       "startMs": 1740,
+       "endMs": 1852
+      },
+      {
+       "p": "R",
+       "startMs": 1852,
+       "endMs": 1926
+      },
+      {
+       "p": "IY1",
+       "startMs": 1926,
+       "endMs": 2051
+      },
+      {
+       "p": "Z",
+       "startMs": 2051,
+       "endMs": 2150
+      }
+     ]
+    },
+    {
+     "text": "from",
+     "startMs": 2150,
+     "endMs": 2270,
+     "phonemes": [
+      {
+       "p": "F",
+       "startMs": 2150,
+       "endMs": 2187
+      },
+      {
+       "p": "R",
+       "startMs": 2187,
+       "endMs": 2212
+      },
+      {
+       "p": "AH1",
+       "startMs": 2212,
+       "endMs": 2243
+      },
+      {
+       "p": "M",
+       "startMs": 2243,
+       "endMs": 2270
+      }
+     ]
+    },
+    {
+     "text": "the",
+     "startMs": 2270,
+     "endMs": 2330,
+     "phonemes": [
+      {
+       "p": "DH",
+       "startMs": 2270,
+       "endMs": 2295
+      },
+      {
+       "p": "AH0",
+       "startMs": 2295,
+       "endMs": 2330
+      }
+     ]
+    },
+    {
+     "text": "bottom",
+     "startMs": 2330,
+     "endMs": 2700,
+     "phonemes": [
+      {
+       "p": "B",
+       "startMs": 2330,
+       "endMs": 2391
+      },
+      {
+       "p": "AA1",
+       "startMs": 2391,
+       "endMs": 2512
+      },
+      {
+       "p": "T",
+       "startMs": 2512,
+       "endMs": 2578
+      },
+      {
+       "p": "AH0",
+       "startMs": 2578,
+       "endMs": 2634
+      },
+      {
+       "p": "M",
+       "startMs": 2634,
+       "endMs": 2700
+      }
+     ]
+    },
+    {
+     "text": "up,",
+     "startMs": 2700,
+     "endMs": 2950,
+     "phonemes": [
+      {
+       "p": "AH1",
+       "startMs": 2700,
+       "endMs": 2825
+      },
+      {
+       "p": "P",
+       "startMs": 2825,
+       "endMs": 2950
+      }
+     ]
+    },
+    {
+     "text": "and",
+     "startMs": 3210,
+     "endMs": 3310,
+     "phonemes": [
+      {
+       "p": "AH0",
+       "startMs": 3210,
+       "endMs": 3243
+      },
+      {
+       "p": "N",
+       "startMs": 3243,
+       "endMs": 3278
+      },
+      {
+       "p": "D",
+       "startMs": 3278,
+       "endMs": 3310
+      }
+     ]
+    },
+    {
+     "text": "the",
+     "startMs": 3310,
+     "endMs": 3370,
+     "phonemes": [
+      {
+       "p": "DH",
+       "startMs": 3310,
+       "endMs": 3335
+      },
+      {
+       "p": "AH0",
+       "startMs": 3335,
+       "endMs": 3370
+      }
+     ]
+    },
+    {
+     "text": "fish",
+     "startMs": 3370,
+     "endMs": 3630,
+     "phonemes": [
+      {
+       "p": "F",
+       "startMs": 3370,
+       "endMs": 3457
+      },
+      {
+       "p": "IH1",
+       "startMs": 3457,
+       "endMs": 3524
+      },
+      {
+       "p": "SH",
+       "startMs": 3524,
+       "endMs": 3630
+      }
+     ]
+    },
+    {
+     "text": "would",
+     "startMs": 3630,
+     "endMs": 3780,
+     "phonemes": [
+      {
+       "p": "W",
+       "startMs": 3630,
+       "endMs": 3676
+      },
+      {
+       "p": "UH1",
+       "startMs": 3676,
+       "endMs": 3738
+      },
+      {
+       "p": "D",
+       "startMs": 3738,
+       "endMs": 3780
+      }
+     ]
+    },
+    {
+     "text": "be",
+     "startMs": 3780,
+     "endMs": 3900,
+     "phonemes": [
+      {
+       "p": "B",
+       "startMs": 3780,
+       "endMs": 3825
+      },
+      {
+       "p": "IY1",
+       "startMs": 3825,
+       "endMs": 3900
+      }
+     ]
+    },
+    {
+     "text": "in",
+     "startMs": 3900,
+     "endMs": 4020,
+     "phonemes": [
+      {
+       "p": "IH0",
+       "startMs": 3900,
+       "endMs": 3956
+      },
+      {
+       "p": "N",
+       "startMs": 3956,
+       "endMs": 4020
+      }
+     ]
+    },
+    {
+     "text": "big",
+     "startMs": 4020,
+     "endMs": 4250,
+     "phonemes": [
+      {
+       "p": "B",
+       "startMs": 4020,
+       "endMs": 4093
+      },
+      {
+       "p": "IH1",
+       "startMs": 4093,
+       "endMs": 4177
+      },
+      {
+       "p": "G",
+       "startMs": 4177,
+       "endMs": 4250
+      }
+     ]
+    },
+    {
+     "text": "trouble.",
+     "startMs": 4250,
+     "endMs": 4680,
+     "phonemes": [
+      {
+       "p": "T",
+       "startMs": 4250,
+       "endMs": 4324
+      },
+      {
+       "p": "R",
+       "startMs": 4324,
+       "endMs": 4393
+      },
+      {
+       "p": "AH1",
+       "startMs": 4393,
+       "endMs": 4479
+      },
+      {
+       "p": "B",
+       "startMs": 4479,
+       "endMs": 4547
+      },
+      {
+       "p": "AH0",
+       "startMs": 4547,
+       "endMs": 4611
+      },
+      {
+       "p": "L",
+       "startMs": 4611,
+       "endMs": 4680
+      }
+     ]
+    },
+    {
+     "text": "So",
+     "startMs": 5240,
+     "endMs": 5520,
+     "phonemes": [
+      {
+       "p": "S",
+       "startMs": 5240,
+       "endMs": 5360
+      },
+      {
+       "p": "OW1",
+       "startMs": 5360,
+       "endMs": 5520
+      }
+     ]
+    },
+    {
+     "text": "thank",
+     "startMs": 5520,
+     "endMs": 5920,
+     "phonemes": [
+      {
+       "p": "TH",
+       "startMs": 5520,
+       "endMs": 5621
+      },
+      {
+       "p": "AE1",
+       "startMs": 5621,
+       "endMs": 5762
+      },
+      {
+       "p": "NG",
+       "startMs": 5762,
+       "endMs": 5841
+      },
+      {
+       "p": "K",
+       "startMs": 5841,
+       "endMs": 5920
+      }
+     ]
+    },
+    {
+     "text": "you,",
+     "startMs": 5920,
+     "endMs": 6080,
+     "phonemes": [
+      {
+       "p": "Y",
+       "startMs": 5920,
+       "endMs": 5973
+      },
+      {
+       "p": "UW1",
+       "startMs": 5973,
+       "endMs": 6080
+      }
+     ]
+    },
+    {
+     "text": "water,",
+     "startMs": 6080,
+     "endMs": 6470,
+     "phonemes": [
+      {
+       "p": "W",
+       "startMs": 6080,
+       "endMs": 6151
+      },
+      {
+       "p": "AO1",
+       "startMs": 6151,
+       "endMs": 6294
+      },
+      {
+       "p": "T",
+       "startMs": 6294,
+       "endMs": 6372
+      },
+      {
+       "p": "ER0",
+       "startMs": 6372,
+       "endMs": 6470
+      }
+     ]
+    },
+    {
+     "text": "for",
+     "startMs": 6470,
+     "endMs": 6650,
+     "phonemes": [
+      {
+       "p": "F",
+       "startMs": 6470,
+       "endMs": 6530
+      },
+      {
+       "p": "AO1",
+       "startMs": 6530,
+       "endMs": 6610
+      },
+      {
+       "p": "R",
+       "startMs": 6610,
+       "endMs": 6650
+      }
+     ]
+    },
+    {
+     "text": "being",
+     "startMs": 6650,
+     "endMs": 7070,
+     "phonemes": [
+      {
+       "p": "B",
+       "startMs": 6650,
+       "endMs": 6739
+      },
+      {
+       "p": "IY1",
+       "startMs": 6739,
+       "endMs": 6888
+      },
+      {
+       "p": "IH0",
+       "startMs": 6888,
+       "endMs": 6966
+      },
+      {
+       "p": "NG",
+       "startMs": 6966,
+       "endMs": 7070
+      }
+     ]
+    },
+    {
+     "text": "weird.",
+     "startMs": 7070,
+     "endMs": 7580,
+     "phonemes": [
+      {
+       "p": "W",
+       "startMs": 7070,
+       "endMs": 7190
+      },
+      {
+       "p": "IH1",
+       "startMs": 7190,
+       "endMs": 7330
+      },
+      {
+       "p": "R",
+       "startMs": 7330,
+       "endMs": 7450
+      },
+      {
+       "p": "D",
+       "startMs": 7450,
+       "endMs": 7560
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
