@@ -14,11 +14,15 @@ async function speakReal(text, via) {
   const d = await r.json(), a = new Audio('data:audio/wav;base64,' + d.wav);
   await new Promise((ok) => { a.oncanplaythrough = ok; a.load(); });
   const t0 = performance.now() + 120, words = d.words || [];
+  if (!d.words) {   // no alignment (worker down): spread made-up word times over the real audio, so the mouth still moves
+    const ws = [...text.matchAll(/[A-Za-z']+/g)], span = a.duration * 1000, each = span / Math.max(1, ws.length);
+    ws.forEach((m, i) => words.push({ text: m[0], startMs: i * each, endMs: i * each + each * 0.8 }));
+  }
   const pieces = words.map((w) => ({ text: w.text, kind: 'word', startMs: t0 + w.startMs, endMs: t0 + w.endMs, phonemes: (w.phonemes || []).map((p) => ({ p: p.p, startMs: t0 + p.startMs, endMs: t0 + p.endMs })) }));
   send({ b3plugin: 'timeline', value: { segments: [{ text, startMs: t0, endMs: t0 + a.duration * 1000, pieces }] } });
   setTimeout(() => a.play(), 120);
   const c = d.cost, fmt = (x) => (x < 0.001 ? x.toExponential(1) : String(x)) + '¢';
-  log('speaking with his voice (' + words.length + ' words aligned)' + (c ? '. ' + (c.align_measured ? 'Cost' : 'Estimated cost') + ': ' + fmt(c.total_cents) + ' (speech ' + fmt(c.speech_cents) + ' for ' + c.chars + ' characters, lip sync ' + fmt(c.align_cents) + ' for ' + c.audio_seconds + ' s of audio)' : ''));
+  log('speaking with his voice (' + (d.words ? words.length + ' words aligned' : 'no lip-sync timings: ' + (d.align_unavailable || 'unavailable') + ', times from the text') + ')' + (c ? '. ' + (c.align_measured ? 'Cost' : 'Estimated cost') + ': ' + fmt(c.total_cents) + ' (speech ' + fmt(c.speech_cents) + ' for ' + c.chars + ' characters, lip sync ' + fmt(c.align_cents) + ' for ' + c.audio_seconds + ' s of audio)' : ''));
 }
 let device = false;
 async function playWithTimes(text, wavBuf, words) {

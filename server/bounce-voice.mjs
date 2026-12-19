@@ -89,9 +89,13 @@ async function speak(text, via) {
   via = via || (MODE === 'local' ? 'host' : 'api');
   if (!SOURCES.includes(via)) { const e = new Error('source ' + via + ' not offered here'); e.code = 409; throw e; }
   if (via === 'host') return localSpeak(text);
-    const wav = await hostedSpeech(text); const words = await babel3Align(wav, text);
+    const wav = await hostedSpeech(text);
+  // Alignment can be unavailable (the voice API answers 503 alignment_unavailable when its worker is down): the voice
+  // still plays, and the page times the mouth from the text instead (words: null, align_unavailable says why).
+  let words = null, alignWhy = null;
+  try { words = await babel3Align(wav, text); } catch (e) { alignWhy = e.message; lastAlignUsd = 0; console.error(e.message); }
   const seconds = (wav.length - 44) / (wav.readUInt32LE(28) || 48000);   // PCM bytes / byte rate
-  return { wav: wav.toString('base64'), sampleRate: wav.readUInt32LE(24), words, cost: cost(text, seconds, lastAlignUsd) };
+  return { wav: wav.toString('base64'), sampleRate: wav.readUInt32LE(24), words, ...(alignWhy ? { align_unavailable: alignWhy } : {}), cost: cost(text, seconds, alignWhy ? 0 : lastAlignUsd) };
 }
 
 // ---- HTTP: the repo's files + /speak (rate-limited per IP: a public page must not be a free speech API)
