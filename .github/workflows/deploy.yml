@@ -42,7 +42,7 @@ jobs:
         run: |
           # versioned script URLs: Cloudflare kept serving the previous host.js for hours after a deploy
           sed -i -E 's#src="(host|rules|device)\.js"#src="\1.js?v=${{ github.sha }}"#' index.html && grep -c '?v=' index.html
-          tar -czf site.tgz index.html host.html host.js device.js frame.html manifest.json rules.js voice.wav assets LICENSE-ART LICENSE-CODE vendor device server/bounce-voice.mjs ice-riddle
+          tar -czf site.tgz index.html host.html host.js device.js frame.html manifest.json rules.js voice.wav assets LICENSE-ART LICENSE-CODE vendor device server/bounce-voice.mjs ice-riddle player.js demo
       - name: publish to realtimevoice.dev/bounce
         env:
           KEY: ${{ secrets.ONCEJS_DEPLOY_KEY }}

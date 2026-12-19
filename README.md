@@ -85,11 +85,13 @@ rules (`src/art/keys/library.json`, without the drawings) and try them live.
 
 ### On an ordinary web page
 
+Live demo: https://realtimevoice.dev/bounce/demo/ (published by the deploy workflow together with `player.js`).
+
 `player.js` is that host for a plain static page (a MkDocs book, GitHub Pages), with no server and no daemon. Copy `frame.html`, `player.js` and `assets/` together, then:
 
 ```html
 <script src="player.js" defer></script>
-<div class="bounce-player" data-clip="clips/welcome.json"></div>
+<div class="bounce-player" data-clip="clips/hello.json"></div>
 ```
 
 It shows Bounce with **Play** and **Mute** buttons and the words as captions, the spoken word highlighted. Nothing plays, and no sound effect sounds, until the reader presses Play. `demo/index.html` is a working example; serve the repo folder (for example `python3 -m http.server`) and open `/demo/`.
