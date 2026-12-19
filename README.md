@@ -38,6 +38,13 @@ Nothing here is a video. One short reference clip was generated once and used on
 Rebuilding from `src/` reproduces the published `frame.html` byte for byte. The player is its own file now (`src/player.html`); the next step is to read gestures from Once.js trigger rules instead of
 hand-written code, then move the player into its own Apache-2.0 repo that this one brings in.
 
+## What he does
+
+- **Talks** with lip-synced mouth shapes, and **smiles** on happy words (happy, glad, fun, love, smile, laugh): the grin opens and the cheeks rise in an arc around the corners of his mouth.
+- **Pushes his dots** on *push*, *poke*, *nudge* or *boop*: he leans away, his arm comes out from behind his ball, the palm presses the nearest dot, three red strokes flash with the spring sound, and the trail flies out and springs back.
+- **Dribbles** on *dribble* or *basketball*: he lifts the nearest dot up by his face, looks at it, bounces it twice with a splash on the floor, catches it and puts it back.
+- Jumps at the start of every reply, blinks, looks around, and gestures (point, raise, side) on matching words.
+
 ## Using him
 
 `frame.html` speaks the `b3plugin/0` message protocol used by Babel3 avatar slots: the host page loads it in a sandboxed iframe and posts the speech timeline (words and phoneme times) to it. To install in a Babel3 daemon, copy this folder to `~/.b3/plugins/avatars/bounce/` and pick "Bounce" in the avatar menu.
