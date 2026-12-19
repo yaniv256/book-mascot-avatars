@@ -101,7 +101,9 @@
     setThinking(false);
     var text = take.text || "";
     if (!text) return;                                   // 'interrupted': show nothing
-    $("tb-answer").textContent = text; $("tb-answer").hidden = false;
+    /* the answer is shown once: in the character's caption, like every lesson line (three fresh readers each called a second copy below the box a glitch) */
+    $("tb-answer").textContent = text;
+    H.showSim();                                         // an answer may talk about the slider: have it on the page
     var words = (take.words || []).map(function (w) { return { text: w.text || w.word, startMs: w.startMs, endMs: w.endMs, phonemes: w.phonemes || [] }; });
     var host = H.host(), cues = take.cues || [];
     if (!take.audio || !host) { H.caption(text, []); cues.forEach(function (c) { receipt(take, c, "skipped"); }); return; }
