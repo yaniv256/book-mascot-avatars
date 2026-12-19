@@ -20,7 +20,8 @@
   "editor": {
    "avatar": "portrait-editor-v2",
    "sample_sha256": "f33e42b7b91f0c7e305ef193be0c34ac2288fd232741dec22d807949e9854a94",
-   "deepinfra_name": "b3-avatar-editor-f33e42b7"
+   "deepinfra_name": "b3-avatar-editor-f33e42b7-x2",
+   "reference": "sample x2 (0.25 s gap): DeepInfra chatterbox-turbo fails on references under 5 s"
   },
   "firefighter": {
    "avatar": "portrait-firefighter",
@@ -35,7 +36,8 @@
   "listener": {
    "avatar": "portrait-listener-v2",
    "sample_sha256": "1edcd37b906af91d0001774101db77d77598eef50f9335b758ad04d3450a3c40",
-   "deepinfra_name": "b3-avatar-listener-1edcd37b"
+   "deepinfra_name": "b3-avatar-listener-1edcd37b-x2",
+   "reference": "sample x2 (0.25 s gap): DeepInfra chatterbox-turbo fails on references under 5 s"
   },
   "mathematician": {
    "avatar": "portrait-mathematician",
@@ -55,12 +57,14 @@
   "professor": {
    "avatar": "portrait-professor",
    "sample_sha256": "cb4dd657540b462a7f93a295194c541a3827f8b54c5a9a2ae9a72342bdd4b210",
-   "deepinfra_name": "b3-avatar-professor-cb4dd657"
+   "deepinfra_name": "b3-avatar-professor-cb4dd657-x2",
+   "reference": "sample x2 (0.25 s gap): DeepInfra chatterbox-turbo fails on references under 5 s"
   },
   "singer": {
    "avatar": "portrait-singer-v2",
    "sample_sha256": "8e06212a19b6b9eebfcf83f1e9f67c1ad9fb088d7b4f7b318670fd7941b4c054",
-   "deepinfra_name": "b3-avatar-singer-8e06212a"
+   "deepinfra_name": "b3-avatar-singer-8e06212a-x2",
+   "reference": "sample x2 (0.25 s gap): DeepInfra chatterbox-turbo fails on references under 5 s"
   },
   "violinist": {
    "avatar": "portrait-violinist",
