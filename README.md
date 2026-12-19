@@ -66,7 +66,11 @@ The live page (`index.html`) offers three sources for his speech and its lip-syn
   pinned with their avatar ids, sample hashes and DeepInfra voice names from Babel3's avatar library (release 168) in `server/voices.json`.
   The samples are registered at DeepInfra offline (`tools/register-voices.mjs <samples dir>`; the samples are not public and are not in
   this repo); the server only finds each id by its pinned name and caches it in `server/.voice-ids/`. Unknown voice: 400 `unknown_voice`;
-  voice not registered in the account: 503 `voice_unavailable` (never another voice instead).
+  voice not registered in the account: 503 `voice_unavailable` (never another voice instead); speech that fails upstream: 503 `voice_unavailable` too.
+  **References must be over 5 s:** DeepInfra's Chatterbox Turbo answers 'inference error' for a reference shorter than 5 s. Four samples
+  (professor, singer, listener, editor) are 3.7-4.6 s, so they are registered as the sample repeated twice with 0.25 s of silence between
+  (`"reference": "sample x2 ..."` and a `-x2` name in `server/voices.json`; `sample_sha256` stays the original's). The register tool
+  uses `<dir>/x2/<voice>.wav` if present or builds the doubled WAV itself, after checking the original's hash.
 - **This device** (`device.js`): both run in the visitor's browser, nothing leaves it. Chatterbox Turbo as ONNX on WebGPU (about
   500 MB, downloaded once) and a wasm forced aligner, from Babel3's open-source browser code (`vendor/babel3/`, Apache-2.0, unmodified).
   Needs Chrome or Edge with WebGPU; the first sentence is slow.
