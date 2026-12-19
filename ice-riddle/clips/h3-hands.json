@@ -2,885 +2,875 @@
  "format": "bounce-clip/1",
  "text": "Hint three. Each water molecule is like a tiny person with two hands and two hooks. When it gets cold enough, everyone grabs hands in a ring of six. And holding hands... takes up room.",
  "audio": "h3-hands.mp3",
- "durationMs": 12150,
- "voice": "kokoro/am_puck",
+ "durationMs": 15100,
+ "voice": "babel3/bounce (DeepInfra chatterbox-turbo, realtimevoice.dev/bounce/speak)",
  "segments": [
   {
    "text": "Hint three. Each water molecule is like a tiny person with two hands and two hooks. When it gets cold enough, everyone grabs hands in a ring of six. And holding hands... takes up room.",
-   "startMs": 225,
+   "startMs": 0,
    "pieces": [
     {
      "text": "Hint",
-     "startMs": 225,
-     "endMs": 425,
+     "startMs": 0,
+     "endMs": 440,
      "phonemes": [
       {
        "p": "HH",
-       "startMs": 225,
-       "endMs": 250
+       "startMs": 0,
+       "endMs": 104
       },
       {
-       "p": "IH",
-       "startMs": 275,
-       "endMs": 325
+       "p": "IH1",
+       "startMs": 104,
+       "endMs": 224
       },
       {
        "p": "N",
-       "startMs": 325,
-       "endMs": 375
+       "startMs": 224,
+       "endMs": 328
       },
       {
        "p": "T",
-       "startMs": 375,
-       "endMs": 425
+       "startMs": 328,
+       "endMs": 440
       }
      ]
     },
     {
-     "text": "three",
-     "startMs": 500,
-     "endMs": 775,
+     "text": "three.",
+     "startMs": 560,
+     "endMs": 1080,
      "phonemes": [
       {
        "p": "TH",
-       "startMs": 500,
-       "endMs": 550
+       "startMs": 560,
+       "endMs": 740
       },
       {
        "p": "R",
-       "startMs": 550,
-       "endMs": 600
+       "startMs": 740,
+       "endMs": 860
       },
       {
-       "p": "IY",
-       "startMs": 675,
-       "endMs": 775
+       "p": "IY1",
+       "startMs": 860,
+       "endMs": 1060
       }
      ]
     },
     {
      "text": "Each",
-     "startMs": 925,
-     "endMs": 1075,
+     "startMs": 1550,
+     "endMs": 1810,
      "phonemes": [
       {
-       "p": "IY",
-       "startMs": 925,
-       "endMs": 1000
+       "p": "IY1",
+       "startMs": 1550,
+       "endMs": 1680
       },
       {
        "p": "CH",
-       "startMs": 1000,
-       "endMs": 1075
+       "startMs": 1680,
+       "endMs": 1810
       }
      ]
     },
     {
      "text": "water",
-     "startMs": 1150,
-     "endMs": 1450,
+     "startMs": 1810,
+     "endMs": 2230,
      "phonemes": [
       {
        "p": "W",
-       "startMs": 1150,
-       "endMs": 1200
+       "startMs": 1810,
+       "endMs": 1887
       },
       {
-       "p": "AO",
-       "startMs": 1275,
-       "endMs": 1325
+       "p": "AO1",
+       "startMs": 1887,
+       "endMs": 2041
       },
       {
-       "p": "D",
-       "startMs": 1325,
-       "endMs": 1375
+       "p": "T",
+       "startMs": 2041,
+       "endMs": 2124
       },
       {
-       "p": "AH",
-       "startMs": 1375,
-       "endMs": 1400
-      },
-      {
-       "p": "R",
-       "startMs": 1400,
-       "endMs": 1450
+       "p": "ER0",
+       "startMs": 2124,
+       "endMs": 2230
       }
      ]
     },
     {
      "text": "molecule",
-     "startMs": 1500,
-     "endMs": 2050,
+     "startMs": 2230,
+     "endMs": 3020,
      "phonemes": [
       {
        "p": "M",
-       "startMs": 1500,
-       "endMs": 1525
+       "startMs": 2230,
+       "endMs": 2316
       },
       {
-       "p": "AA",
-       "startMs": 1600,
-       "endMs": 1650
+       "p": "AA1",
+       "startMs": 2316,
+       "endMs": 2475
       },
       {
        "p": "L",
-       "startMs": 1650,
-       "endMs": 1700
+       "startMs": 2475,
+       "endMs": 2555
       },
       {
-       "p": "AH",
-       "startMs": 1700,
-       "endMs": 1775
+       "p": "AH0",
+       "startMs": 2555,
+       "endMs": 2629
       },
       {
        "p": "K",
-       "startMs": 1775,
-       "endMs": 1850
+       "startMs": 2629,
+       "endMs": 2722
       },
       {
        "p": "Y",
-       "startMs": 1850,
-       "endMs": 1875
+       "startMs": 2722,
+       "endMs": 2795
       },
       {
-       "p": "UW",
-       "startMs": 1925,
-       "endMs": 2000
+       "p": "UW2",
+       "startMs": 2795,
+       "endMs": 2941
       },
       {
        "p": "L",
-       "startMs": 2000,
-       "endMs": 2050
+       "startMs": 2941,
+       "endMs": 3020
       }
      ]
     },
     {
      "text": "is",
-     "startMs": 2100,
-     "endMs": 2200,
+     "startMs": 3020,
+     "endMs": 3240,
      "phonemes": [
       {
-       "p": "IH",
-       "startMs": 2100,
-       "endMs": 2150
+       "p": "IH1",
+       "startMs": 3020,
+       "endMs": 3123
       },
       {
        "p": "Z",
-       "startMs": 2150,
-       "endMs": 2200
+       "startMs": 3123,
+       "endMs": 3240
       }
      ]
     },
     {
      "text": "like",
-     "startMs": 2250,
-     "endMs": 2400,
+     "startMs": 3240,
+     "endMs": 3510,
      "phonemes": [
       {
        "p": "L",
-       "startMs": 2250,
-       "endMs": 2275
+       "startMs": 3240,
+       "endMs": 3298
       },
       {
-       "p": "AY",
-       "startMs": 2325,
-       "endMs": 2375
+       "p": "AY1",
+       "startMs": 3298,
+       "endMs": 3442
       },
       {
        "p": "K",
-       "startMs": 2375,
-       "endMs": 2400
+       "startMs": 3442,
+       "endMs": 3510
       }
      ]
     },
     {
      "text": "a",
-     "startMs": 2425,
-     "endMs": 2475,
+     "startMs": 3510,
+     "endMs": 3570,
      "phonemes": [
       {
-       "p": "AH",
-       "startMs": 2425,
-       "endMs": 2475
+       "p": "AH0",
+       "startMs": 3510,
+       "endMs": 3570
       }
      ]
     },
     {
      "text": "tiny",
-     "startMs": 2550,
-     "endMs": 2900,
+     "startMs": 3570,
+     "endMs": 4040,
      "phonemes": [
       {
        "p": "T",
-       "startMs": 2550,
-       "endMs": 2625
+       "startMs": 3570,
+       "endMs": 3657
       },
       {
-       "p": "AY",
-       "startMs": 2700,
-       "endMs": 2775
+       "p": "AY1",
+       "startMs": 3657,
+       "endMs": 3859
       },
       {
        "p": "N",
-       "startMs": 2775,
-       "endMs": 2850
+       "startMs": 3859,
+       "endMs": 3939
       },
       {
-       "p": "IY",
-       "startMs": 2850,
-       "endMs": 2900
+       "p": "IY0",
+       "startMs": 3939,
+       "endMs": 4040
       }
      ]
     },
     {
      "text": "person",
-     "startMs": 2975,
-     "endMs": 3375,
+     "startMs": 4040,
+     "endMs": 4600,
      "phonemes": [
       {
        "p": "P",
-       "startMs": 2975,
-       "endMs": 3025
+       "startMs": 4040,
+       "endMs": 4143
       },
       {
-       "p": "ER",
-       "startMs": 3075,
-       "endMs": 3125
-      },
-      {
-       "p": "R",
-       "startMs": 3125,
-       "endMs": 3200
+       "p": "ER1",
+       "startMs": 4143,
+       "endMs": 4295
       },
       {
        "p": "S",
-       "startMs": 3200,
-       "endMs": 3275
+       "startMs": 4295,
+       "endMs": 4440
       },
       {
-       "p": "AH",
-       "startMs": 3275,
-       "endMs": 3325
+       "p": "AH0",
+       "startMs": 4440,
+       "endMs": 4517
       },
       {
        "p": "N",
-       "startMs": 3325,
-       "endMs": 3375
+       "startMs": 4517,
+       "endMs": 4600
       }
      ]
     },
     {
      "text": "with",
-     "startMs": 3425,
-     "endMs": 3550,
+     "startMs": 4600,
+     "endMs": 4770,
      "phonemes": [
       {
        "p": "W",
-       "startMs": 3425,
-       "endMs": 3450
+       "startMs": 4600,
+       "endMs": 4660
       },
       {
-       "p": "IH",
-       "startMs": 3450,
-       "endMs": 3500
+       "p": "IH1",
+       "startMs": 4660,
+       "endMs": 4730
       },
       {
        "p": "DH",
-       "startMs": 3500,
-       "endMs": 3550
+       "startMs": 4730,
+       "endMs": 4770
       }
      ]
     },
     {
      "text": "two",
-     "startMs": 3625,
-     "endMs": 3800,
+     "startMs": 4770,
+     "endMs": 5100,
      "phonemes": [
       {
        "p": "T",
-       "startMs": 3625,
-       "endMs": 3675
+       "startMs": 4770,
+       "endMs": 4893
       },
       {
-       "p": "UW",
-       "startMs": 3725,
-       "endMs": 3800
+       "p": "UW1",
+       "startMs": 4893,
+       "endMs": 5100
       }
      ]
     },
     {
      "text": "hands",
-     "startMs": 3875,
-     "endMs": 4300,
+     "startMs": 5100,
+     "endMs": 5540,
      "phonemes": [
       {
        "p": "HH",
-       "startMs": 3875,
-       "endMs": 3925
+       "startMs": 5100,
+       "endMs": 5169
       },
       {
-       "p": "AE",
-       "startMs": 4050,
-       "endMs": 4150
+       "p": "AE1",
+       "startMs": 5169,
+       "endMs": 5314
       },
       {
        "p": "N",
-       "startMs": 4150,
-       "endMs": 4200
+       "startMs": 5314,
+       "endMs": 5384
       },
       {
        "p": "D",
-       "startMs": 4200,
-       "endMs": 4250
+       "startMs": 5384,
+       "endMs": 5447
       },
       {
        "p": "Z",
-       "startMs": 4250,
-       "endMs": 4300
+       "startMs": 5447,
+       "endMs": 5540
       }
      ]
     },
     {
      "text": "and",
-     "startMs": 4350,
-     "endMs": 4425,
+     "startMs": 5540,
+     "endMs": 5710,
      "phonemes": [
       {
-       "p": "AE",
-       "startMs": 4350,
-       "endMs": 4375
+       "p": "AH0",
+       "startMs": 5540,
+       "endMs": 5596
       },
       {
        "p": "N",
-       "startMs": 4375,
-       "endMs": 4400
+       "startMs": 5596,
+       "endMs": 5655
       },
       {
        "p": "D",
-       "startMs": 4400,
-       "endMs": 4425
+       "startMs": 5655,
+       "endMs": 5710
       }
      ]
     },
     {
      "text": "two",
-     "startMs": 4500,
-     "endMs": 4675,
+     "startMs": 5710,
+     "endMs": 6010,
      "phonemes": [
       {
        "p": "T",
-       "startMs": 4500,
-       "endMs": 4550
+       "startMs": 5710,
+       "endMs": 5821
       },
       {
-       "p": "UW",
-       "startMs": 4600,
-       "endMs": 4675
+       "p": "UW1",
+       "startMs": 5821,
+       "endMs": 6010
       }
      ]
     },
     {
-     "text": "hooks",
-     "startMs": 4750,
-     "endMs": 5425,
+     "text": "hooks.",
+     "startMs": 6010,
+     "endMs": 6540,
      "phonemes": [
       {
        "p": "HH",
-       "startMs": 4750,
-       "endMs": 4775
+       "startMs": 6010,
+       "endMs": 6111
       },
       {
-       "p": "UH",
-       "startMs": 4850,
-       "endMs": 4925
+       "p": "UH1",
+       "startMs": 6111,
+       "endMs": 6246
       },
       {
        "p": "K",
-       "startMs": 4925,
-       "endMs": 5000
+       "startMs": 6246,
+       "endMs": 6363
       },
       {
        "p": "S",
-       "startMs": 5000,
-       "endMs": 5425
+       "startMs": 6363,
+       "endMs": 6540
       }
      ]
     },
     {
      "text": "When",
-     "startMs": 5575,
-     "endMs": 5675,
+     "startMs": 6900,
+     "endMs": 7110,
      "phonemes": [
       {
        "p": "W",
-       "startMs": 5575,
-       "endMs": 5600
+       "startMs": 6900,
+       "endMs": 6960
       },
       {
-       "p": "EH",
-       "startMs": 5625,
-       "endMs": 5650
+       "p": "EH1",
+       "startMs": 6960,
+       "endMs": 7050
       },
       {
        "p": "N",
-       "startMs": 5650,
-       "endMs": 5675
+       "startMs": 7050,
+       "endMs": 7110
       }
      ]
     },
     {
      "text": "it",
-     "startMs": 5700,
-     "endMs": 5750,
-     "phonemes": [
-      {
-       "p": "IH",
-       "startMs": 5700,
-       "endMs": 5725
-      },
-      {
-       "p": "T",
-       "startMs": 5725,
-       "endMs": 5750
-      }
-     ]
-    },
-    {
-     "text": "gets",
-     "startMs": 5775,
-     "endMs": 5975,
-     "phonemes": [
-      {
-       "p": "G",
-       "startMs": 5775,
-       "endMs": 5825
-      },
-      {
-       "p": "EH",
-       "startMs": 5825,
-       "endMs": 5875
-      },
-      {
-       "p": "T",
-       "startMs": 5875,
-       "endMs": 5925
-      },
-      {
-       "p": "S",
-       "startMs": 5925,
-       "endMs": 5975
-      }
-     ]
-    },
-    {
-     "text": "cold",
-     "startMs": 6050,
-     "endMs": 6325,
-     "phonemes": [
-      {
-       "p": "K",
-       "startMs": 6050,
-       "endMs": 6100
-      },
-      {
-       "p": "OW",
-       "startMs": 6175,
-       "endMs": 6250
-      },
-      {
-       "p": "L",
-       "startMs": 6250,
-       "endMs": 6300
-      },
-      {
-       "p": "D",
-       "startMs": 6300,
-       "endMs": 6325
-      }
-     ]
-    },
-    {
-     "text": "enough",
-     "startMs": 6375,
-     "endMs": 6675,
-     "phonemes": [
-      {
-       "p": "IH",
-       "startMs": 6375,
-       "endMs": 6425
-      },
-      {
-       "p": "N",
-       "startMs": 6425,
-       "endMs": 6475
-      },
-      {
-       "p": "AH",
-       "startMs": 6550,
-       "endMs": 6625
-      },
-      {
-       "p": "F",
-       "startMs": 6625,
-       "endMs": 6675
-      }
-     ]
-    },
-    {
-     "text": "everyone",
-     "startMs": 6825,
+     "startMs": 7110,
      "endMs": 7200,
      "phonemes": [
       {
-       "p": "EH",
-       "startMs": 6825,
-       "endMs": 6875
+       "p": "IH1",
+       "startMs": 7110,
+       "endMs": 7157
       },
       {
-       "p": "V",
-       "startMs": 6875,
-       "endMs": 6925
-      },
-      {
-       "p": "R",
-       "startMs": 6925,
-       "endMs": 6975
-      },
-      {
-       "p": "IY",
-       "startMs": 6975,
-       "endMs": 7050
-      },
-      {
-       "p": "W",
-       "startMs": 7050,
-       "endMs": 7100
-      },
-      {
-       "p": "AH",
-       "startMs": 7100,
-       "endMs": 7150
-      },
-      {
-       "p": "N",
-       "startMs": 7150,
+       "p": "T",
+       "startMs": 7157,
        "endMs": 7200
       }
      ]
     },
     {
-     "text": "grabs",
-     "startMs": 7250,
-     "endMs": 7600,
+     "text": "gets",
+     "startMs": 7200,
+     "endMs": 7440,
      "phonemes": [
       {
        "p": "G",
-       "startMs": 7250,
-       "endMs": 7300
+       "startMs": 7200,
+       "endMs": 7245
       },
       {
-       "p": "R",
-       "startMs": 7300,
-       "endMs": 7350
+       "p": "EH1",
+       "startMs": 7245,
+       "endMs": 7312
       },
       {
-       "p": "AE",
-       "startMs": 7450,
-       "endMs": 7500
+       "p": "T",
+       "startMs": 7312,
+       "endMs": 7361
       },
       {
-       "p": "B",
-       "startMs": 7500,
-       "endMs": 7550
-      },
-      {
-       "p": "Z",
-       "startMs": 7550,
-       "endMs": 7600
+       "p": "S",
+       "startMs": 7361,
+       "endMs": 7440
       }
      ]
     },
     {
-     "text": "hands",
-     "startMs": 7650,
-     "endMs": 8050,
+     "text": "cold",
+     "startMs": 7440,
+     "endMs": 7750,
      "phonemes": [
       {
-       "p": "HH",
-       "startMs": 7650,
-       "endMs": 7700
+       "p": "K",
+       "startMs": 7440,
+       "endMs": 7507
       },
       {
-       "p": "AE",
-       "startMs": 7825,
-       "endMs": 7900
+       "p": "OW1",
+       "startMs": 7507,
+       "endMs": 7640
       },
       {
-       "p": "N",
-       "startMs": 7900,
-       "endMs": 7950
+       "p": "L",
+       "startMs": 7640,
+       "endMs": 7698
       },
       {
        "p": "D",
-       "startMs": 7950,
-       "endMs": 8000
-      },
-      {
-       "p": "Z",
-       "startMs": 8000,
-       "endMs": 8050
+       "startMs": 7698,
+       "endMs": 7750
       }
      ]
     },
     {
-     "text": "in",
-     "startMs": 8100,
+     "text": "enough,",
+     "startMs": 7750,
      "endMs": 8150,
      "phonemes": [
       {
-       "p": "IH",
-       "startMs": 8100,
-       "endMs": 8125
+       "p": "IH0",
+       "startMs": 7750,
+       "endMs": 7826
       },
       {
        "p": "N",
-       "startMs": 8125,
+       "startMs": 7826,
+       "endMs": 7912
+      },
+      {
+       "p": "AH1",
+       "startMs": 7912,
+       "endMs": 8020
+      },
+      {
+       "p": "F",
+       "startMs": 8020,
        "endMs": 8150
       }
      ]
     },
     {
-     "text": "a",
-     "startMs": 8200,
-     "endMs": 8250,
+     "text": "everyone",
+     "startMs": 8150,
+     "endMs": 8600,
      "phonemes": [
       {
-       "p": "AH",
-       "startMs": 8200,
-       "endMs": 8250
-      }
-     ]
-    },
-    {
-     "text": "ring",
-     "startMs": 8300,
-     "endMs": 8475,
-     "phonemes": [
-      {
-       "p": "R",
-       "startMs": 8300,
-       "endMs": 8325
-      },
-      {
-       "p": "IH",
-       "startMs": 8375,
-       "endMs": 8425
-      },
-      {
-       "p": "NG",
-       "startMs": 8425,
-       "endMs": 8475
-      }
-     ]
-    },
-    {
-     "text": "of",
-     "startMs": 8500,
-     "endMs": 8575,
-     "phonemes": [
-      {
-       "p": "AH",
-       "startMs": 8500,
-       "endMs": 8525
+       "p": "EH1",
+       "startMs": 8150,
+       "endMs": 8235
       },
       {
        "p": "V",
-       "startMs": 8525,
-       "endMs": 8575
-      }
-     ]
-    },
-    {
-     "text": "six",
-     "startMs": 8675,
-     "endMs": 9100,
-     "phonemes": [
-      {
-       "p": "S",
-       "startMs": 8675,
-       "endMs": 8725
+       "startMs": 8235,
+       "endMs": 8287
       },
       {
-       "p": "IH",
-       "startMs": 8800,
-       "endMs": 8875
+       "p": "R",
+       "startMs": 8287,
+       "endMs": 8344
       },
       {
-       "p": "K",
-       "startMs": 8875,
-       "endMs": 8950
+       "p": "IY0",
+       "startMs": 8344,
+       "endMs": 8415
       },
       {
-       "p": "S",
-       "startMs": 8950,
-       "endMs": 9100
-      }
-     ]
-    },
-    {
-     "text": "And",
-     "startMs": 9225,
-     "endMs": 9300,
-     "phonemes": [
+       "p": "W",
+       "startMs": 8415,
+       "endMs": 8472
+      },
       {
-       "p": "AE",
-       "startMs": 9225,
-       "endMs": 9250
+       "p": "AH2",
+       "startMs": 8472,
+       "endMs": 8543
       },
       {
        "p": "N",
-       "startMs": 9250,
-       "endMs": 9275
-      },
-      {
-       "p": "D",
-       "startMs": 9275,
-       "endMs": 9300
+       "startMs": 8543,
+       "endMs": 8600
       }
      ]
     },
     {
-     "text": "holding",
-     "startMs": 9350,
-     "endMs": 9675,
+     "text": "grabs",
+     "startMs": 8600,
+     "endMs": 8960,
      "phonemes": [
       {
-       "p": "HH",
-       "startMs": 9350,
-       "endMs": 9375
+       "p": "G",
+       "startMs": 8600,
+       "endMs": 8656
       },
       {
-       "p": "OW",
-       "startMs": 9425,
-       "endMs": 9475
+       "p": "R",
+       "startMs": 8656,
+       "endMs": 8712
       },
       {
-       "p": "L",
-       "startMs": 9475,
-       "endMs": 9525
+       "p": "AE1",
+       "startMs": 8712,
+       "endMs": 8829
       },
       {
-       "p": "D",
-       "startMs": 9525,
-       "endMs": 9575
+       "p": "B",
+       "startMs": 8829,
+       "endMs": 8885
       },
       {
-       "p": "IH",
-       "startMs": 9575,
-       "endMs": 9625
-      },
-      {
-       "p": "NG",
-       "startMs": 9625,
-       "endMs": 9675
+       "p": "Z",
+       "startMs": 8885,
+       "endMs": 8960
       }
      ]
     },
     {
      "text": "hands",
-     "startMs": 9725,
-     "endMs": 10250,
+     "startMs": 8960,
+     "endMs": 9330,
      "phonemes": [
       {
        "p": "HH",
-       "startMs": 9725,
-       "endMs": 9775
+       "startMs": 8960,
+       "endMs": 9018
       },
       {
-       "p": "AE",
-       "startMs": 9900,
-       "endMs": 10000
+       "p": "AE1",
+       "startMs": 9018,
+       "endMs": 9140
       },
       {
        "p": "N",
-       "startMs": 10000,
-       "endMs": 10050
+       "startMs": 9140,
+       "endMs": 9199
       },
       {
        "p": "D",
-       "startMs": 10050,
-       "endMs": 10100
+       "startMs": 9199,
+       "endMs": 9252
       },
       {
        "p": "Z",
-       "startMs": 10100,
-       "endMs": 10250
+       "startMs": 9252,
+       "endMs": 9330
+      }
+     ]
+    },
+    {
+     "text": "in",
+     "startMs": 9330,
+     "endMs": 9480,
+     "phonemes": [
+      {
+       "p": "IH0",
+       "startMs": 9330,
+       "endMs": 9400
+      },
+      {
+       "p": "N",
+       "startMs": 9400,
+       "endMs": 9480
+      }
+     ]
+    },
+    {
+     "text": "a",
+     "startMs": 9480,
+     "endMs": 9510,
+     "phonemes": [
+      {
+       "p": "AH0",
+       "startMs": 9480,
+       "endMs": 9510
+      }
+     ]
+    },
+    {
+     "text": "ring",
+     "startMs": 9510,
+     "endMs": 9770,
+     "phonemes": [
+      {
+       "p": "R",
+       "startMs": 9510,
+       "endMs": 9588
+      },
+      {
+       "p": "IH1",
+       "startMs": 9588,
+       "endMs": 9679
+      },
+      {
+       "p": "NG",
+       "startMs": 9679,
+       "endMs": 9770
+      }
+     ]
+    },
+    {
+     "text": "of",
+     "startMs": 9770,
+     "endMs": 9860,
+     "phonemes": [
+      {
+       "p": "AH1",
+       "startMs": 9770,
+       "endMs": 9822
+      },
+      {
+       "p": "V",
+       "startMs": 9822,
+       "endMs": 9860
+      }
+     ]
+    },
+    {
+     "text": "six.",
+     "startMs": 9860,
+     "endMs": 10400,
+     "phonemes": [
+      {
+       "p": "S",
+       "startMs": 9860,
+       "endMs": 10022
+      },
+      {
+       "p": "IH1",
+       "startMs": 10022,
+       "endMs": 10130
+      },
+      {
+       "p": "K",
+       "startMs": 10130,
+       "endMs": 10238
+      },
+      {
+       "p": "S",
+       "startMs": 10238,
+       "endMs": 10400
+      }
+     ]
+    },
+    {
+     "text": "And",
+     "startMs": 10860,
+     "endMs": 11020,
+     "phonemes": [
+      {
+       "p": "AH0",
+       "startMs": 10860,
+       "endMs": 10913
+      },
+      {
+       "p": "N",
+       "startMs": 10913,
+       "endMs": 10969
+      },
+      {
+       "p": "D",
+       "startMs": 10969,
+       "endMs": 11020
+      }
+     ]
+    },
+    {
+     "text": "holding",
+     "startMs": 11020,
+     "endMs": 11340,
+     "phonemes": [
+      {
+       "p": "HH",
+       "startMs": 11020,
+       "endMs": 11064
+      },
+      {
+       "p": "OW1",
+       "startMs": 11064,
+       "endMs": 11166
+      },
+      {
+       "p": "L",
+       "startMs": 11166,
+       "endMs": 11210
+      },
+      {
+       "p": "D",
+       "startMs": 11210,
+       "endMs": 11250
+      },
+      {
+       "p": "IH0",
+       "startMs": 11250,
+       "endMs": 11289
+      },
+      {
+       "p": "NG",
+       "startMs": 11289,
+       "endMs": 11340
+      }
+     ]
+    },
+    {
+     "text": "hands...",
+     "startMs": 11340,
+     "endMs": 11930,
+     "phonemes": [
+      {
+       "p": "HH",
+       "startMs": 11340,
+       "endMs": 11433
+      },
+      {
+       "p": "AE1",
+       "startMs": 11433,
+       "endMs": 11627
+      },
+      {
+       "p": "N",
+       "startMs": 11627,
+       "endMs": 11720
+      },
+      {
+       "p": "D",
+       "startMs": 11720,
+       "endMs": 11806
+      },
+      {
+       "p": "Z",
+       "startMs": 11806,
+       "endMs": 11930
       }
      ]
     },
     {
      "text": "takes",
-     "startMs": 10400,
-     "endMs": 10600,
+     "startMs": 14040,
+     "endMs": 14300,
      "phonemes": [
       {
        "p": "T",
-       "startMs": 10400,
-       "endMs": 10425
+       "startMs": 14040,
+       "endMs": 14086
       },
       {
-       "p": "EY",
-       "startMs": 10475,
-       "endMs": 10525
+       "p": "EY1",
+       "startMs": 14086,
+       "endMs": 14177
       },
       {
        "p": "K",
-       "startMs": 10525,
-       "endMs": 10575
+       "startMs": 14177,
+       "endMs": 14226
       },
       {
        "p": "S",
-       "startMs": 10575,
-       "endMs": 10600
+       "startMs": 14226,
+       "endMs": 14300
       }
      ]
     },
     {
      "text": "up",
-     "startMs": 10675,
-     "endMs": 10775,
+     "startMs": 14300,
+     "endMs": 14480,
      "phonemes": [
       {
-       "p": "AH",
-       "startMs": 10675,
-       "endMs": 10725
+       "p": "AH1",
+       "startMs": 14300,
+       "endMs": 14390
       },
       {
        "p": "P",
-       "startMs": 10725,
-       "endMs": 10775
+       "startMs": 14390,
+       "endMs": 14480
       }
      ]
     },
     {
-     "text": "room",
-     "startMs": 10825,
-     "endMs": 11850,
+     "text": "room.",
+     "startMs": 14480,
+     "endMs": 14820,
      "phonemes": [
       {
        "p": "R",
-       "startMs": 10825,
-       "endMs": 10875
+       "startMs": 14480,
+       "endMs": 14567
       },
       {
-       "p": "UW",
-       "startMs": 10975,
-       "endMs": 11100
+       "p": "UW1",
+       "startMs": 14567,
+       "endMs": 14726
       },
       {
        "p": "M",
-       "startMs": 11100,
-       "endMs": 11850
+       "startMs": 14726,
+       "endMs": 14820
       }
      ]
     }

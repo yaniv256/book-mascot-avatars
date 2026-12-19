@@ -1,6 +1,6 @@
 {
  "bounce": {
   "dir": "clips/",
-  "made": "kokoro/am_puck via bounce-avatar tools/make-clip.py (not Babel3 'bounce' voice)"
+  "made": "babel3 'bounce' voice: DeepInfra chatterbox-turbo cloned from bounce-avatar voice.wav (sha256 d18844d0...), Babel3 alignment, via realtimevoice.dev/bounce/speak"
  }
 }
