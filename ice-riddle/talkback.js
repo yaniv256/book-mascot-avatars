@@ -31,11 +31,26 @@
         function () { return { status: 0, data: {} }; })
       .finally(function () { clearTimeout(t); });
   }
+  function codeOf(r) { var d = r.data || {}; return typeof d.error === "string" ? d.error : d.error && d.error.code; }
+  /* a fresh room's tutor takes 5-8 s to start: 502 tutor_refused / 503 tutor_not_ready mean "not yet", never "full".
+     Retry the SAME call on the same session (1, 2, 3, 3... s, about 20 s in all); only error:'capacity' is capacity. */
+  function warm(r) { return (r.status === 502 || r.status === 503) && codeOf(r) !== "capacity"; }
+  function patient(method, path, body) {
+    var waits = [1000, 2000, 3000, 3000, 3000, 4000, 4000], i = 0;
+    return (function go() {
+      return call(method, path, body).then(function (r) {
+        if (!warm(r) || i >= waits.length) return r;
+        if (busy) status("Warming up…", "thinking");
+        return new Promise(function (ok) { setTimeout(ok, waits[i++]); }).then(go);
+      });
+    })();
+  }
   /* an HTTP failure -> {stop, text}; the server's own text when it sends one */
   function failure(r) {
     var d = r.data || {}, code = typeof d.error === "string" ? d.error : d.error && d.error.code, own = typeof d.text === "string" && d.text;
     if (r.status === 0) return MSG.net;
-    if (r.status === 503) return own || MSG.capacity;
+    if (r.status === 503) return code === "capacity" ? (own || MSG.capacity) : MSG.net;
+    if (r.status === 502) return MSG.net;
     if (r.status === 429) return own || MSG.limit;
     if (r.status === 403) return MSG.off;
     if (r.status === 400 && /^(unknown_lab|unknown_voice|unsupported_voice)$/.test(code)) return MSG.voice;
@@ -57,7 +72,7 @@
   function attach(session, voice) {
     return waitState().then(function (st) {
       var controls = st ? { temperature: st.temperature, bonds: st.bonds } : {};
-      return call("POST", "/lab", { session: session, lab: LAB, controls: controls }).then(function (r) {
+      return patient("POST", "/lab", { session: session, lab: LAB, controls: controls }).then(function (r) {
         if (r.status !== 200) throw r;
         sess = session; voiceOf = voice; reported = controls; poll(pollGen);
         return session;
@@ -162,7 +177,7 @@
     var voice = H.voice(), retried = false;
     function turn() {
       return start(voice).then(function (s) {
-        return call("POST", "/turn", { session: s, lab: LAB, text: text, source: source, heardAt: Date.now() });
+        return patient("POST", "/turn", { session: s, lab: LAB, text: text, source: source, heardAt: Date.now() });
       }).then(function (r) {
         if (r.status === 409 && !retried) { retried = true; endSession(); return turn(); }
         if (r.status !== 200) throw r;
