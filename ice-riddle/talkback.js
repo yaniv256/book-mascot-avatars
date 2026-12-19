@@ -208,6 +208,12 @@
     $("foot-ai").textContent = FOOT_ON;
     mic();
     $("tb-row").addEventListener("submit", function (e) { e.preventDefault(); ask($("tb-q").value, "typed"); });
+    /* leaving the page frees the session's slot at once (sessions are capped per IP while they live) */
+    window.addEventListener("pagehide", function () {
+      if (!sess || !navigator.sendBeacon) return;
+      navigator.sendBeacon(API + "/end", new Blob([JSON.stringify({ session: sess })], { type: "application/json" }));
+      sess = null; voiceOf = null; starting = null; pollGen++;
+    });
   }
   /* the gate: one probe per page load; its session is kept for the first question */
   function init(host) {
