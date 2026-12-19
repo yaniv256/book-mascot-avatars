@@ -61,6 +61,12 @@ The live page (`index.html`) offers three sources for his speech and its lip-syn
 - **API** (live): speech from DeepInfra (Chatterbox Turbo, his voice cloned from `voice.wav`), word and phoneme times from Babel3's
   alignment API, both called by `server/bounce-voice.mjs`. The server needs a DeepInfra key and a Babel3 API secret (`b3sk_...`,
   scoped to `voice:alignments`, with its own spending limit), read from `server/.env` (see `server/.env.example`).
+  **Per-avatar voices:** `POST /speak {text, voice}` speaks in any of the 13 Babel3 avatar voices (`bounce`, `botanist`, `comedian`, `editor`,
+  `firefighter`, `gamedev`, `listener`, `mathematician`, `philosopher`, `poet`, `professor`, `singer`, `violinist`; default `bounce`),
+  pinned with their avatar ids, sample hashes and DeepInfra voice names from Babel3's avatar library (release 168) in `server/voices.json`.
+  The samples are registered at DeepInfra offline (`tools/register-voices.mjs <samples dir>`; the samples are not public and are not in
+  this repo); the server only finds each id by its pinned name and caches it in `server/.voice-ids/`. Unknown voice: 400 `unknown_voice`;
+  voice not registered in the account: 503 `voice_unavailable` (never another voice instead).
 - **This device** (`device.js`): both run in the visitor's browser, nothing leaves it. Chatterbox Turbo as ONNX on WebGPU (about
   500 MB, downloaded once) and a wasm forced aligner, from Babel3's open-source browser code (`vendor/babel3/`, Apache-2.0, unmodified).
   Needs Chrome or Edge with WebGPU; the first sentence is slow.

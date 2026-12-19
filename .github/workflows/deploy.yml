@@ -32,6 +32,8 @@ jobs:
         run: node tests/align-retry.mjs
       - name: the voice still plays when alignment is unavailable (503), with times from the text
         run: node tests/align-unavailable.mjs
+      - name: per-avatar voices (pinned table, register once, unknown 400, bad sample 503)
+        run: node tests/voices.mjs
   deploy:
     needs: check
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'

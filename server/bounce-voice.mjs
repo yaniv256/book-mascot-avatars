@@ -1,4 +1,4 @@
-// bounce-voice.mjs: Bounce's voice for a plain web page. POST /speak {text} -> {wav (base64), sampleRate, words: [{text, startMs, endMs, phonemes}]}
+// bounce-voice.mjs: Bounce's voice for a plain web page. POST /speak {text, voice?} -> {wav (base64), sampleRate, words: [{text, startMs, endMs, phonemes}]}
 // The page plays the wav and sends the words to frame.html as its timeline (see ../host.html). Node 20+, no dependencies.
 //
 // Two ways to make the speech, chosen by BOUNCE_VOICE in .env (see .env.example):
@@ -10,7 +10,7 @@
 //
 //   node server/bounce-voice.mjs            serves the repo's page and /speak on BOUNCE_PORT (default 8787)
 import { createServer } from 'node:http';
-import { readFileSync, writeFileSync, existsSync, createReadStream, statSync } from 'node:fs';
+import { readFileSync, writeFileSync, existsSync, createReadStream, statSync, mkdirSync } from 'node:fs';
 import { join, extname, dirname, normalize } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -33,8 +33,31 @@ async function deepinfraVoiceId() {
   const d = await r.json(); if (!r.ok || !d.voice_id) throw new Error('deepinfra voice add: ' + r.status + ' ' + JSON.stringify(d).slice(0, 200));
   writeFileSync(cache, d.voice_id); return d.voice_id;
 }
-async function hostedSpeech(text) {
-  const voice = await deepinfraVoiceId();
+// ---- per-avatar voices (the Babel3 avatar standard: each avatar speaks in its own voice). server/voices.json pins the 13 Babel3 avatar
+// voices (library release 168): avatar id, sample sha256 and the DeepInfra voice name the sample was registered under, offline, by
+// tools/register-voices.mjs. This server never downloads or registers a sample: it finds the id by that exact name in the account.
+// The request's voice is only a key into the table. The deploy installs only this file, so the table is copied here (tests/voices.mjs
+// checks it equals server/voices.json); BOUNCE_VOICES_FILE lets an operator (and the tests) use another file of the same shape.
+const VOICES = E.BOUNCE_VOICES_FILE ? JSON.parse(readFileSync(E.BOUNCE_VOICES_FILE, 'utf8')).voices : {"botanist":{"sample_sha256":"c9563563d9031b142331390c4c835df81abc12463b992db564103c1edfb752cb","deepinfra_name":"b3-avatar-botanist-c9563563"},"bounce":{"sample_sha256":"d18844d012f7d4d3e584616f46d221dbb90ffecb60968250d530dc1c1197c502","deepinfra_name":"bounce-avatar-voice"},"comedian":{"sample_sha256":"b275d65fe039c239a8efa325125e831d2184c3a1f35fb7271d5a990cc7c45f49","deepinfra_name":"b3-avatar-comedian-b275d65f"},"editor":{"sample_sha256":"f33e42b7b91f0c7e305ef193be0c34ac2288fd232741dec22d807949e9854a94","deepinfra_name":"b3-avatar-editor-f33e42b7"},"firefighter":{"sample_sha256":"f953721f4fd90787aec97c3ff380e3e96a920f24356455e4ec9cbecc011ea309","deepinfra_name":"b3-avatar-firefighter-f953721f"},"gamedev":{"sample_sha256":"65405de9e7a07f7184a8d6ac63316dc0991419c97f7cae81143faffa57c9ccb6","deepinfra_name":"b3-avatar-gamedev-65405de9"},"listener":{"sample_sha256":"1edcd37b906af91d0001774101db77d77598eef50f9335b758ad04d3450a3c40","deepinfra_name":"b3-avatar-listener-1edcd37b"},"mathematician":{"sample_sha256":"b95a2d2977e553886bbbe4a09f7119b15895e1d059eefedb023e248cf2765322","deepinfra_name":"b3-avatar-mathematician-b95a2d29"},"philosopher":{"sample_sha256":"bd7d45e83df722789016e3570e958901606ab5b4fe3a5a52ae7f9ac3efb53823","deepinfra_name":"b3-avatar-philosopher-bd7d45e8"},"poet":{"sample_sha256":"7296d7f092ae903b8389cf79221e72ecd8c5f87e3a4f3a6e3312465cc807ca58","deepinfra_name":"b3-avatar-poet-7296d7f0"},"professor":{"sample_sha256":"cb4dd657540b462a7f93a295194c541a3827f8b54c5a9a2ae9a72342bdd4b210","deepinfra_name":"b3-avatar-professor-cb4dd657"},"singer":{"sample_sha256":"8e06212a19b6b9eebfcf83f1e9f67c1ad9fb088d7b4f7b318670fd7941b4c054","deepinfra_name":"b3-avatar-singer-8e06212a"},"violinist":{"sample_sha256":"9be320f3ad9c8597efaf0fdee9658ec6e448ef88de986481f528c42235c4ec8b","deepinfra_name":"b3-avatar-violinist-9be320f3"}};
+const pending = new Map();
+function voiceUnavailable(why) { const e = new Error('voice unavailable: ' + why); e.code = 503; return e; }
+async function avatarVoiceId(name) {
+  const dir = join(ROOT, 'server', '.voice-ids'), cache = join(dir, name);
+  if (existsSync(cache)) return readFileSync(cache, 'utf8').trim();
+  const r = await fetch((E.DEEPINFRA_URL || 'https://api.deepinfra.com') + '/v1/voices', { headers: { authorization: 'Bearer ' + need('DEEPINFRA_API_KEY') } });
+  if (!r.ok) throw voiceUnavailable('deepinfra voices: ' + r.status);
+  const hit = ((await r.json()).voices || []).find((v) => v.name === name);
+  if (!hit || !hit.voice_id) throw voiceUnavailable(name + ' is not registered in this DeepInfra account (tools/register-voices.mjs)');
+  mkdirSync(dir, { recursive: true }); writeFileSync(cache, hit.voice_id); return hit.voice_id;
+}
+function voiceId(voice) {
+  if (voice === 'bounce') return deepinfraVoiceId();
+  const name = VOICES[voice].deepinfra_name;
+  if (!pending.has(name)) pending.set(name, avatarVoiceId(name).finally(() => pending.delete(name)));
+  return pending.get(name);
+}
+async function hostedSpeech(text, name = 'bounce') {
+  const voice = await voiceId(name);   // only ids from DeepInfra or our own caches reach the speech call, never the request's string
   const r = await fetch((E.DEEPINFRA_URL || 'https://api.deepinfra.com') + '/v1/openai/audio/speech', { method: 'POST', headers: { authorization: 'Bearer ' + need('DEEPINFRA_API_KEY'), 'content-type': 'application/json' },
     body: JSON.stringify({ model: 'ResembleAI/chatterbox-turbo', input: text, voice, response_format: 'wav' }) });
   if (!r.ok) throw new Error('deepinfra speech: ' + r.status + ' ' + (await r.text()).slice(0, 200));
@@ -85,11 +108,11 @@ function cost(text, seconds, alignUsdReported) {
   const c = (usd) => Number((usd * 100).toPrecision(3));
   return { speech_cents: c(speechUsd), align_cents: c(alignUsd), total_cents: c(speechUsd + alignUsd), chars: text.length, audio_seconds: Number(seconds.toFixed(2)), align_measured: typeof alignUsdReported === 'number' };
 }
-async function speak(text, via) {
+async function speak(text, via, voice = 'bounce') {
   via = via || (MODE === 'local' ? 'host' : 'api');
   if (!SOURCES.includes(via)) { const e = new Error('source ' + via + ' not offered here'); e.code = 409; throw e; }
-  if (via === 'host') return localSpeak(text);
-    const wav = await hostedSpeech(text);
+  if (via === 'host') { if (voice !== 'bounce') { const e = new Error('the local source speaks only bounce'); e.code = 409; throw e; } return localSpeak(text); }
+  const wav = await hostedSpeech(text, voice);
   // Alignment can be unavailable (the voice API answers 503 alignment_unavailable when its worker is down): the voice
   // still plays, and the page times the mouth from the text instead (words: null, align_unavailable says why).
   let words = null, alignWhy = null;
@@ -110,9 +133,10 @@ createServer(async (req, res) => { try {
     const ip = req.headers['x-bounce-client'] || req.socket.remoteAddress   /* set by the proxy (nginx: the visitor's address as Cloudflare saw it); never a header the visitor can write */, now = Date.now();
     const h = (hits.get(ip) || []).filter((t) => now - t < 60000); if (h.length >= PER_MIN) return send(429, { error: 'too many requests' }); h.push(now); hits.set(ip, h);
     let body = ''; for await (const c of req) { body += c; if (body.length > 4096) return send(413, { error: 'too long' }); }
-    let text = ''; try { text = String(JSON.parse(body).text || '').trim(); } catch { return send(400, { error: 'bad json' }); }
+    let text = '', voice = 'bounce'; try { const j = JSON.parse(body); text = String(j.text || '').trim(); if (j.voice !== undefined && j.voice !== null) voice = String(j.voice); } catch { return send(400, { error: 'bad json' }); }
+    if (!Object.hasOwn(VOICES, voice)) return send(400, { error: 'unknown_voice' });
     if (!text || text.length > MAX_CHARS) return send(400, { error: `text 1..${MAX_CHARS} characters` });
-    try { return send(200, await speak(text, u.searchParams.get('via'))); } catch (e) { if (e.code === 409) return send(409, { error: e.message }); console.error(e.message); return send(502, { error: 'voice unavailable' }); }
+    try { return send(200, { voice, ...(await speak(text, u.searchParams.get('via'), voice)) }); } catch (e) { if (e.code === 409) return send(409, { error: e.message }); if (e.code === 503) { console.error(e.message); return send(503, { error: 'voice_unavailable' }); } console.error(e.message); return send(502, { error: 'voice unavailable' }); }
   }
   if (req.method === 'GET' && u.pathname === '/health') return send(200, { ok: true, voice: MODE, sources: SOURCES, off: OFF });
   if (req.method !== 'GET' || !PUBLIC.test(u.pathname)) return send(404, { error: 'not found' });
