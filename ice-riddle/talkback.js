@@ -7,7 +7,7 @@
 (function () {
   "use strict";
   var API = "/api/bounce", LAB = { id: "ice-riddle", generation: 1 }, TIMEOUT = 27000;
-  var FOOT_OFF = "Bounce's lines are scripted; nothing here is an AI tutor yet.";
+  var FOOT_OFF = "The lesson lines are scripted and pre-recorded, each character in its own voice; nothing here is an AI tutor yet.";
   var FOOT_ON = "The lesson lines are scripted. Answers to your questions come from an AI tutor (Qwen), and it can be wrong.";
   var MSG = {
     voice: "This character can't talk yet.",
