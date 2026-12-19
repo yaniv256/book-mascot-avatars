@@ -1,0 +1,826 @@
+{
+ "kind": "thoughts",
+ "place": "lake",
+ "label": "Written in his voice by the face's maker. Text only: the page shows it, or reads it in an inner voice made by a speech model.",
+ "thoughts": [
+  {
+   "id": "lake-turn",
+   "text": "One turn. For no reason. Then back.",
+   "places": [
+    "lake"
+   ],
+   "weight": 6,
+   "moment": "reel"
+  },
+  {
+   "id": "lake-method",
+   "text": "No bait. Eleven years. It is a method.",
+   "places": [
+    "lake"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "lake-wrong",
+   "text": "The fish come up, look, and get it wrong. Differently every morning.",
+   "places": [
+    "lake"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "lake-water",
+   "text": "The lake has not decided whether it is water or sky.",
+   "places": [
+    "lake"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "lake-float",
+   "text": "The float stands like a student who has done the reading.",
+   "places": [
+    "lake"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "lake-again",
+   "text": "Out here nobody needs me to say again.",
+   "places": [
+    "lake"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "lake-cold",
+   "text": "Tea cold. Also a method.",
+   "places": [
+    "lake"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "lake-heron",
+   "text": "The heron is doing nothing, rather better than I do.",
+   "places": [
+    "lake"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "lake-excellent",
+   "text": "Wind in one turn. Let it out. Nothing changes. Excellent.",
+   "places": [
+    "lake"
+   ],
+   "weight": 3,
+   "moment": "reel"
+  },
+  {
+   "id": "lake-rings",
+   "text": "Three rings. They reach the boat quite politely.",
+   "places": [
+    "lake"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lake-interesting",
+   "text": "Wrong. But wrong in an interesting way.",
+   "places": [
+    "lake"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lake-mist",
+   "text": "The mist lifts at seven. It always overestimates itself.",
+   "places": [
+    "lake"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lake-committee",
+   "text": "The reel clicks. Like a committee agreeing.",
+   "places": [
+    "lake"
+   ],
+   "weight": 3,
+   "moment": "reel"
+  },
+  {
+   "id": "lake-nosed",
+   "text": "A fish nosed the hook, then reconsidered. Promising.",
+   "places": [
+    "lake"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lake-essay",
+   "text": "Out here nobody brings me an essay.",
+   "places": [
+    "lake"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "lake-reeds",
+   "text": "The reeds are making the same argument as yesterday.",
+   "places": [
+    "lake"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lake-obeys",
+   "text": "In. Out. The line does as it is told. Unlike most things.",
+   "places": [
+    "lake"
+   ],
+   "weight": 3,
+   "moment": "reel"
+  },
+  {
+   "id": "lake-record",
+   "text": "I have caught nothing for eleven years. A distinguished record.",
+   "places": [
+    "lake"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lake-hurry",
+   "text": "Breathe. The lake is in no hurry, and neither, today, am I.",
+   "places": [
+    "lake"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "lake-oars",
+   "text": "The oars are shipped. So is the week.",
+   "places": [
+    "lake"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lake-joke",
+   "text": "My colleagues think this is a joke. That is why it works.",
+   "places": [
+    "lake"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lake-hands",
+   "text": "Cold hands. Warm opinions.",
+   "places": [
+    "lake"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lake-offended",
+   "text": "If something bit now, I would be quite offended.",
+   "places": [
+    "lake"
+   ],
+   "weight": 3,
+   "moment": "reel"
+  },
+  {
+   "id": "lake-duck",
+   "text": "A duck lands. Poor form. But it lands.",
+   "places": [
+    "lake"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lake-reflection",
+   "text": "The water corrects my reflection. Without comment.",
+   "places": [
+    "lake"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lake-morning",
+   "text": "Again, I would say to a student. I say it to the morning instead.",
+   "places": [
+    "lake"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lake-sun",
+   "text": "The sun is late. I will not mark it down.",
+   "places": [
+    "lake"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lake-silence",
+   "text": "Silence, done properly.",
+   "places": [
+    "lake"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lake-egg-bare",
+   "text": "Once a fish took the bare hook. I let it go. It had misunderstood.",
+   "places": [
+    "lake"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "lake-egg-watching",
+   "text": "If you are watching me fish, you have even less to do than I have. Good.",
+   "places": [
+    "lake"
+   ],
+   "weight": 1,
+   "moment": "reel",
+   "rare": true
+  },
+  {
+   "id": "lake-egg-teacher",
+   "text": "I was a terrible student. My teacher said, do it again. I am still doing it.",
+   "places": [
+    "lake"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "lake-unforced",
+   "text": "The mist moves to the left. An unforced error.",
+   "places": [
+    "lake"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "lake-onefoot",
+   "text": "The heron has moved one foot. A major development.",
+   "places": [
+    "lake"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "lake-posture",
+   "text": "The float dips, recovers. Good posture under pressure.",
+   "places": [
+    "lake"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "lake-footnote",
+   "text": "Half a turn. A footnote.",
+   "places": [
+    "lake"
+   ],
+   "weight": 6,
+   "moment": "reel"
+  },
+  {
+   "id": "lake-lid",
+   "text": "Tea in the thermos cap. A lid pretending to be a cup. It passes.",
+   "places": [
+    "lake"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "lake-bank",
+   "text": "The far bank is still asleep. I shall not wake it.",
+   "places": [
+    "lake"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "lake-punctuation",
+   "text": "The oars drip, then stop. Punctuation.",
+   "places": [
+    "lake"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "lake-beststudent",
+   "text": "The float. Red. Upright. Still my best student.",
+   "places": [
+    "lake"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "lake-lecture",
+   "text": "The lake says nothing. The finest lecture I have attended.",
+   "places": [
+    "lake"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "lake-planned",
+   "text": "Nothing has happened for some time. Exactly as planned.",
+   "places": [
+    "lake"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "lake-agrees",
+   "text": "A quarter turn. I have changed my mind about nothing.",
+   "places": [
+    "lake"
+   ],
+   "weight": 6,
+   "moment": "reel"
+  },
+  {
+   "id": "lake-thinner",
+   "text": "The mist is thinner. It is losing the argument.",
+   "places": [
+    "lake"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "lake-dragonfly",
+   "text": "A dragonfly lands on the oar. A correct landing. Full marks.",
+   "places": [
+    "lake"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lake-thinksbetter",
+   "text": "A breeze. The lake ripples, then thinks better of it.",
+   "places": [
+    "lake"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lake-writing",
+   "text": "That fish has come up four mornings running. I believe it is writing about me.",
+   "places": [
+    "lake"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lake-lectures",
+   "text": "The line on the spool is the same line as eleven years ago. Rather like my lectures.",
+   "places": [
+    "lake"
+   ],
+   "weight": 3,
+   "moment": "reel"
+  },
+  {
+   "id": "lake-spectacles",
+   "text": "I left my spectacles on the shore. The lake is a watercolour. I approve.",
+   "places": [
+    "lake"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lake-asleep",
+   "text": "My students are asleep. All of them. Possibly still in my lecture.",
+   "places": [
+    "lake"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lake-bell",
+   "text": "The church bell across the water. Seven strokes. Accurate.",
+   "places": [
+    "lake"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lake-frog",
+   "text": "A frog has given its opinion. It was brief.",
+   "places": [
+    "lake"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lake-bread",
+   "text": "Bread in my coat pocket. Not for the fish. For me. They know.",
+   "places": [
+    "lake"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lake-consensus",
+   "text": "The reeds lean east. Consensus without evidence.",
+   "places": [
+    "lake"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lake-swan",
+   "text": "A swan passes without looking at me. We have an understanding.",
+   "places": [
+    "lake"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lake-aloud",
+   "text": "Rings from nothing. A fish thinking aloud.",
+   "places": [
+    "lake"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lake-biography",
+   "text": "My coat smells of chalk and lake. A complete biography.",
+   "places": [
+    "lake"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lake-gloves",
+   "text": "No gloves. On principle. The principle is now under review.",
+   "places": [
+    "lake"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lake-bare",
+   "text": "I reel in to look at the hook. Still bare. Still right.",
+   "places": [
+    "lake"
+   ],
+   "weight": 3,
+   "moment": "reel"
+  },
+  {
+   "id": "lake-firstsentence",
+   "text": "The sun touches the water. Late, but a good first sentence.",
+   "places": [
+    "lake"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lake-thesis",
+   "text": "A dog barks on the far shore. Twice. A short thesis.",
+   "places": [
+    "lake"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lake-egg",
+   "text": "A boiled egg in my pocket. Peeling it is the morning's main event.",
+   "places": [
+    "lake"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lake-otter",
+   "text": "An otter, briefly. It did not stay for questions.",
+   "places": [
+    "lake"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lake-tenure",
+   "text": "A log floats past, very slowly, as if it had tenure.",
+   "places": [
+    "lake"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lake-darker",
+   "text": "The water under the boat is darker than the water anywhere else. As it should be.",
+   "places": [
+    "lake"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lake-turns",
+   "text": "I turn the handle. The morning turns a little with it.",
+   "places": [
+    "lake"
+   ],
+   "weight": 3,
+   "moment": "reel"
+  },
+  {
+   "id": "lake-kingfisher",
+   "text": "A kingfisher. Blue, and gone. That is how to give a talk.",
+   "places": [
+    "lake"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lake-oarlock",
+   "text": "The oarlock creaks. It has creaked since I was forty. We have both stopped apologising.",
+   "places": [
+    "lake"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lake-father",
+   "text": "My father fished with bait. He caught a great deal. He was not happier.",
+   "places": [
+    "lake"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lake-count",
+   "text": "I count the rings. I lose count. I let them win.",
+   "places": [
+    "lake"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lake-oil",
+   "text": "The reel wants oil. Like a good student, it complains, then works.",
+   "places": [
+    "lake"
+   ],
+   "weight": 3,
+   "moment": "reel"
+  },
+  {
+   "id": "lake-agree",
+   "text": "The cold tea and I agree on most things.",
+   "places": [
+    "lake"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lake-nod",
+   "text": "The heron and I have exchanged a nod. Possibly.",
+   "places": [
+    "lake"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lake-essays",
+   "text": "I marked forty essays on Friday. The lake has none.",
+   "places": [
+    "lake"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lake-unasked",
+   "text": "A fish came up, looked at the float, and left. A good question, unasked.",
+   "places": [
+    "lake"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lake-blue",
+   "text": "The sky has finished deciding. Blue. Unremarkable. Correct.",
+   "places": [
+    "lake"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lake-boots",
+   "text": "Wet boots. A small, earned discomfort.",
+   "places": [
+    "lake"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lake-duckcloud",
+   "text": "One cloud, trying very hard to resemble a duck. Wrong, but promising.",
+   "places": [
+    "lake"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lake-oar",
+   "text": "In. Out. Like an oar. Slowly.",
+   "places": [
+    "lake"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lake-point",
+   "text": "Even the reel is quiet now. It has made its point.",
+   "places": [
+    "lake"
+   ],
+   "weight": 3,
+   "moment": "reel"
+  },
+  {
+   "id": "lake-redpen",
+   "text": "A red pen in my pocket. Habit. There is nothing here to correct.",
+   "places": [
+    "lake"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lake-hypothesis",
+   "text": "In the mist the boat could be anywhere. A pleasing hypothesis.",
+   "places": [
+    "lake"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lake-sabbatical",
+   "text": "A gull, very far from the sea. Lost, or on sabbatical.",
+   "places": [
+    "lake"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lake-footnotes",
+   "text": "Midges over the water, in small clouds. Footnotes to the morning.",
+   "places": [
+    "lake"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lake-slack",
+   "text": "A little slack in the line. I leave it. Everyone deserves a little slack before seven.",
+   "places": [
+    "lake"
+   ],
+   "weight": 3,
+   "moment": "reel"
+  },
+  {
+   "id": "lake-egg-could",
+   "text": "Once a year I bring bait. I do not use it. I want the fish to know I could.",
+   "places": [
+    "lake"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "lake-egg-paper",
+   "text": "If I ever catch something I shall have to write a paper. I would rather not.",
+   "places": [
+    "lake"
+   ],
+   "weight": 1,
+   "moment": "reel",
+   "rare": true
+  },
+  {
+   "id": "lake-egg-colleagues",
+   "text": "The heron has been on that bank for eleven years too. Neither of us has caught anything. We are colleagues.",
+   "places": [
+    "lake"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "lake-egg-letter",
+   "text": "My first student wrote to me last year. One word. Again. I wrote back. Again. That was the whole correspondence.",
+   "places": [
+    "lake"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "lake-egg-gone",
+   "text": "Some mornings the mist lifts and the lake has gone with it. Then it comes back. I have never mentioned it.",
+   "places": [
+    "lake"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "lake-egg-posture",
+   "text": "You there, watching. Your posture is acceptable. Do it again.",
+   "places": [
+    "lake"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  }
+ ]
+}

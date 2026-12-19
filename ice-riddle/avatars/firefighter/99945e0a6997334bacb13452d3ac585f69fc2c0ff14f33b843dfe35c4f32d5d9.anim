@@ -1,0 +1,826 @@
+{
+ "kind": "thoughts",
+ "place": "cab",
+ "label": "Written in his voice by the face's maker. Text only: the page shows it, or reads it in an inner voice made by a speech model.",
+ "thoughts": [
+  {
+   "id": "cab-twenty",
+   "text": "Twenty minutes. Eat. Drink. Breathe.",
+   "places": [
+    "cab"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "cab-quiet",
+   "text": "Quiet in here is enormous.",
+   "places": [
+    "cab"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "cab-hands",
+   "text": "Hands still buzzing.",
+   "places": [
+    "cab"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "cab-ridge",
+   "text": "Low and orange. Not angry tonight.",
+   "places": [
+    "cab"
+   ],
+   "weight": 6,
+   "moment": "glance"
+  },
+  {
+   "id": "cab-uncle",
+   "text": "My uncle watched weather like this. Respect, no fear.",
+   "places": [
+    "cab"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "cab-glass",
+   "text": "Ash on the glass. Leave it.",
+   "places": [
+    "cab"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "cab-nothing",
+   "text": "Thinking of nothing. That's the rest.",
+   "places": [
+    "cab"
+   ],
+   "weight": 6,
+   "moment": "settle"
+  },
+  {
+   "id": "cab-order",
+   "text": "Water first. Then the sandwich. Then the ridge.",
+   "places": [
+    "cab"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "cab-egg-drive",
+   "text": "One day I'll drive this cab somewhere with no fire. Just to see it.",
+   "places": [
+    "cab"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "cab-flat",
+   "text": "Hands flat on my knees. Let them shake it out.",
+   "places": [
+    "cab"
+   ],
+   "weight": 6,
+   "moment": "fingers"
+  },
+  {
+   "id": "cab-steady",
+   "text": "Orange line on the ridge. Slow. Steady. Fine.",
+   "places": [
+    "cab"
+   ],
+   "weight": 6,
+   "moment": "glance"
+  },
+  {
+   "id": "cab-drinkall",
+   "text": "Warm water from the bottle. Drink it all.",
+   "places": [
+    "cab"
+   ],
+   "weight": 6,
+   "moment": "sip"
+  },
+  {
+   "id": "cab-spring",
+   "text": "Seat's torn. Spring in my back. Best seat I've had all day.",
+   "places": [
+    "cab"
+   ],
+   "weight": 6,
+   "moment": "settle"
+  },
+  {
+   "id": "cab-hood",
+   "text": "Saw's out on the hood. Cooling. Me too.",
+   "places": [
+    "cab"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "cab-dash",
+   "text": "Dash light's the only light. Green. Easy on the eyes.",
+   "places": [
+    "cab"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "cab-almost",
+   "text": "Fingers stopped. Almost.",
+   "places": [
+    "cab"
+   ],
+   "weight": 6,
+   "moment": "fingers"
+  },
+  {
+   "id": "cab-fireflies",
+   "text": "Sparks going up off that snag. Fireflies with bad ideas.",
+   "places": [
+    "cab"
+   ],
+   "weight": 6,
+   "moment": "glance"
+  },
+  {
+   "id": "cab-calm",
+   "text": "Radio's low. Division's calm.",
+   "places": [
+    "cab"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "cab-gulp",
+   "text": "Gulp. Gulp. Breathe. Gulp.",
+   "places": [
+    "cab"
+   ],
+   "weight": 6,
+   "moment": "sip"
+  },
+  {
+   "id": "cab-orange",
+   "text": "Close my eyes. Still see the orange.",
+   "places": [
+    "cab"
+   ],
+   "weight": 6,
+   "moment": "settle"
+  },
+  {
+   "id": "cab-winding",
+   "text": "Buzz in the fingers going down. Like the saw winding off.",
+   "places": [
+    "cab"
+   ],
+   "weight": 6,
+   "moment": "fingers"
+  },
+  {
+   "id": "cab-tired",
+   "text": "Ridge looks tired too.",
+   "places": [
+    "cab"
+   ],
+   "weight": 6,
+   "moment": "glance"
+  },
+  {
+   "id": "cab-job",
+   "text": "Rest is a job. Doing it right.",
+   "places": [
+    "cab"
+   ],
+   "weight": 6,
+   "moment": "settle"
+  },
+  {
+   "id": "cab-yellow",
+   "text": "Yellow shirt's black now. Shirt's done more than me.",
+   "places": [
+    "cab"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "cab-stars",
+   "text": "Stars over the smoke. Didn't know they were there.",
+   "places": [
+    "cab"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "cab-jerky",
+   "text": "Jerky. Tastes like smoke. Everything does.",
+   "places": [
+    "cab"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "cab-gloves",
+   "text": "Gloves on the dash. Still shaped like my hands.",
+   "places": [
+    "cab"
+   ],
+   "weight": 3,
+   "moment": "fingers"
+  },
+  {
+   "id": "cab-blue",
+   "text": "Sports drink. Blue. Tastes like nothing on earth.",
+   "places": [
+    "cab"
+   ],
+   "weight": 3,
+   "moment": "sip"
+  },
+  {
+   "id": "cab-useall",
+   "text": "Ten minutes left. Use them all.",
+   "places": [
+    "cab"
+   ],
+   "weight": 3,
+   "moment": "settle"
+  },
+  {
+   "id": "cab-bootson",
+   "text": "Boots on. Never take the boots off on the line.",
+   "places": [
+    "cab"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "cab-dozer",
+   "text": "Dozer lights way up the ridge. Somebody else working.",
+   "places": [
+    "cab"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "cab-ears",
+   "text": "Ears ringing. That's the saw still talking.",
+   "places": [
+    "cab"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "cab-pins",
+   "text": "Blood coming back into my fingers. Pins and needles.",
+   "places": [
+    "cab"
+   ],
+   "weight": 3,
+   "moment": "fingers"
+  },
+  {
+   "id": "cab-east",
+   "text": "Smoke leaning east. Wind's on our side tonight.",
+   "places": [
+    "cab"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "cab-coolglass",
+   "text": "Head on the window. Glass is cool. Good glass.",
+   "places": [
+    "cab"
+   ],
+   "weight": 3,
+   "moment": "settle"
+  },
+  {
+   "id": "cab-map",
+   "text": "Map on the seat with coffee on it. Still reads fine.",
+   "places": [
+    "cab"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "cab-cap",
+   "text": "Bottle cap rolled under the seat. Leave it. Somebody'll find it in five years.",
+   "places": [
+    "cab"
+   ],
+   "weight": 3,
+   "moment": "sip"
+  },
+  {
+   "id": "cab-headlamps",
+   "text": "Headlamps down the line. Little stars on the ground.",
+   "places": [
+    "cab"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "cab-canvas",
+   "text": "Cab smells like old coffee and wet canvas. Home.",
+   "places": [
+    "cab"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "cab-ten",
+   "text": "Count my fingers. Ten. Good.",
+   "places": [
+    "cab"
+   ],
+   "weight": 3,
+   "moment": "fingers"
+  },
+  {
+   "id": "cab-foursix",
+   "text": "In for four, out for six. Somebody taught me that. It works.",
+   "places": [
+    "cab"
+   ],
+   "weight": 3,
+   "moment": "settle"
+  },
+  {
+   "id": "cab-camp",
+   "text": "Sandwich from camp. Bread's dry. Eat it anyway.",
+   "places": [
+    "cab"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "cab-redmoon",
+   "text": "Moon's red through the smoke. Like a stove light.",
+   "places": [
+    "cab"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "cab-dashclock",
+   "text": "Dash clock says two. Body says four.",
+   "places": [
+    "cab"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "cab-ridgelines",
+   "text": "Black under every nail. Ten little ridgelines.",
+   "places": [
+    "cab"
+   ],
+   "weight": 3,
+   "moment": "fingers"
+  },
+  {
+   "id": "cab-fill",
+   "text": "Last of the water. Fill it at the truck.",
+   "places": [
+    "cab"
+   ],
+   "weight": 3,
+   "moment": "sip"
+  },
+  {
+   "id": "cab-ticks",
+   "text": "Sit still. The cab ticks around me.",
+   "places": [
+    "cab"
+   ],
+   "weight": 3,
+   "moment": "settle"
+  },
+  {
+   "id": "cab-buddy",
+   "text": "Owl crossing the headlights. Wrong place, buddy.",
+   "places": [
+    "cab"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "cab-horn",
+   "text": "Horn's worn smooth in the middle. Somebody leaned on it a lot.",
+   "places": [
+    "cab"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "cab-goodsign",
+   "text": "Somebody on the radio asks for coffee at the drop point. Everybody's thinking it.",
+   "places": [
+    "cab"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "cab-flareup",
+   "text": "Flare-up on the left. Lays back down. Okay.",
+   "places": [
+    "cab"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "cab-feeling",
+   "text": "Rub my thumbs over my fingers. Feeling back. Slow.",
+   "places": [
+    "cab"
+   ],
+   "weight": 3,
+   "moment": "fingers"
+  },
+  {
+   "id": "cab-offears",
+   "text": "Shoulders come down off my ears. Took ten minutes.",
+   "places": [
+    "cab"
+   ],
+   "weight": 3,
+   "moment": "settle"
+  },
+  {
+   "id": "cab-embers",
+   "text": "Embers drifting past the window. Slow as moths.",
+   "places": [
+    "cab"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "cab-throat",
+   "text": "Cold water down a hot throat. Best thing all night.",
+   "places": [
+    "cab"
+   ],
+   "weight": 3,
+   "moment": "sip"
+  },
+  {
+   "id": "cab-mirror",
+   "text": "Side mirror shows the dark behind us. Nothing burning there.",
+   "places": [
+    "cab"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "cab-old",
+   "text": "Hands look old tonight. They're fine.",
+   "places": [
+    "cab"
+   ],
+   "weight": 3,
+   "moment": "fingers"
+  },
+  {
+   "id": "cab-everything",
+   "text": "One more minute of nothing. Then everything.",
+   "places": [
+    "cab"
+   ],
+   "weight": 3,
+   "moment": "settle"
+  },
+  {
+   "id": "cab-candy",
+   "text": "Hard candy in the cup holder. From last season. Still good.",
+   "places": [
+    "cab"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "cab-saddle",
+   "text": "Line's holding at the saddle. Good work up there.",
+   "places": [
+    "cab"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "cab-hum",
+   "text": "Engine off. The quiet hums anyway.",
+   "places": [
+    "cab"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "cab-splinter",
+   "text": "Splinter in my thumb from the saw handle. Later.",
+   "places": [
+    "cab"
+   ],
+   "weight": 3,
+   "moment": "fingers"
+  },
+  {
+   "id": "cab-dented",
+   "text": "Bottle's dented from being stepped on. Still holds water.",
+   "places": [
+    "cab"
+   ],
+   "weight": 3,
+   "moment": "sip"
+  },
+  {
+   "id": "cab-resting",
+   "text": "Not asleep. Just resting the eyes.",
+   "places": [
+    "cab"
+   ],
+   "weight": 3,
+   "moment": "settle"
+  },
+  {
+   "id": "cab-between",
+   "text": "Sky's black above. Orange below. Just us in between.",
+   "places": [
+    "cab"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "cab-sticker",
+   "text": "Sticker on the dash from some school visit. A smiling fire truck.",
+   "places": [
+    "cab"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "cab-fist",
+   "text": "Stretch the fingers. Make a fist. Open. Again.",
+   "places": [
+    "cab"
+   ],
+   "weight": 3,
+   "moment": "fingers"
+  },
+  {
+   "id": "cab-stage",
+   "text": "Treeline lit from below. Like a stage.",
+   "places": [
+    "cab"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "cab-stomach",
+   "text": "Sip slow. Stomach's still on the hill.",
+   "places": [
+    "cab"
+   ],
+   "weight": 3,
+   "moment": "sip"
+  },
+  {
+   "id": "cab-number",
+   "text": "Radio hiss. I'll hear my number if it comes.",
+   "places": [
+    "cab"
+   ],
+   "weight": 3,
+   "moment": "settle"
+  },
+  {
+   "id": "cab-sleeping",
+   "text": "Uncle said a fire breathes like a sleeping animal. Tonight it's sleeping.",
+   "places": [
+    "cab"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "cab-heli",
+   "text": "Helicopter's gone home for the night. Sky's ours.",
+   "places": [
+    "cab"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "cab-wheel",
+   "text": "Fingers tapping the wheel. No music. Just waiting.",
+   "places": [
+    "cab"
+   ],
+   "weight": 3,
+   "moment": "fingers"
+  },
+  {
+   "id": "cab-gas",
+   "text": "Saw gas on my hands. Will be till Sunday.",
+   "places": [
+    "cab"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "cab-balance",
+   "text": "Everything aches the same amount. That's balance.",
+   "places": [
+    "cab"
+   ],
+   "weight": 3,
+   "moment": "settle"
+  },
+  {
+   "id": "cab-parked",
+   "text": "Engine parked up the road, lights off. Crew asleep in it. Lucky.",
+   "places": [
+    "cab"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "cab-tastes",
+   "text": "Water tastes like the bottle. Bottle tastes like smoke.",
+   "places": [
+    "cab"
+   ],
+   "weight": 3,
+   "moment": "sip"
+  },
+  {
+   "id": "cab-hour",
+   "text": "Twenty minutes feels like an hour in here. That's the gift.",
+   "places": [
+    "cab"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "cab-wrongway",
+   "text": "Deer eyes at the road edge. Running the wrong way. Go on, then.",
+   "places": [
+    "cab"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "cab-peanuts",
+   "text": "Pocket full of somebody's peanuts. Thank you, somebody.",
+   "places": [
+    "cab"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "cab-dark",
+   "text": "Dark in here. Darker out there. Fine.",
+   "places": [
+    "cab"
+   ],
+   "weight": 3,
+   "moment": "settle"
+  },
+  {
+   "id": "cab-gum",
+   "text": "Gum lost its taste an hour ago. Still chewing.",
+   "places": [
+    "cab"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "cab-egg-smiling",
+   "text": "Saw a face in the flames on the ridge once. Old woman, smiling. Fire's got jokes.",
+   "places": [
+    "cab"
+   ],
+   "weight": 1,
+   "moment": "glance",
+   "rare": true
+  },
+  {
+   "id": "cab-egg-lovesongs",
+   "text": "One quiet night the radio caught a station three states over. Love songs. Whole crew listened.",
+   "places": [
+    "cab"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "cab-egg-snore",
+   "text": "New guy fell asleep in this seat once and snored so loud the captain checked the engine.",
+   "places": [
+    "cab"
+   ],
+   "weight": 1,
+   "moment": "settle",
+   "rare": true
+  },
+  {
+   "id": "cab-egg-remember",
+   "text": "Grandfather said hands remember everything. Mine are telling me about tonight. Slow down, hands.",
+   "places": [
+    "cab"
+   ],
+   "weight": 1,
+   "moment": "fingers",
+   "rare": true
+  },
+  {
+   "id": "cab-egg-bestwater",
+   "text": "Best water I ever drank was from this bottle, on this seat. Wasn't even cold.",
+   "places": [
+    "cab"
+   ],
+   "weight": 1,
+   "moment": "sip",
+   "rare": true
+  },
+  {
+   "id": "cab-egg-wish",
+   "text": "Shooting star right over the fire line. Made a wish for the crew. Not telling.",
+   "places": [
+    "cab"
+   ],
+   "weight": 1,
+   "moment": "glance",
+   "rare": true
+  },
+  {
+   "id": "cab-egg-dash",
+   "text": "Somebody scratched go home safe into the dash, years ago. I touch it every shift.",
+   "places": [
+    "cab"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "cab-egg-hitchhiker",
+   "text": "There's a moth in the cab. The bay's moth? Hitchhiker.",
+   "places": [
+    "cab"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  }
+ ]
+}

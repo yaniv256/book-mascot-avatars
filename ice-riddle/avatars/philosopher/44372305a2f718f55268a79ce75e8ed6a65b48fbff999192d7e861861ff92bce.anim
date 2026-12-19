@@ -1,0 +1,826 @@
+{
+ "kind": "thoughts",
+ "place": "residence",
+ "label": "Written in his voice by the face's maker. Text only: the page shows it, or reads it in an inner voice made by a speech model.",
+ "thoughts": [
+  {
+   "id": "residence-declined",
+   "text": "I walked here to think. So far I have declined to.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-mist",
+   "text": "The mist is entirely present and impossible to hold. I have no answer to that.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-stone",
+   "text": "Stone has opinions about the morning. It keeps them a long time.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-needle",
+   "text": "A pine needle on my knee. The tree has made its point.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-third",
+   "text": "The third question. Let us stay with it a while longer.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-heron",
+   "text": "The heron considers the water with a severity I respect.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-nohurry",
+   "text": "The mist is in no hurry. Neither am I. We will see who wins.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-stick",
+   "text": "My hands sit on the stick the way my father's did. Amusing, every time.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-ripple",
+   "text": "A ripple. Something below has had a thought.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-cold",
+   "text": "The stone took my warmth and gave me its patience. A fair trade.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-farshore",
+   "text": "The far shore is there. Probably. I have only the mist's word.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-breath",
+   "text": "In. Out. The oldest argument I know.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-first",
+   "text": "The first was not a question. It never is.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-second",
+   "text": "The second, they already know. They always do.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-pine",
+   "text": "The pine sways. It agrees with everything, slightly.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-light",
+   "text": "The light comes up as if it had been asked nicely.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-nobody",
+   "text": "Nobody comes before nine. The best hours are unattended.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-walk",
+   "text": "I walked to think. I sat to stop. Both work.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-answer",
+   "text": "An answer is just a question that got tired.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-lake",
+   "text": "The lake keeps its own counsel. I could learn from it.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-spring",
+   "text": "Spring. Everything is starting again, without asking me.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-wrong",
+   "text": "I was wrong once, about this lake. I prefer it now.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-grey",
+   "text": "Grey on grey on grey. The morning is being careful.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-thought",
+   "text": "A thought arrives. I let it sit beside me. It leaves.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-students",
+   "text": "My students would have three questions by now. I have one. It is enough.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-still",
+   "text": "I am perfectly still. The world keeps moving. Fair arrangement.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-severe",
+   "text": "Severe? I am merely paying attention.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-enough",
+   "text": "The water does not try to be more water. Enough.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-coat",
+   "text": "My coat smells of pine now. I will not wash it soon.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-duck",
+   "text": "A duck. Entirely sure of itself. I envy that a little.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-while",
+   "text": "For a while. Everything good is for a while.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-listen",
+   "text": "If I listen long enough, the lake stops pretending to be quiet.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-clouds",
+   "text": "A cloud lies down on the water. Nobody objects.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-reasons",
+   "text": "I have three reasons to go home. None of them are good.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-thoughtbytree",
+   "text": "By noon I will look like a man who has been thought about by a tree.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-heronspoken",
+   "text": "The heron and I have never spoken. We understand each other completely.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-stickfather",
+   "text": "This stick has walked further than I have. Twice over.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-certainty",
+   "text": "Certainty is a fog that thinks it is a wall.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-questionsbetter",
+   "text": "The questions improve with age. The answers just get older.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-disagree",
+   "text": "I disagree with myself before breakfast. It keeps me humble.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-baker",
+   "text": "The baker in the village opens soon. A strong argument for leaving.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-mistleaves",
+   "text": "The mist leaves without saying goodbye. Rude. Instructive.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-knees",
+   "text": "My knees have their own philosophy. It is mostly complaint.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-beginning",
+   "text": "Every morning the lake begins again. No notes from yesterday.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-silence",
+   "text": "Silence is where the third question lives.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-teacher",
+   "text": "My teacher answered every question with a walk. I hated it. I do it now.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-pebble",
+   "text": "A pebble in my shoe. A small, sharp teacher.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-reflection",
+   "text": "The pine in the water is more certain than the pine above me.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-bell",
+   "text": "A bell, far off. Someone has decided it is time. Not me.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-ignorance",
+   "text": "I know less every year. It is going very well.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-bench",
+   "text": "Whoever set this stone here knew what a bench is for.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-book",
+   "text": "I brought a book. It is still closed. The lake is longer.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-ant",
+   "text": "An ant on my shoe, carrying something twice its size. Show-off.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-wind",
+   "text": "The wind changes its mind. I like a mind that does that.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-half",
+   "text": "Half the lake is mist. The other half is waiting its turn.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-fond",
+   "text": "They were good students. I never told them. They knew.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-clever",
+   "text": "Clever is easy. Clear is the work.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-why",
+   "text": "Why? A good start. Then why again. Then we are getting somewhere.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-lost",
+   "text": "I have lost the thread. The lake has not. It never had one.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-patience",
+   "text": "The heron waits for the fish. I wait for the heron. Patience, all the way down.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-old",
+   "text": "I am old enough to enjoy being contradicted.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-footsteps",
+   "text": "Footsteps on the path. They pass. Good. Stay, mist.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-frost",
+   "text": "A little frost on the stone still, in the shade. Winter, leaving slowly.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-dog",
+   "text": "The boy with the dog comes at nine. The dog has better questions.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-sit",
+   "text": "Sitting is underrated. Even by people who do it all day.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-line",
+   "text": "My face has lines from thinking. Or from frowning at the thinking.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-rowing",
+   "text": "Somebody rowed here once. The water forgot at once. Lovely.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-seasons",
+   "text": "Autumn I argue. Winter I listen. Spring I simply sit here.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-proof",
+   "text": "The mist offers no proof. It is persuasive anyway.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-small",
+   "text": "A great question can be asked in very small words.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-stones",
+   "text": "The stones on the shore were mountains once. Patience, again.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-smile",
+   "text": "I am smiling. Nobody saw. Even better.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-harder",
+   "text": "The easy questions are the hard ones. I keep forgetting.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-amused",
+   "text": "I find the universe amusing. I suspect it returns the favour.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-listening",
+   "text": "To be listened to by a lake. Humbling.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-alone",
+   "text": "Alone, and in good company. The bench, the pine, the doubt.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-tea",
+   "text": "Tea later. Thought now. Then tea. Then no thought at all.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-morning",
+   "text": "Good morning, water. I will not ask you anything today.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-shadow",
+   "text": "My shadow is long this early. It will shrink by noon. So will I.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-pinecone",
+   "text": "A pine cone fell. The lake made room for it.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-sure",
+   "text": "I was sure of so many things at twenty. Charming boy. Wrong about all of it.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-watched",
+   "text": "Someone is watching me think. I hope they brought a question.",
+   "places": [
+    "residence"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "residence-thirdforever",
+   "text": "I have been staying with the third question for forty years. It is still a good one.",
+   "places": [
+    "residence"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "residence-heronnod",
+   "text": "The heron flew off the moment I understood something. A coincidence. Probably.",
+   "places": [
+    "residence"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "residence-firstquestion",
+   "text": "You have asked me nothing at all. That is the best question yet.",
+   "places": [
+    "residence"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "residence-mistwins",
+   "text": "The mist won the argument this morning. I am delighted.",
+   "places": [
+    "residence"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "residence-fatherstick",
+   "text": "Good morning, father. Your stick and I came out to think.",
+   "places": [
+    "residence"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "residence-walkback",
+   "text": "One day I will walk here and not come back with a thought. That will be the day I understand.",
+   "places": [
+    "residence"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "residence-ripplelaugh",
+   "text": "The lake laughed. A small ripple. I am almost sure it was at me.",
+   "places": [
+    "residence"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "residence-bothright",
+   "text": "We are both right, the heron and I. Neither of us will ever say so.",
+   "places": [
+    "residence"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  }
+ ]
+}

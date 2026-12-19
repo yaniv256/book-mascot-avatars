@@ -1,0 +1,826 @@
+{
+ "kind": "thoughts",
+ "place": "porch",
+ "label": "Written in her voice by the face's maker. Text only: the page shows it, or reads it in an inner voice made by a speech model.",
+ "thoughts": [
+  {
+   "id": "porch-already",
+   "text": "The note is already there. I have not let it out yet.",
+   "places": [
+    "porch"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "porch-frogs",
+   "text": "The frogs are tuning. A little flat, all together.",
+   "places": [
+    "porch"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "porch-resting",
+   "text": "My left hand does not know I am resting.",
+   "places": [
+    "porch"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "porch-finish",
+   "text": "The sky does not want to finish.",
+   "places": [
+    "porch"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "porch-boards",
+   "text": "The boards keep the heat of the day under my feet.",
+   "places": [
+    "porch"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "porch-scythe",
+   "text": "Two gardens away, a scythe. In three.",
+   "places": [
+    "porch"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "porch-sunday",
+   "text": "The case stays closed until Sunday. I promised.",
+   "places": [
+    "porch"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "porch-candle",
+   "text": "The candle moves when the air moves. So do I.",
+   "places": [
+    "porch"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "porch-passage",
+   "text": "The slow movement. That passage. Not yet.",
+   "places": [
+    "porch"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "porch-sunflowers",
+   "text": "Sunflowers, black against the sky. An audience waiting.",
+   "places": [
+    "porch"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "porch-together",
+   "text": "Flat together is almost more beautiful than right alone.",
+   "places": [
+    "porch"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "porch-step",
+   "text": "Grandmother's step still creaks on the second board.",
+   "places": [
+    "porch"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "porch-mosquito",
+   "text": "A mosquito, near an A. Better tuned than the frogs.",
+   "places": [
+    "porch"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "porch-fingers",
+   "text": "The fingers go down by themselves. I let them.",
+   "places": [
+    "porch"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "porch-nobody",
+   "text": "Nobody is listening. That is a kind of music too.",
+   "places": [
+    "porch"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "porch-score",
+   "text": "Rest is also in the score.",
+   "places": [
+    "porch"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "porch-jar",
+   "text": "The jar is warm. The night is not.",
+   "places": [
+    "porch"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "porch-dogs",
+   "text": "A dog answers another dog. Call and response.",
+   "places": [
+    "porch"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "porch-hands",
+   "text": "I came here to rest my hands. Tell that to my hands.",
+   "places": [
+    "porch"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "porch-before",
+   "text": "The moment before is my favourite part.",
+   "places": [
+    "porch"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "porch-outloud",
+   "text": "Everything after is only saying it out loud.",
+   "places": [
+    "porch"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "porch-midsummer",
+   "text": "Midsummer. The longest held note of the year.",
+   "places": [
+    "porch"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "porch-downbow",
+   "text": "Cut grass. Every stroke a down-bow.",
+   "places": [
+    "porch"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "porch-breathe",
+   "text": "Breathe as before the first note. Then do not play.",
+   "places": [
+    "porch"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "porch-cherries",
+   "text": "Cherries by the fence. Nobody picks them. The birds do.",
+   "places": [
+    "porch"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "porch-pond",
+   "text": "The pond is louder than the hall was.",
+   "places": [
+    "porch"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "porch-after",
+   "text": "My teacher said, listen to the silence after. I am listening.",
+   "places": [
+    "porch"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "porch-strings",
+   "text": "The strings are not there. The fingering is right anyway.",
+   "places": [
+    "porch"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "porch-egg-case",
+   "text": "I opened the case once. Only to look. I closed it again. Sunday.",
+   "places": [
+    "porch"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "porch-egg-concert",
+   "text": "Someone is listening to me not play. My best concert.",
+   "places": [
+    "porch"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "porch-egg-radio",
+   "text": "Grandmother said the frogs learned it from her radio. I believe her.",
+   "places": [
+    "porch"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "porch-swallows",
+   "text": "Swallows low over the pond. Grace notes.",
+   "places": [
+    "porch"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "porch-dew",
+   "text": "The dew comes up through the boards. The evening is changing key.",
+   "places": [
+    "porch"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "porch-sleeping",
+   "text": "The case is warm on one side from the step. It is sleeping.",
+   "places": [
+    "porch"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "porch-posts",
+   "text": "The fence posts are a bar of rests.",
+   "places": [
+    "porch"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "porch-holdbreath",
+   "text": "The light is so long tonight it has to hold its breath.",
+   "places": [
+    "porch"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "porch-bell",
+   "text": "A bell from the village church. A little sharp. Forgiven.",
+   "places": [
+    "porch"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "porch-fermata",
+   "text": "Tea cooling on the step. Slowly. Like a fermata.",
+   "places": [
+    "porch"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "porch-thumb",
+   "text": "My thumb finds the place where the neck would be.",
+   "places": [
+    "porch"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "porch-straight",
+   "text": "The flame stands straight. No air. The sky is holding its breath too.",
+   "places": [
+    "porch"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "porch-sameplace",
+   "text": "The frogs again. The same piece every evening. They have not got it yet. Neither have I.",
+   "places": [
+    "porch"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "porch-twokeys",
+   "text": "Warm boards, cool air. The two keys of this evening.",
+   "places": [
+    "porch"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "porch-tuning",
+   "text": "Silence here is not empty. It is tuning.",
+   "places": [
+    "porch"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "porch-rosin",
+   "text": "The cut grass smells green and sweet. Almost like rosin.",
+   "places": [
+    "porch"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "porch-phrase",
+   "text": "The breeze has changed direction. A new phrase.",
+   "places": [
+    "porch"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "porch-cuckoo",
+   "text": "A cuckoo, far off. Always a minor third. Always too sure.",
+   "places": [
+    "porch"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "porch-apples",
+   "text": "The apple tree is making small apples. It is in no hurry.",
+   "places": [
+    "porch"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "porch-cow",
+   "text": "The neighbour calls his cow home. Two notes. The cow knows them.",
+   "places": [
+    "porch"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "porch-longbow",
+   "text": "My right arm wants a long bow. I give it a long breath instead.",
+   "places": [
+    "porch"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "porch-blue",
+   "text": "The garden goes blue. Then grey. Then only sound.",
+   "places": [
+    "porch"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "porch-onefrog",
+   "text": "One frog stopped. The others did not notice. A good orchestra.",
+   "places": [
+    "porch"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "porch-harmonic",
+   "text": "The first star over the barn. Like a harmonic, high and thin.",
+   "places": [
+    "porch"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "porch-calluses",
+   "text": "My calluses are softening. In a week I will have to earn them again.",
+   "places": [
+    "porch"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "porch-tempo",
+   "text": "Slow movement. Slower. That is the tempo of this porch.",
+   "places": [
+    "porch"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "porch-kettle",
+   "text": "Somebody's kettle across the field. A long note, then cut off.",
+   "places": [
+    "porch"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "porch-bees",
+   "text": "Bees in the lime tree, all on one note. Nobody taught them.",
+   "places": [
+    "porch"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "porch-between",
+   "text": "My teacher used to say, do not play the notes, play between them.",
+   "places": [
+    "porch"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "porch-moth",
+   "text": "A moth has found the candle. It circles in four. Then in three.",
+   "places": [
+    "porch"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "porch-birches",
+   "text": "Wind in the birches. Strings without a player.",
+   "places": [
+    "porch"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "porch-kinder",
+   "text": "I practised scales on this porch at nine. The frogs were kinder critics than my teacher.",
+   "places": [
+    "porch"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "porch-beetroot",
+   "text": "Soup on the stove inside. Beetroot. The house smells like a long rehearsal.",
+   "places": [
+    "porch"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "porch-board",
+   "text": "This board sings when I lean back. Low, and a little sad.",
+   "places": [
+    "porch"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "porch-notempty",
+   "text": "Rests are not empty. They are full of what came before.",
+   "places": [
+    "porch"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "porch-weight",
+   "text": "My shoulder misses the weight of the violin. Strange, to miss a weight.",
+   "places": [
+    "porch"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "porch-nottold",
+   "text": "The sun is under the fields now, but the sky has not been told.",
+   "places": [
+    "porch"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "porch-nails",
+   "text": "I cut my nails short this morning. Habit. I will not play.",
+   "places": [
+    "porch"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "porch-onpurpose",
+   "text": "The frogs found the note. Now they lose it again. On purpose, I think.",
+   "places": [
+    "porch"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "porch-owl",
+   "text": "An owl. Two notes. The second one longer.",
+   "places": [
+    "porch"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "porch-gate",
+   "text": "The dog from the next house sits at our gate. It also is listening.",
+   "places": [
+    "porch"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "porch-glissando",
+   "text": "Wax runs slowly down the jar. A glissando.",
+   "places": [
+    "porch"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "porch-pizzicato",
+   "text": "A cherry fell on the roof. Pizzicato.",
+   "places": [
+    "porch"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "porch-accordion",
+   "text": "Far off, the village music. An accordion. Out of tune and very happy.",
+   "places": [
+    "porch"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "porch-grain",
+   "text": "My left hand on the warm board. It plays the grain of the wood.",
+   "places": [
+    "porch"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "porch-hall",
+   "text": "No hall tonight. The sky is the hall.",
+   "places": [
+    "porch"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "porch-tincup",
+   "text": "Well water in a tin cup. Cold enough to hurt the teeth. Good.",
+   "places": [
+    "porch"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "porch-lavender",
+   "text": "My first violin lived under my grandmother's bed for years. The case still smells of her lavender.",
+   "places": [
+    "porch"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "porch-nightingale",
+   "text": "A nightingale has started. It does not need me to listen. I listen.",
+   "places": [
+    "porch"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "porch-heart",
+   "text": "One, two, three, the scythe. One, two, three, my heart agrees.",
+   "places": [
+    "porch"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "porch-asleep",
+   "text": "When I sleep tonight I will hear the passage. Then I will have it.",
+   "places": [
+    "porch"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "porch-far",
+   "text": "Sunday is far. I like that it is far.",
+   "places": [
+    "porch"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "porch-bats",
+   "text": "Bats over the garden now. Too high for me to hear. I believe they are in tune.",
+   "places": [
+    "porch"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "porch-loose",
+   "text": "A strand of hair falls loose. I leave it. Nobody is watching the bow arm tonight.",
+   "places": [
+    "porch"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "porch-bucket",
+   "text": "Someone sets down a bucket at the well. One clear note. The best of the evening, maybe.",
+   "places": [
+    "porch"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "porch-egg-chair",
+   "text": "The old rocking chair inside creaks in time. No one is in it.",
+   "places": [
+    "porch"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "porch-egg-practising",
+   "text": "Inside the closed case, the violin hears the frogs too. I am sure it is practising.",
+   "places": [
+    "porch"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "porch-egg-firstnote",
+   "text": "On Sunday I will let the note out, and somebody very far away will hear it first.",
+   "places": [
+    "porch"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "porch-egg-thankyou",
+   "text": "You are listening to me not play again. Thank you. It is a difficult piece.",
+   "places": [
+    "porch"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "porch-egg-gotit",
+   "text": "Once, only once, the frogs got the A. Every one of them. Then they stopped, embarrassed.",
+   "places": [
+    "porch"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "porch-egg-reach",
+   "text": "If the first star is a note, it is the one I cannot reach yet.",
+   "places": [
+    "porch"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "porch-swing",
+   "text": "The garden swing moves a little in the wind. Nobody on it. A slow metronome.",
+   "places": [
+    "porch"
+   ],
+   "weight": 3,
+   "moment": "any"
+  }
+ ]
+}

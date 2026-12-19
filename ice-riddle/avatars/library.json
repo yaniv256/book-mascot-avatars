@@ -1,0 +1,557 @@
+{
+ "release": 168,
+ "avatars": [
+  {
+   "id": "portrait-botanist",
+   "name": "Botanist",
+   "voice": "botanist",
+   "sha256": "c9acff0d20db63f3ce1cdb8ad2dfa21e3e2e900d1f7a82b55b119d2cfd6eab2a",
+   "credit": "AI-generated picture, motion and voice; an invented person; no recording of anybody was given to the models.",
+   "license": "Apache-2.0, like the rest of Babel3. Sources and their terms are recorded with the files (PROVENANCE.md, VOICE.md).",
+   "engine": "0.1.0",
+   "features": [
+    "voice",
+    "events",
+    "link",
+    "view.turn",
+    "view.visible",
+    "shape",
+    "face"
+   ],
+   "sfx": null,
+   "assets": {
+    "listening-affect": {
+     "sha256": "1c3938b8939ad45fb7db0a18491b0a47eeedf5cffedaf9a3faf8d36161262d8c",
+     "bytes": 76279,
+     "kind": "listening-affect"
+    },
+    "residence": {
+     "sha256": "f6725008b8eb327a3a248212bfc0b9d63ca05e3b437c2aacc07720fd9c6fc73d",
+     "bytes": 352624,
+     "kind": "deep-idle"
+    },
+    "thoughts-residence": {
+     "sha256": "7275ae3a78b838a1b1abf490308cccacfd0733f2cfac769ce8059e490a976bc5",
+     "bytes": 16290,
+     "kind": "thoughts"
+    }
+   }
+  },
+  {
+   "id": "bounce",
+   "name": "Bounce",
+   "voice": "bounce",
+   "sha256": "e00e93cc14b81b40989768422ff995fb9489a9e268545108504d9c9ebe0b45d0",
+   "credit": "Dan McCreary",
+   "license": "CC-BY-NC-SA-4.0",
+   "engine": "0.1.0",
+   "features": [
+    "voice"
+   ],
+   "sfx": [
+    {
+     "name": "dots-a",
+     "sha256": "c2b24193ae66ca9875ba82f028e6d230ed4fc787dbac9226d9f4cbaea126fdc6",
+     "ext": "wav"
+    },
+    {
+     "name": "dots-b",
+     "sha256": "7592c227acf8e626306a3f541c5cb948b1bb24f0b91e7e783f3c6c7f0efbdd70",
+     "ext": "wav"
+    },
+    {
+     "name": "dots-c",
+     "sha256": "83209ff998a4ad752a208fb54af2ba110b25dd9f603416a86f1da7c634891d5d",
+     "ext": "wav"
+    },
+    {
+     "name": "land",
+     "sha256": "41c667c1202cd5eb113d9a22ba94eb453a885ec0681bf981152b10de1b771068",
+     "ext": "wav"
+    },
+    {
+     "name": "land-a",
+     "sha256": "881ab54e058d57f4040dd11468556d8a0072e21f8c872a517eba19606db54ea1",
+     "ext": "wav"
+    },
+    {
+     "name": "land-b",
+     "sha256": "45a46097af2e3e7b27795e2cb9748d9f8436634ce4348e7b7e8224c3da89b71a",
+     "ext": "wav"
+    },
+    {
+     "name": "land-c",
+     "sha256": "7e95db01594c4fe6ccb3fffbb5402bd21d475d541f69b5139967390a77fe87c2",
+     "ext": "wav"
+    },
+    {
+     "name": "land-d",
+     "sha256": "faad530781247f3e33cc82be24957dbbcf6620b1497b8c27266367bbb4fda6ba",
+     "ext": "wav"
+    },
+    {
+     "name": "spring",
+     "sha256": "735a29fc7db18690263150b490dc0f3975258a37234561da3f3e199a6ee1a0e1",
+     "ext": "wav"
+    }
+   ],
+   "assets": {}
+  },
+  {
+   "id": "portrait-comedian",
+   "name": "Comedian",
+   "voice": "comedian",
+   "sha256": "2d8c448c35e9bda159ad43a48c070edbde80c32a18630c0fd14a74f37caf5799",
+   "credit": "AI-generated picture, motion and voice; an invented person; no recording of anybody was given to the models.",
+   "license": "Apache-2.0, like the rest of Babel3. Sources and their terms are recorded with the files (PROVENANCE.md, VOICE.md).",
+   "engine": "0.1.0",
+   "features": [
+    "voice",
+    "events",
+    "link",
+    "view.turn",
+    "view.visible",
+    "shape",
+    "face"
+   ],
+   "sfx": null,
+   "assets": {
+    "brow-library": {
+     "sha256": "6329e3bdaca0c62f587a0a7309dff78e868069e831b7cc0383feda3d1b798364",
+     "bytes": 114977,
+     "kind": "brow-library"
+    },
+    "kitchen": {
+     "sha256": "ea6e18780def0f2e574e1667ecc7d06a697df06a705816e833cf666571bfdf48",
+     "bytes": 174152,
+     "kind": "deep-idle"
+    },
+    "listening-affect": {
+     "sha256": "c0533e221e4e490f85d10772af036fa7de3b2b55b7b47c1e6253520910f98af2",
+     "bytes": 176376,
+     "kind": "listening-affect"
+    },
+    "thoughts-kitchen": {
+     "sha256": "ac3488229abaf18749358a8cac9835616a2374fc7feca2fc538f4aabdcef6197",
+     "bytes": 16591,
+     "kind": "thoughts"
+    }
+   }
+  },
+  {
+   "id": "portrait-editor-v2",
+   "name": "Editor",
+   "voice": "editor",
+   "sha256": "bd39c8308884a10346c30de32f23e71b44074a62584d88f518c172292eee8188",
+   "credit": "AI-generated picture, motion and voice; an invented person; no recording of anybody was given to the models.",
+   "license": "Apache-2.0, like the rest of Babel3. Sources and their terms are recorded with the files (PROVENANCE.md, VOICE.md).",
+   "engine": "0.1.0",
+   "features": [
+    "voice",
+    "events",
+    "link",
+    "view.turn",
+    "view.visible",
+    "shape",
+    "face"
+   ],
+   "sfx": null,
+   "assets": {
+    "courtyard": {
+     "sha256": "d1fa428292ad90b30fc391790d19478071a81916b203b2b08722d86539c2da0d",
+     "bytes": 88140,
+     "kind": "deep-idle"
+    },
+    "listening-affect": {
+     "sha256": "c50254db2d14d06823ab5cea704725c2fc0678b04a2688d3e5250d5712258d68",
+     "bytes": 124450,
+     "kind": "listening-affect"
+    },
+    "thoughts-courtyard": {
+     "sha256": "96de9fb1c34614cc0e25536aae4d72c1e479e48c733168a2285270f38f783e4c",
+     "bytes": 16763,
+     "kind": "thoughts"
+    }
+   }
+  },
+  {
+   "id": "portrait-firefighter",
+   "name": "Firefighter",
+   "voice": "firefighter",
+   "sha256": "65f32f9ca191f98b83b318e17ce14201a498f16a4f25dd35d1dec271a7822706",
+   "credit": "AI-generated picture, motion and voice; an invented person; no recording of anybody was given to the models.",
+   "license": "Apache-2.0, like the rest of Babel3. Sources and their terms are recorded with the files (PROVENANCE.md, VOICE.md).",
+   "engine": "0.1.0",
+   "features": [
+    "voice",
+    "events",
+    "link",
+    "view.turn",
+    "view.visible",
+    "shape",
+    "face"
+   ],
+   "sfx": null,
+   "assets": {
+    "bay": {
+     "sha256": "f817907407d77a60c9a879ca308e735fe7e95c100ea3c8b97d99eee20391593d",
+     "bytes": 173761,
+     "kind": "deep-idle"
+    },
+    "cab": {
+     "sha256": "90570dd840f602bae11c8d52936809f9954d6d96e3fe715642c6dbc78ef234c1",
+     "bytes": 365845,
+     "kind": "deep-idle"
+    },
+    "hogan": {
+     "sha256": "6148ef7ee8703277af3a9640e8bed4b1df3a65d25b9cc3b3d6498818bf0d61d6",
+     "bytes": 294111,
+     "kind": "deep-idle"
+    },
+    "kitchen": {
+     "sha256": "2e7a89108855a104d7b219262f8f1cd919594db8841daeb6fb9a36ad47cc62b4",
+     "bytes": 553719,
+     "kind": "deep-idle"
+    },
+    "listening-affect": {
+     "sha256": "822177dc01eba34ac3035c099f2c29f7584b8f7e2ae6b788f280456add4c6a28",
+     "bytes": 113104,
+     "kind": "listening-affect"
+    },
+    "lookout": {
+     "sha256": "5285041867ec388b9e0d0e63f156698bcaf54eb61ccb22bb3713f80924f14d42",
+     "bytes": 169709,
+     "kind": "deep-idle"
+    },
+    "residence": {
+     "sha256": "7dbf2326f3341b4f9fdd2e32c0eec4ccddf99df02dc0b8954391a45388615d45",
+     "bytes": 1059124,
+     "kind": "deep-idle"
+    },
+    "tailgate": {
+     "sha256": "cecfbe7f14bdc1adbb243dc35877d691014568f08375c17d1e1c558464359c19",
+     "bytes": 228341,
+     "kind": "deep-idle"
+    },
+    "thoughts-bay": {
+     "sha256": "3efdb33f6d82e5e1bf6d0de9a66153245e1344f9929fd809b86a48cdc3a050d7",
+     "bytes": 15478,
+     "kind": "thoughts"
+    },
+    "thoughts-cab": {
+     "sha256": "99945e0a6997334bacb13452d3ac585f69fc2c0ff14f33b843dfe35c4f32d5d9",
+     "bytes": 15164,
+     "kind": "thoughts"
+    },
+    "thoughts-hogan": {
+     "sha256": "7f0c8d311b09515f02932a0b20472614df4b4b0ab593441f3a40cf7b71e2bb4b",
+     "bytes": 15542,
+     "kind": "thoughts"
+    },
+    "thoughts-kitchen": {
+     "sha256": "a57531fa67d8a236beb4ba12c0ef08a31dfeb4bcc0e23862d424ec61ff0c604e",
+     "bytes": 15147,
+     "kind": "thoughts"
+    },
+    "thoughts-lookout": {
+     "sha256": "d2041f44c9207c679dbe2d695225201d1608f627bc82d3c02a57fc4a1a379eda",
+     "bytes": 17539,
+     "kind": "thoughts"
+    },
+    "thoughts-tailgate": {
+     "sha256": "bd5b17b7ca46562c029369b09625aa619cfc1517e95bcc4652f2da5adfc3f75b",
+     "bytes": 16476,
+     "kind": "thoughts"
+    }
+   }
+  },
+  {
+   "id": "portrait-gamedev",
+   "name": "Game developer",
+   "voice": "gamedev",
+   "sha256": "4b14fba3cf878c60dccc6049da7e1d58c9b6154018351f765fb90a113dbbc10c",
+   "credit": "AI-generated picture, motion and voice; an invented person; no recording of anybody was given to the models.",
+   "license": "Apache-2.0, like the rest of Babel3. Sources and their terms are recorded with the files (PROVENANCE.md, VOICE.md).",
+   "engine": "0.1.0",
+   "features": [
+    "voice",
+    "events",
+    "link",
+    "view.turn",
+    "view.visible",
+    "shape",
+    "face"
+   ],
+   "sfx": null,
+   "assets": {
+    "floor": {
+     "sha256": "1398942e3614925793725f0bbce8bcee957ba53a8989a3bd4469c92582719691",
+     "bytes": 119532,
+     "kind": "deep-idle"
+    },
+    "listening-affect": {
+     "sha256": "24f97d949e261c2bc328c48901b0e7d9eb76204f9507061c7f7a5a62259177f5",
+     "bytes": 54123,
+     "kind": "listening-affect"
+    },
+    "thoughts-floor": {
+     "sha256": "41f9e409a5fbb0559a67641b76ddd318b1e3f9f509a8073ec7e41abe5c063297",
+     "bytes": 15998,
+     "kind": "thoughts"
+    }
+   }
+  },
+  {
+   "id": "portrait-listener-v2",
+   "name": "Listener",
+   "voice": "listener",
+   "sha256": "dd272802026065f006ad4587188fee57efaa86a27291e72958c7b487075190fe",
+   "credit": "AI-generated picture, motion and voice; an invented person; no recording of anybody was given to the models.",
+   "license": "Apache-2.0, like the rest of Babel3. Sources and their terms are recorded with the files (PROVENANCE.md, VOICE.md).",
+   "engine": "0.1.0",
+   "features": [
+    "voice",
+    "events",
+    "link",
+    "view.turn",
+    "view.visible",
+    "shape",
+    "face"
+   ],
+   "sfx": null,
+   "assets": {
+    "kitchen": {
+     "sha256": "4f724bb96d0f3a92b1172b4bae08e2bb5aaa2591de67cfa544bd889d42683a7b",
+     "bytes": 69032,
+     "kind": "deep-idle"
+    },
+    "listening-affect": {
+     "sha256": "ed39426a487c6715f7223169199c6f18b49bbb2c7bf0d0d86fd812ccfffd5fc6",
+     "bytes": 137956,
+     "kind": "listening-affect"
+    },
+    "thoughts-kitchen": {
+     "sha256": "d557c486fb4e0e7875d318db116383bb3a4a1e0268259c7e9e74c08ef620b35d",
+     "bytes": 15841,
+     "kind": "thoughts"
+    }
+   }
+  },
+  {
+   "id": "portrait-mathematician",
+   "name": "Mathematician",
+   "voice": "mathematician",
+   "sha256": "8ae1b34674b617396db54a0d3c65d2f75a965631e1f52ad64272a850d7810d01",
+   "credit": "AI-generated picture, motion and voice; an invented person; no recording of anybody was given to the models.",
+   "license": "Apache-2.0, like the rest of Babel3. Sources and their terms are recorded with the files (PROVENANCE.md, VOICE.md).",
+   "engine": "0.1.0",
+   "features": [
+    "voice",
+    "events",
+    "link",
+    "view.turn",
+    "view.visible",
+    "shape",
+    "face"
+   ],
+   "sfx": null,
+   "assets": {
+    "armchair": {
+     "sha256": "30f3150bb7b0f4c6fba15dfdd59d3958e73f1e282c312093f652931a5038e2f8",
+     "bytes": 147300,
+     "kind": "deep-idle"
+    },
+    "listening-affect": {
+     "sha256": "6f6eae816cd95fc435979b228e0936ff582d63faeed2cc893437677003cb0ece",
+     "bytes": 101886,
+     "kind": "listening-affect"
+    },
+    "thoughts-armchair": {
+     "sha256": "9643800ce994700e34943dfbe16123b65f93d29a2cb7b4a337b143264c297ae1",
+     "bytes": 17082,
+     "kind": "thoughts"
+    }
+   }
+  },
+  {
+   "id": "portrait-philosopher-v2",
+   "name": "Philosopher",
+   "voice": "philosopher",
+   "sha256": "8cbfac15c8b1c6fc2439c784c9a8e374cc8183e2ed7ec9938ba6d0cc998d966d",
+   "credit": "AI-generated picture, motion and voice; an invented person; no recording of anybody was given to the models.",
+   "license": "Apache-2.0, like the rest of Babel3. Sources and their terms are recorded with the files (PROVENANCE.md, VOICE.md).",
+   "engine": "0.1.0",
+   "features": [
+    "voice",
+    "events",
+    "link",
+    "view.turn",
+    "view.visible",
+    "shape",
+    "face"
+   ],
+   "sfx": null,
+   "assets": {
+    "listening-affect": {
+     "sha256": "6de94ddeb871e2108d64f716349e479f1bf1ea5f575d11a18d848960df14af1f",
+     "bytes": 289480,
+     "kind": "listening-affect"
+    },
+    "residence": {
+     "sha256": "44eca28c73ec028f493b577a4bd1b9f66f9ffcae667db5de9c7478939cd68da7",
+     "bytes": 406555,
+     "kind": "deep-idle"
+    },
+    "thoughts-residence": {
+     "sha256": "44372305a2f718f55268a79ce75e8ed6a65b48fbff999192d7e861861ff92bce",
+     "bytes": 16772,
+     "kind": "thoughts"
+    }
+   }
+  },
+  {
+   "id": "portrait-poet",
+   "name": "Poet",
+   "voice": "poet",
+   "sha256": "d14e8c8cc84cc4b5ebb1b52ad64b033065fcad83c62dfe75ecea675df97ab0c7",
+   "credit": "AI-generated picture, motion and voice; an invented person; no recording of anybody was given to the models.",
+   "license": "Apache-2.0, like the rest of Babel3. Sources and their terms are recorded with the files (PROVENANCE.md, VOICE.md).",
+   "engine": "0.1.0",
+   "features": [
+    "voice",
+    "events",
+    "link",
+    "view.turn",
+    "view.visible",
+    "shape",
+    "face"
+   ],
+   "sfx": null,
+   "assets": {
+    "listening-affect": {
+     "sha256": "4303d48febb627052dcb25456cc359e0e5f7e3c05fc934b69e8c3e71d79df5ef",
+     "bytes": 109844,
+     "kind": "listening-affect"
+    },
+    "thoughts-window": {
+     "sha256": "b1d82ab1b50ad47dff1605eedd3378fed64ed3157cb7beccbd254886c806e9e6",
+     "bytes": 15943,
+     "kind": "thoughts"
+    },
+    "window": {
+     "sha256": "0ccd3dac32b49973a8c11e9fd02bf020f87580708d03f7b15aaa83739e6de92a",
+     "bytes": 159733,
+     "kind": "deep-idle"
+    }
+   }
+  },
+  {
+   "id": "portrait-professor",
+   "name": "Professor",
+   "voice": "professor",
+   "sha256": "ae84e39e721e19eed3c0e0a1385a4f60398591ec6aafdb2be1586b6e2d0afd31",
+   "credit": "AI-generated picture, motion and voice; an invented person; no recording of anybody was given to the models.",
+   "license": "Apache-2.0, like the rest of Babel3. Sources and their terms are recorded with the files (PROVENANCE.md, VOICE.md).",
+   "engine": "0.1.0",
+   "features": [
+    "voice",
+    "events",
+    "link",
+    "view.turn",
+    "view.visible",
+    "shape",
+    "face"
+   ],
+   "sfx": null,
+   "assets": {
+    "lake": {
+     "sha256": "5d15f331c7d489bf8207106dd4cd70e01b816e6381548a0a8ec7f15e411b132f",
+     "bytes": 82494,
+     "kind": "deep-idle"
+    },
+    "listening-affect": {
+     "sha256": "450c36b55d2c0e7af60f212c3a15fa65ace88368ccae8b848147233872568ec2",
+     "bytes": 264024,
+     "kind": "listening-affect"
+    },
+    "thoughts-lake": {
+     "sha256": "6b4927a2ce7b03d00b26c630a5c0bc427f288eb550a6136a17ae8d7e1f7b43d0",
+     "bytes": 15850,
+     "kind": "thoughts"
+    }
+   }
+  },
+  {
+   "id": "portrait-singer-v2",
+   "name": "Singer",
+   "voice": "singer",
+   "sha256": "b1c66a7d03692cd2474162d01fd01b1048d4021c143311225d09733926cfbd71",
+   "credit": "AI-generated picture, motion and voice; an invented person; no recording of anybody was given to the models.",
+   "license": "Apache-2.0, like the rest of Babel3. Sources and their terms are recorded with the files (PROVENANCE.md, VOICE.md).",
+   "engine": "0.1.0",
+   "features": [
+    "voice",
+    "events",
+    "link",
+    "view.turn",
+    "view.visible",
+    "shape",
+    "face"
+   ],
+   "sfx": null,
+   "assets": {
+    "dressing": {
+     "sha256": "b1b5612d34404160a7e20d8de5d26d6edc6b5733a2e0d8683c7309f0bea27bfe",
+     "bytes": 51860,
+     "kind": "deep-idle"
+    },
+    "listening-affect": {
+     "sha256": "c0b2d91a5fb4b81707c7f9e935bef6fd267057edf5e4fe3bdc39fb05f24cde19",
+     "bytes": 111722,
+     "kind": "listening-affect"
+    },
+    "thoughts-dressing": {
+     "sha256": "b6a551d24076874ca6ec704c540d288bb509929db20222b4ebeccc7927eab5b7",
+     "bytes": 16416,
+     "kind": "thoughts"
+    }
+   }
+  },
+  {
+   "id": "portrait-violinist",
+   "name": "Violinist",
+   "voice": "violinist",
+   "sha256": "fa13d844387638d1b9dc6c50448b6d963859b7c254e2851527c2d0bc6ab027bb",
+   "credit": "AI-generated picture, motion and voice; an invented person; no recording of anybody was given to the models.",
+   "license": "Apache-2.0, like the rest of Babel3. Sources and their terms are recorded with the files (PROVENANCE.md, VOICE.md).",
+   "engine": "0.1.0",
+   "features": [
+    "voice",
+    "events",
+    "link",
+    "view.turn",
+    "view.visible",
+    "shape",
+    "face"
+   ],
+   "sfx": null,
+   "assets": {
+    "listening-affect": {
+     "sha256": "2d76e17c0716d911a99489133b04de0d881719d1eea15e5e05de68be85aad366",
+     "bytes": 98917,
+     "kind": "listening-affect"
+    },
+    "porch": {
+     "sha256": "b22579d65c1e2f58351a479128ecbf6d0954eb8dcca05708269ffa093f4f92be",
+     "bytes": 69677,
+     "kind": "deep-idle"
+    },
+    "thoughts-porch": {
+     "sha256": "effb75cdfdc44ccfa434b0b3744199787f747a1156557d3044a9781ea83fe957",
+     "bytes": 16059,
+     "kind": "thoughts"
+    }
+   }
+  }
+ ]
+}

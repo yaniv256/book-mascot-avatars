@@ -1,0 +1,826 @@
+{
+ "kind": "thoughts",
+ "place": "hogan",
+ "label": "Written in his voice by the face's maker. Text only: the page shows it, or reads it in an inner voice made by a speech model.",
+ "thoughts": [
+  {
+   "id": "hogan-coffee",
+   "text": "She left the coffee on.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 6,
+   "moment": "sip"
+  },
+  {
+   "id": "hogan-boy",
+   "text": "Since I was a boy. Every time.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "hogan-smell",
+   "text": "Juniper, coffee, old wool.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "hogan-stove",
+   "text": "Stove ticks. Wood settles.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 6,
+   "moment": "settle"
+  },
+  {
+   "id": "hogan-stars",
+   "text": "Stars look sharp enough to cut.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "hogan-sleep",
+   "text": "I used to fall asleep right here.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 6,
+   "moment": "settle"
+  },
+  {
+   "id": "hogan-forty",
+   "text": "Forty years old. Could do it again.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "hogan-nobody",
+   "text": "Nobody needs anything from me.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "hogan-egg-check",
+   "text": "She still checks I came in. Pretends she doesn't.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "hogan-steamfirst",
+   "text": "Breathe the steam first. Then drink.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 6,
+   "moment": "sip"
+  },
+  {
+   "id": "hogan-warmin",
+   "text": "Thumbs on the cup. It's an old cup. It knows the way.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 6,
+   "moment": "thumbs"
+  },
+  {
+   "id": "hogan-pop",
+   "text": "Stove pops. I jump. Still a firefighter.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 6,
+   "moment": "settle"
+  },
+  {
+   "id": "hogan-sheepskins",
+   "text": "Sheepskins on the floor. Same ones.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "hogan-rug",
+   "text": "Her rug on the wall. Red and black. Took her a whole winter.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "hogan-strong",
+   "text": "She makes it strong. Always did.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 6,
+   "moment": "sip"
+  },
+  {
+   "id": "hogan-middle",
+   "text": "Round room. No corners to sit in. Only the middle.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 6,
+   "moment": "settle"
+  },
+  {
+   "id": "hogan-windout",
+   "text": "Wind outside. Not in here.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "hogan-snow",
+   "text": "Snow against the door. The quiet kind.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "hogan-dent",
+   "text": "Tin cup with a dent in the side. Mine since I was nine.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 6,
+   "moment": "thumbs"
+  },
+  {
+   "id": "hogan-sugarcan",
+   "text": "Sugar in a coffee can. Spoon standing up in it.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "hogan-exactly",
+   "text": "Coffee's exactly how she makes it. Exactly.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 6,
+   "moment": "sip"
+  },
+  {
+   "id": "hogan-home",
+   "text": "Home. Say it once. Enough.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 6,
+   "moment": "settle"
+  },
+  {
+   "id": "hogan-loudest",
+   "text": "Stove's the loudest thing for ten miles.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "hogan-frybread",
+   "text": "Fry bread in the morning. She'll make it. I'll say don't. She'll make it.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "hogan-radio",
+   "text": "Her radio on the shelf. The station in our language, low.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "hogan-firelight",
+   "text": "Firelight on the logs in the wall. Moves like water.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 3,
+   "moment": "settle"
+  },
+  {
+   "id": "hogan-dog",
+   "text": "Dog asleep against the door. Keeping the cold out.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "hogan-nohandle",
+   "text": "No handle. Both hands. That's the right way.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 3,
+   "moment": "thumbs"
+  },
+  {
+   "id": "hogan-east",
+   "text": "Door faces east. Always has. Morning knows where to find us.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "hogan-secondcup",
+   "text": "Second cup. She'd want that.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 3,
+   "moment": "sip"
+  },
+  {
+   "id": "hogan-wove",
+   "text": "Wool blanket on my knees. Her mother wove it.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 3,
+   "moment": "settle"
+  },
+  {
+   "id": "hogan-truckhair",
+   "text": "Juniper smoke in my hair. Tomorrow I'll smell it in the truck.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "hogan-loom",
+   "text": "Her loom in the corner. Half a rug on it. Waiting for spring.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "hogan-restofme",
+   "text": "Thumbs warm. Then hands. Then the rest of me.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 3,
+   "moment": "thumbs"
+  },
+  {
+   "id": "hogan-grounds",
+   "text": "Grounds in the last sip. Still good.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 3,
+   "moment": "sip"
+  },
+  {
+   "id": "hogan-lashes",
+   "text": "Eyes half shut. Stove glow through the lashes.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 3,
+   "moment": "settle"
+  },
+  {
+   "id": "hogan-owl",
+   "text": "Owl outside. Twice. Then nothing.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "hogan-woodpile",
+   "text": "Woodpile by the door. She split it herself. Won't let me.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "hogan-steaming",
+   "text": "Boots by the stove, steaming a little.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "hogan-sugar",
+   "text": "She put sugar in already. Thinks I still take it. I do now.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 3,
+   "moment": "sip"
+  },
+  {
+   "id": "hogan-juniper",
+   "text": "Long breath. Juniper all the way down.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 3,
+   "moment": "settle"
+  },
+  {
+   "id": "hogan-ears",
+   "text": "My school picture on the wall. Ears like a pickup with both doors open.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "hogan-thatone",
+   "text": "Sheep in the pen, shifting. One complains. Always that one.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "hogan-finds",
+   "text": "Thumb finds the dent in the cup. Like it's looking for it.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 3,
+   "moment": "thumbs"
+  },
+  {
+   "id": "hogan-otherway",
+   "text": "Coffee warmer than my hands. Then the other way round.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 3,
+   "moment": "sip"
+  },
+  {
+   "id": "hogan-swept",
+   "text": "Dirt floor swept smooth. You can feel how many times.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 3,
+   "moment": "settle"
+  },
+  {
+   "id": "hogan-lamp",
+   "text": "Kerosene lamp she won't give up. Says it's kinder light.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "hogan-mutton",
+   "text": "Mutton stew on the back of the stove. For tomorrow. Lid on.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "hogan-apron",
+   "text": "Her flour-sack apron on the nail.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "hogan-breathing",
+   "text": "Hear her breathing behind the blanket. Slow. Good.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "hogan-stovespeed",
+   "text": "Everything in here goes at stove speed.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 3,
+   "moment": "settle"
+  },
+  {
+   "id": "hogan-lamprub",
+   "text": "Rub the cup like a lamp. Nothing comes out but coffee.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 3,
+   "moment": "thumbs"
+  },
+  {
+   "id": "hogan-longdrive",
+   "text": "Truck's out there cooling in the snow. Long drive. Good drive.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "hogan-samecolour",
+   "text": "Black coffee. Black night. Different warm.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 3,
+   "moment": "sip"
+  },
+  {
+   "id": "hogan-saddle",
+   "text": "My uncle's old saddle on the peg. Still smells like his horse.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "hogan-allatonce",
+   "text": "Getting sleepy like a boy. Fast and all at once.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 3,
+   "moment": "settle"
+  },
+  {
+   "id": "hogan-corral",
+   "text": "Snow makes the night bright. Can see the corral.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "hogan-talking",
+   "text": "No radio. No pager. No engine. Just the stove talking.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "hogan-eyelids",
+   "text": "Cup up to my face. Steam on my eyelids.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 3,
+   "moment": "thumbs"
+  },
+  {
+   "id": "hogan-spoon",
+   "text": "She leaves a spoon in the cup. So I know it's mine.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 3,
+   "moment": "sip"
+  },
+  {
+   "id": "hogan-beaten",
+   "text": "She'll be up before me. Always is. Never once beat her.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "hogan-smokehole",
+   "text": "Smoke hole above. Stars through it. One. Two.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 3,
+   "moment": "settle"
+  },
+  {
+   "id": "hogan-washes",
+   "text": "No maps in here. I know every wash by heart.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "hogan-kindling",
+   "text": "My cousins slept on this floor in a row. Like kindling.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "hogan-treerings",
+   "text": "Coffee rings inside the cup. Like tree rings. Old cup.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 3,
+   "moment": "thumbs"
+  },
+  {
+   "id": "hogan-lucky",
+   "text": "Last sip still warm. Lucky.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 3,
+   "moment": "sip"
+  },
+  {
+   "id": "hogan-doorcrack",
+   "text": "Wind finds the crack in the door. Stove pushes it back.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "hogan-crosslegged",
+   "text": "Cross-legged on the floor. Knees remember. Knees complain.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 3,
+   "moment": "settle"
+  },
+  {
+   "id": "hogan-sun",
+   "text": "Every morning she greets the sun at the door. I hear it even asleep.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "hogan-moccasins",
+   "text": "Cedar box under her bed. My baby moccasins in it. She'll show anyone.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "hogan-circles",
+   "text": "Thumbs going round the cup. Slow circles. Thinking nothing.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 3,
+   "moment": "thumbs"
+  },
+  {
+   "id": "hogan-lightchest",
+   "text": "Heavy arms. Heavy eyes. Light chest.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 3,
+   "moment": "settle"
+  },
+  {
+   "id": "hogan-stories",
+   "text": "Winter's when the stories get told. Not by me. I listen.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "hogan-bluecorn",
+   "text": "Blue corn mush in the pot. She thinks I'm still growing.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "hogan-singing",
+   "text": "Coyote out past the wash. Singing alone. Good voice.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "hogan-slurp",
+   "text": "Slurp it. Nobody here to mind.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 3,
+   "moment": "sip"
+  },
+  {
+   "id": "hogan-still",
+   "text": "Still as the snow outside.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 3,
+   "moment": "settle"
+  },
+  {
+   "id": "hogan-axe",
+   "text": "Her water barrel's got a skin of ice. She'll break it at dawn with the ladle. Always the ladle.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "hogan-sting",
+   "text": "Cold fingers on the warm tin. They sting, then forgive.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 3,
+   "moment": "thumbs"
+  },
+  {
+   "id": "hogan-worries",
+   "text": "She worries less in winter. Fire season's over.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "hogan-quiet",
+   "text": "Pour another, quiet as I can. She hears anyway.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 3,
+   "moment": "sip"
+  },
+  {
+   "id": "hogan-onemore",
+   "text": "Fire's low. Put one more on. Not yet.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 3,
+   "moment": "settle"
+  },
+  {
+   "id": "hogan-egg-boy",
+   "text": "Sometimes I hear the boy I was, asleep on the sheepskins. Breathing slow. Right where I'm sitting.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "hogan-egg-never",
+   "text": "She's never once let the coffee run out. Forty years. I've checked.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "hogan-egg-everyfire",
+   "text": "This cup's been to every fire I ever fought. In my head.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 1,
+   "moment": "sip",
+   "rare": true
+  },
+  {
+   "id": "hogan-egg-story",
+   "text": "Coyote's laughing out there. Grandmother said that means somebody's telling a good story. Wonder who.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "hogan-egg-stuck",
+   "text": "If it snows enough tonight we'll be stuck. I'm hoping. Don't tell her.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 1,
+   "moment": "thumbs",
+   "rare": true
+  },
+  {
+   "id": "hogan-egg-thread",
+   "text": "Her rugs always have one thread off on purpose. A way out. I think about that a lot.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "hogan-egg-stove",
+   "text": "Feels like the stove's keeping an eye on me. Like she does. Pretending it isn't.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 1,
+   "moment": "settle",
+   "rare": true
+  },
+  {
+   "id": "hogan-egg-wish",
+   "text": "Saw a shooting star through the smoke hole when I was six. Still haven't used the wish.",
+   "places": [
+    "hogan"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  }
+ ]
+}

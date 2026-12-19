@@ -1,0 +1,826 @@
+{
+ "kind": "thoughts",
+ "place": "armchair",
+ "label": "Written in their voice by the face's maker. Text only: the page shows it, or reads it in an inner voice made by a speech model.",
+ "thoughts": [
+  {
+   "id": "armchair-count",
+   "text": "Forty-one. Forty-two.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 6,
+   "moment": "stitch"
+  },
+  {
+   "id": "armchair-seventh",
+   "text": "One extra in every seventh. Seven, because it's prime.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 6,
+   "moment": "stitch"
+  },
+  {
+   "id": "armchair-tail",
+   "text": "Her tail is keeping time with something I can't hear.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 6,
+   "moment": "glance"
+  },
+  {
+   "id": "armchair-pipes",
+   "text": "The pipes are quiet the Saturday way.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "armchair-flat",
+   "text": "It won't lie flat any more. Good.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 6,
+   "moment": "stitch"
+  },
+  {
+   "id": "armchair-grey",
+   "text": "The light is grey, and getting less grey. That's plenty.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "armchair-lost",
+   "text": "Lost count. On purpose. Found it.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 6,
+   "moment": "stitch"
+  },
+  {
+   "id": "armchair-sine",
+   "text": "Her tail just drew a perfect sine. She doesn't know.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "armchair-rows",
+   "text": "Every row longer than the last, faster than you'd guess. Reassuring.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 3,
+   "moment": "stitch"
+  },
+  {
+   "id": "armchair-teacold",
+   "text": "Tea's cold. I'll count that as done.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "armchair-monday",
+   "text": "Nobody needs a proof from me until Monday.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "armchair-coral",
+   "text": "Coral. Or lettuce. Or a thought that won't stay on the page.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 3,
+   "moment": "stitch"
+  },
+  {
+   "id": "armchair-pigeons",
+   "text": "Seven pigeons on the roof opposite. I didn't even arrange it.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "armchair-red",
+   "text": "Red wool. The only colour in the room. That's correct.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 3,
+   "moment": "stitch"
+  },
+  {
+   "id": "armchair-lovely",
+   "text": "Most things are lovely, once you count them carefully.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "armchair-fills",
+   "text": "Keep going and it fills the room. Exponentially. I'd allow it.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 3,
+   "moment": "stitch"
+  },
+  {
+   "id": "armchair-chair",
+   "text": "The chair is the shape of me. I measured. It's close.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "armchair-eye",
+   "text": "The cat opened one eye. Exactly one. She's efficient.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "armchair-mistake",
+   "text": "A mistake two rows back. It's part of the proof now.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 3,
+   "moment": "stitch"
+  },
+  {
+   "id": "armchair-minutes",
+   "text": "Saturday has more minutes in it. I have checked.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "armchair-through",
+   "text": "Hook, catch, pull through. The whole of it.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 3,
+   "moment": "stitch"
+  },
+  {
+   "id": "armchair-breathe",
+   "text": "In for five. Out for seven. Both prime. Sorry.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "armchair-drop",
+   "text": "A drop on the glass, taking the shortest path. It is not.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "armchair-shy",
+   "text": "Shy is just counting before you speak.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "armchair-curvature",
+   "text": "Negative curvature. The blanket disagrees.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 3,
+   "moment": "stitch"
+  },
+  {
+   "id": "armchair-kettle",
+   "text": "A kettle in the flat below. Someone else is awake. Hello.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "armchair-tiles",
+   "text": "Thirty-one tiles on that roof. Still thirty-one.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "armchair-word",
+   "text": "Hyperbolic. My favourite word to say quietly.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 3,
+   "moment": "stitch"
+  },
+  {
+   "id": "armchair-egg-waltz",
+   "text": "Her tail has been in three-four time all morning. I've written it down.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 1,
+   "moment": "glance",
+   "rare": true
+  },
+  {
+   "id": "armchair-egg-offbyone",
+   "text": "If you are counting my stitches, you're off by one. It's fine. Most people are.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "armchair-egg-wrap",
+   "text": "One day this will be big enough to wrap the cat in. She will object, beautifully.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 1,
+   "moment": "stitch",
+   "rare": true
+  },
+  {
+   "id": "armchair-fiftythree",
+   "text": "Fifty-three. A prime. I'll let it stand a moment.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 6,
+   "moment": "stitch"
+  },
+  {
+   "id": "armchair-tension",
+   "text": "Even tension. It took me four years to learn and one morning to forget.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 6,
+   "moment": "stitch"
+  },
+  {
+   "id": "armchair-catwide",
+   "text": "The sill is exactly one cat wide. She checked.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 6,
+   "moment": "glance"
+  },
+  {
+   "id": "armchair-function",
+   "text": "Steam off the radiator pipe, then none. A function that stopped.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "armchair-surprised",
+   "text": "The edge is frilling. It always looks surprised.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 6,
+   "moment": "stitch"
+  },
+  {
+   "id": "armchair-paw",
+   "text": "She's asleep with exactly one paw over her nose. Economical.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 6,
+   "moment": "glance"
+  },
+  {
+   "id": "armchair-floorboard",
+   "text": "The light has reached the second floorboard. Saturday is on schedule.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "armchair-round",
+   "text": "Another round. Another round more than the last.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 6,
+   "moment": "stitch"
+  },
+  {
+   "id": "armchair-hear",
+   "text": "Quiet enough to hear the wool pass the hook.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "armchair-fortythree",
+   "text": "Forty-three. Also prime. A lucky row.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 6,
+   "moment": "stitch"
+  },
+  {
+   "id": "armchair-window",
+   "text": "Rain on the window at nearly regular intervals. Nearly. I'm being generous.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "armchair-observer",
+   "text": "The sun found the cat before it found me. She's the better observer.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 6,
+   "moment": "glance"
+  },
+  {
+   "id": "armchair-knot",
+   "text": "A knot in the wool. Small topology. I'll undo it later. Or never.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 3,
+   "moment": "stitch"
+  },
+  {
+   "id": "armchair-neverdown",
+   "text": "If I never stopped, it would never lie down. I find that comforting, not alarming.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 3,
+   "moment": "stitch"
+  },
+  {
+   "id": "armchair-upstairs",
+   "text": "Someone upstairs is up. Three steps, pause, two steps. Not prime. Never mind.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "armchair-sparrow",
+   "text": "A sparrow on the gutter, counting nothing. Lucky sparrow.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "armchair-sock",
+   "text": "One sock on, one off. A partial proof of getting up.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "armchair-darker",
+   "text": "Halfway down the ball the red looks darker. Same wool. It's the light.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 3,
+   "moment": "stitch"
+  },
+  {
+   "id": "armchair-fridge",
+   "text": "The fridge cycles every eleven minutes. Prime. I'm fond of the fridge.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "armchair-ninetyseven",
+   "text": "Ninety-seven stitches. I won't round it.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 3,
+   "moment": "stitch"
+  },
+  {
+   "id": "armchair-dust",
+   "text": "Dust in the light, moving as if nobody's watching. Lovely.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "armchair-frost",
+   "text": "Frost on half the roof opposite. The half in shadow. Correct of it.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "armchair-page",
+   "text": "The book on the arm of the chair is open at page one hundred and one. I've been there a month.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "armchair-gauge",
+   "text": "My gauge is a little off. The blanket will be slightly larger than the truth.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 3,
+   "moment": "stitch"
+  },
+  {
+   "id": "armchair-equilibrium",
+   "text": "Tea at room temperature now. The tea and I have reached equilibrium.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "armchair-rest",
+   "text": "Her tail stopped. Then started. A rest in the music.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "armchair-fogged",
+   "text": "Glasses fogged from the tea. Everything is a soft estimate.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "armchair-nearly",
+   "text": "The hook catches every time. Very nearly every time.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 3,
+   "moment": "stitch"
+  },
+  {
+   "id": "armchair-weekdays",
+   "text": "On weekdays I answer questions. On Saturday I ask the wool.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "armchair-politely",
+   "text": "Six would ruffle too politely. Seven is honest.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 3,
+   "moment": "stitch"
+  },
+  {
+   "id": "armchair-kinder",
+   "text": "The clock in the hall runs slow. I've never fixed it. It keeps a kinder time.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "armchair-eight",
+   "text": "A pigeon landed. Eight pigeons now. Even. I'll wait for one to leave.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "armchair-trust",
+   "text": "My left hand knows where the wool is. My right hand trusts it.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 3,
+   "moment": "stitch"
+  },
+  {
+   "id": "armchair-recursion",
+   "text": "The blanket on my knees is warm from the blanket I'm making. Recursion.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "armchair-dropped",
+   "text": "Dropped one. Picked it up. Nobody saw. Even I barely did.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 3,
+   "moment": "stitch"
+  },
+  {
+   "id": "armchair-fifth",
+   "text": "Someone's kettle, two floors down. It sings a fifth above mine.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "armchair-saddle",
+   "text": "One cloud shaped like a saddle. Negative curvature again. The sky is on my side.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "armchair-hurry",
+   "text": "This row will take eleven minutes. I'm in no hurry to be right.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 3,
+   "moment": "stitch"
+  },
+  {
+   "id": "armchair-sorry",
+   "text": "I said sorry to the chair just now. For the elbow.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "armchair-brain",
+   "text": "Now it looks like a brain. A small, red, opinionated brain.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 3,
+   "moment": "stitch"
+  },
+  {
+   "id": "armchair-toast",
+   "text": "Toast later. Two slices, one cut on the diagonal. Variety.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "armchair-stable",
+   "text": "The cat looked at the wool. I looked at the cat. Neither of us moved. A stable equilibrium.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "armchair-onerule",
+   "text": "No pattern written down. Just one rule, repeated. Like most good days.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 3,
+   "moment": "stitch"
+  },
+  {
+   "id": "armchair-cars",
+   "text": "The street is empty. The parked cars all the same distance apart. Almost.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "armchair-planet",
+   "text": "The ball turns in the basket as I pull. A small planet, unwinding.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 3,
+   "moment": "stitch"
+  },
+  {
+   "id": "armchair-firstterm",
+   "text": "Nobody else awake. I'm the first term of the sequence.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "armchair-smaller",
+   "text": "Too loose. Undo two. Better. It's never a loss, only a smaller number.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 3,
+   "moment": "stitch"
+  },
+  {
+   "id": "armchair-neverpeople",
+   "text": "I count stairs, tiles, pigeons. Never people. People don't like it.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "armchair-sea",
+   "text": "Each row a little longer than the last. By the twentieth it will be a sea.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 3,
+   "moment": "stitch"
+  },
+  {
+   "id": "armchair-odd",
+   "text": "Shoulders down. Hook light. Breathe on the odd stitches.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "armchair-adagio",
+   "text": "Her tail is slowing down. Adagio. She's nearly properly asleep.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "armchair-pipestart",
+   "text": "The pipes just knocked once. Someone has turned on a tap. The day has an origin now.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "armchair-hum",
+   "text": "I hum while I count. Not a tune. Just the numbers, sung.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 3,
+   "moment": "stitch"
+  },
+  {
+   "id": "armchair-egg-romantic",
+   "text": "Make this blanket big enough and it will never fit in any room. It's the most romantic fact I know.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 1,
+   "moment": "stitch",
+   "rare": true
+  },
+  {
+   "id": "armchair-egg-seven",
+   "text": "The cat once knocked exactly seven things off this sill, one a week, in order of size. I've never told anyone.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 1,
+   "moment": "glance",
+   "rare": true
+  },
+  {
+   "id": "armchair-egg-kettle",
+   "text": "I know pi to forty places. I only say them to the kettle.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "armchair-egg-error",
+   "text": "Somewhere in this blanket is one mistake I made on purpose. Don't look for it. You'll find it.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 1,
+   "moment": "stitch",
+   "rare": true
+  },
+  {
+   "id": "armchair-egg-company",
+   "text": "You're very quiet. I like that. I'll count you as company.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "armchair-egg-baseseven",
+   "text": "Last night I dreamed in base seven. Everything came out even. Sorry. I'm still pleased.",
+   "places": [
+    "armchair"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  }
+ ]
+}

@@ -1,0 +1,826 @@
+{
+ "kind": "thoughts",
+ "place": "kitchen",
+ "label": "Written in his voice by the face's maker. Text only: the page shows it, or reads it in an inner voice made by a speech model.",
+ "thoughts": [
+  {
+   "id": "kitchen-rain",
+   "text": "First rain in months.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "glance"
+  },
+  {
+   "id": "kitchen-asphalt",
+   "text": "You can smell it, off the asphalt.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-line",
+   "text": "Same line. Three times.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "read"
+  },
+  {
+   "id": "kitchen-page",
+   "text": "Turn it anyway. Just to hear it.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "page"
+  },
+  {
+   "id": "kitchen-mug",
+   "text": "Still warm.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "sip"
+  },
+  {
+   "id": "kitchen-roads",
+   "text": "Little roads, down the glass.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "glance"
+  },
+  {
+   "id": "kitchen-nobody",
+   "text": "Nobody needs me.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "settle"
+  },
+  {
+   "id": "kitchen-listen",
+   "text": "Just listening.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "settle"
+  },
+  {
+   "id": "kitchen-lamp",
+   "text": "One lamp. That's enough.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-midnight",
+   "text": "Midnight call. Nothing much.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-sleep",
+   "text": "Can't sleep straight after. Never could.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-pot",
+   "text": "Whole pot. For one man.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "sip"
+  },
+  {
+   "id": "kitchen-fridge",
+   "text": "Fridge hums in a different key at night.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-bunks",
+   "text": "Somebody's snoring down the hall. The new guy.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-weather",
+   "text": "The fire season heard that.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "kitchen-smell",
+   "text": "Best smell in the world.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-crossword",
+   "text": "Seven letters. I'll get it in the morning.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "read"
+  },
+  {
+   "id": "kitchen-weather2",
+   "text": "Weather page says clear. Ha.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "page"
+  },
+  {
+   "id": "kitchen-cold",
+   "text": "Gone cold. Drink it anyway.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "sip"
+  },
+  {
+   "id": "kitchen-hands",
+   "text": "Hands don't smell like smoke tonight.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-uncle",
+   "text": "My uncle could hear rain coming.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "kitchen-plants",
+   "text": "Somebody should water those. Never mind.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "kitchen-drops",
+   "text": "That one's winning. No. That one.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "kitchen-quiet",
+   "text": "Quiet's a good sound.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "settle"
+  },
+  {
+   "id": "kitchen-tired",
+   "text": "Tired in the good way.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "settle"
+  },
+  {
+   "id": "kitchen-phone",
+   "text": "Should call my mother Sunday.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-ash",
+   "text": "No ash in anything. Strange.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-news",
+   "text": "Same news. Different day.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "read"
+  },
+  {
+   "id": "kitchen-five",
+   "text": "Five more minutes. Then bed.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-five2",
+   "text": "That was twenty minutes ago.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-roof",
+   "text": "Rain on the bay roof. Like gravel.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "kitchen-ditch",
+   "text": "Somewhere a dry creek is waking up.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "kitchen-mugchip",
+   "text": "Chip in the handle. Still my mug.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "sip"
+  },
+  {
+   "id": "kitchen-sugar",
+   "text": "Who keeps moving the sugar.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-breathe",
+   "text": "In. Out. That's all tonight is.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "settle"
+  },
+  {
+   "id": "kitchen-egg-truck",
+   "text": "The engine misses us when we sleep. I think.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "kitchen-egg-grand",
+   "text": "Grandmother said rain is the sky remembering.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 1,
+   "moment": "glance",
+   "rare": true
+  },
+  {
+   "id": "kitchen-egg-watch",
+   "text": "Somebody's watching. ...Nah.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 1,
+   "moment": "glance",
+   "rare": true
+  },
+  {
+   "id": "kitchen-egg-moth",
+   "text": "Wonder where the bay's moth goes when it rains.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "kitchen-egg-paint",
+   "text": "Feels like I'm in a painting tonight.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 1,
+   "moment": "settle",
+   "rare": true
+  },
+  {
+   "id": "kitchen-egg-coffee",
+   "text": "Coffee at three. Doctor said no. Doctor's asleep.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 1,
+   "moment": "sip",
+   "rare": true
+  },
+  {
+   "id": "kitchen-drought",
+   "text": "Headline's about the drought. Not tonight it isn't.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "read"
+  },
+  {
+   "id": "kitchen-scores",
+   "text": "Box scores. Our team lost. Nobody's hurt.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "read"
+  },
+  {
+   "id": "kitchen-comics",
+   "text": "Sports page. Comics. Back to the sports page.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "page"
+  },
+  {
+   "id": "kitchen-halfcup",
+   "text": "Half a cup more. Then really bed.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "sip"
+  },
+  {
+   "id": "kitchen-gutter",
+   "text": "Gutter's running. First time this year.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "glance"
+  },
+  {
+   "id": "kitchen-chair",
+   "text": "Chair takes my weight like it knows me.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "settle"
+  },
+  {
+   "id": "kitchen-clock",
+   "text": "Kitchen clock ticks louder after midnight.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-sparks",
+   "text": "Rain in the lamplight. Like sparks going the wrong way.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "glance"
+  },
+  {
+   "id": "kitchen-shoulders",
+   "text": "Shoulders came down. Didn't know they were up.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "settle"
+  },
+  {
+   "id": "kitchen-crew",
+   "text": "Whole crew asleep. Station's breathing slow.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-letters",
+   "text": "Letters page. Everybody's mad about the road.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "read"
+  },
+  {
+   "id": "kitchen-boat",
+   "text": "Ad for a boat. Where would I put a boat.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "page"
+  },
+  {
+   "id": "kitchen-saddle",
+   "text": "Somebody's selling a saddle. Almost worth calling.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "page"
+  },
+  {
+   "id": "kitchen-second",
+   "text": "Second cup tastes like the first one, remembered.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "sip"
+  },
+  {
+   "id": "kitchen-spoon",
+   "text": "Left the spoon in. My mother'd say something.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "sip"
+  },
+  {
+   "id": "kitchen-puddle",
+   "text": "Puddle by the hydrant. Haven't seen one since spring.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "kitchen-baylight",
+   "text": "Bay light's on across the yard. Engine's asleep under it.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "kitchen-socks",
+   "text": "Boots off. Socks on the cold floor. Fine.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "settle"
+  },
+  {
+   "id": "kitchen-toaster",
+   "text": "Toaster's got crumbs from three shifts back.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-board",
+   "text": "Duty board on the wall. I'm not on it till Thursday.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-captainsmug",
+   "text": "The captain's mug, washed, upside down. He'll ask who did it.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-pager",
+   "text": "Pager's quiet. Face down. Let it sleep too.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-frogs",
+   "text": "Frogs out back. Didn't know we had frogs.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-stew",
+   "text": "Recipe for green chile stew. Ours is better.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "read"
+  },
+  {
+   "id": "kitchen-horoscope",
+   "text": "Horoscope says rest. First time it's been right.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "read"
+  },
+  {
+   "id": "kitchen-ring",
+   "text": "Corner of the page soft from the mug. Little brown moon.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "page"
+  },
+  {
+   "id": "kitchen-lukewarm",
+   "text": "Lukewarm. Turns out that's my favourite.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "sip"
+  },
+  {
+   "id": "kitchen-wipers",
+   "text": "Car goes by slow, wipers going. Somebody else up.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "kitchen-smartmoth",
+   "text": "Moth on the window, inside. Smart moth.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "kitchen-louder",
+   "text": "Shut my eyes a second. Rain gets louder when you do that.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "settle"
+  },
+  {
+   "id": "kitchen-shirt",
+   "text": "Shirt still smells of smoke. Tomorrow's wash.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-eat",
+   "text": "Should eat something. The rain's enough.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-fold",
+   "text": "Fold it back the way it came. Never works.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "page"
+  },
+  {
+   "id": "kitchen-bitter",
+   "text": "Bottom of the pot. Bitter. Still drinking it.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "sip"
+  },
+  {
+   "id": "kitchen-leaves",
+   "text": "Leaves stuck to the glass. Hold on, little ones.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "kitchen-heavy",
+   "text": "Heavy in the chair. Light in the head.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "settle"
+  },
+  {
+   "id": "kitchen-bell",
+   "text": "Station bell's quiet. Best sound it makes.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-burnmap",
+   "text": "Burn map in the paper. Ours is the small black patch. Looks smaller in print.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "read"
+  },
+  {
+   "id": "kitchen-scanner",
+   "text": "Scanner's low. Just rain talking on it.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-grey",
+   "text": "Sky's going grey at the edges. Not yet.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "kitchen-road",
+   "text": "Wet road out there. Engine'd hold it fine.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-obituary",
+   "text": "Old man from the next valley in the obituaries. Ninety-one. Good run.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "read"
+  },
+  {
+   "id": "kitchen-egg-clapping",
+   "text": "Rain on the roof sounds like the whole crew clapping. Quiet. For the rain.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 1,
+   "moment": "glance",
+   "rare": true
+  },
+  {
+   "id": "kitchen-egg-margin",
+   "text": "Somebody wrote good man in the margin of the station paper once. Never found out who wrote it, or who it meant.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 1,
+   "moment": "read",
+   "rare": true
+  },
+  {
+   "id": "kitchen-egg-chair",
+   "text": "Every station has one chair nobody sits in. Ours is by the window. Tonight it looks taken.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "kitchen-steam",
+   "text": "Steam off the mug fogs the window a little. Rain on one side, me on the other.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "sip"
+  },
+  {
+   "id": "kitchen-wet",
+   "text": "Yard light shining on wet gravel. Haven't seen that shine all summer.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "kitchen-classifieds",
+   "text": "Somebody's giving away puppies. Station could use a dog. Captain would say no. Captain would cave.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "read"
+  },
+  {
+   "id": "kitchen-listening2",
+   "text": "Rain steady now. Nothing to do but let it.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "settle"
+  }
+ ]
+}
