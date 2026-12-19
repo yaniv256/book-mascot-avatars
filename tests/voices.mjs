@@ -30,7 +30,7 @@ const fake = createServer(async (req, res) => {
   if (req.url === '/v1/openai/audio/speech') { speech.push(JSON.parse(body).voice); res.writeHead(200, { 'content-type': 'audio/wav' }); return res.end(wav); }
   j(404, {});
 }).listen(18921);
-rmSync(ids, { recursive: true, force: true });
+rmSync(ids, { recursive: true, force: true }); rmSync(root + 'server/.voice-id', { force: true });   // the other tests leave a cached bounce id
 const env = { ...process.env, BOUNCE_PORT: '18922', BOUNCE_VOICE: 'hosted', BOUNCE_PER_MINUTE: '100', B3_API_URL: 'http://127.0.0.1:18921', B3_API_SECRET: 'x', DEEPINFRA_API_KEY: 'x', DEEPINFRA_URL: 'http://127.0.0.1:18921' };
 const srv = spawn('node', ['server/bounce-voice.mjs'], { env, stdio: 'inherit', cwd: root });
 await new Promise((r) => setTimeout(r, 800));
@@ -52,4 +52,4 @@ try {
   assert.equal(adds, 0, 'the server never registers a voice');
   for (const v of speech) assert.ok(v === 'v-bounce' || v === 'id-prof', 'only mapped ids reach DeepInfra: ' + v);
   console.log('PASS voices: table pinned; default unchanged; name resolved once then cached; unregistered 503 without speech; unknown 400; never registers');
-} finally { srv.kill(); fake.close(); rmSync(ids, { recursive: true, force: true }); }
+} finally { srv.kill(); fake.close(); rmSync(ids, { recursive: true, force: true }); rmSync(root + 'server/.voice-id', { force: true }); }
