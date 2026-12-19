@@ -18,6 +18,9 @@ Nothing here is a video. One short reference clip was generated once and used on
 | `index.html`, `host.js`, `rules.js`, `device.js` | The live page: speak box, voice sources, gesture-rule editor, on-device voice. |
 | `server/bounce-voice.mjs` | The voice server behind the API source (Node 20+, no dependencies). |
 | `manifest.json` | Name, version, features, credit, licence, and a sha256 for every file. |
+| `player.js` | A host for ordinary web pages: plays a clip and makes him talk (Apache-2.0). |
+| `tools/make-clip.py` | Makes a clip (audio + phoneme timeline) offline with the Kokoro voice. |
+| `demo/` | A static page showing the player, with a sample clip. |
 | `voice.wav` | A 9 s sample of his voice, for voice cloning (e.g. Chatterbox Turbo). |
 | `assets/*.wav` | His sound effects: landings and the springy dots. |
 | `LICENSE-ART` | CC BY-NC-SA 4.0, for the artwork. |
@@ -79,6 +82,26 @@ To show a local server to yourself from anywhere through a Babel3 agent: start t
 
 With no voice at all, the page moves his mouth to made-up times, silently. `rules.js` lets a visitor edit the word-to-gesture
 rules (`src/art/keys/library.json`, without the drawings) and try them live.
+
+### On an ordinary web page
+
+`player.js` is that host for a plain static page (a MkDocs book, GitHub Pages), with no server and no daemon. Copy `frame.html`, `player.js` and `assets/` together, then:
+
+```html
+<script src="player.js" defer></script>
+<div class="bounce-player" data-clip="clips/welcome.json"></div>
+```
+
+It shows Bounce with **Play** and **Mute** buttons and the words as captions, the spoken word highlighted. Nothing plays, and no sound effect sounds, until the reader presses Play. `demo/index.html` is a working example; serve the repo folder (for example `python3 -m http.server`) and open `/demo/`.
+
+A clip is an audio file plus a JSON timeline (format `bounce-clip/1`: words with phoneme times, in ms from the start of the audio). Make one offline, for free, with the open-source Kokoro voice:
+
+```bash
+conda activate tts   # python 3.11 with: pip install "numpy<2" "torch==2.2.2" kokoro soundfile
+python tools/make-clip.py "Hi! I'm Bounce." demo/clips/hello
+```
+
+That writes `demo/clips/hello.mp3` and `demo/clips/hello.json`. `ffmpeg` must be on the PATH.
 
 ## Credit and licence
 
