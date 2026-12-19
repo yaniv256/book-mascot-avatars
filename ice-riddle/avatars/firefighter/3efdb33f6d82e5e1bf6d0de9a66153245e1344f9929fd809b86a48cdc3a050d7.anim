@@ -1,0 +1,853 @@
+{
+ "kind": "thoughts",
+ "place": "bay",
+ "label": "Written in his voice by the face's maker. Text only: the page shows it, or reads it in an inner voice made by a speech model.",
+ "thoughts": [
+  {
+   "id": "bay-ticks",
+   "text": "Engine ticks as it cools.",
+   "places": [
+    "bay"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "bay-tonight",
+   "text": "Not because it's needed tonight.",
+   "places": [
+    "bay"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "bay-willbe",
+   "text": "Because it will be.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "bay-moth",
+   "text": "Moth's trying to remember something.",
+   "places": [
+    "bay"
+   ],
+   "weight": 6,
+   "moment": "glance"
+  },
+  {
+   "id": "bay-oil",
+   "text": "Oil and cool air. Good smell.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "bay-saddle",
+   "text": "Grandfather oiled a saddle like this. Slow.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "bay-empty",
+   "text": "Head's empty. The good way.",
+   "places": [
+    "bay"
+   ],
+   "weight": 6,
+   "moment": "settle"
+  },
+  {
+   "id": "bay-patient",
+   "text": "Red and patient. Both of us.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "bay-egg-moth",
+   "text": "Same moth as last year. I swear.",
+   "places": [
+    "bay"
+   ],
+   "weight": 1,
+   "moment": "glance",
+   "rare": true
+  },
+  {
+   "id": "bay-again",
+   "text": "Rag along the edge. Slow. Again.",
+   "places": [
+    "bay"
+   ],
+   "weight": 6,
+   "moment": "rag"
+  },
+  {
+   "id": "bay-handlenext",
+   "text": "Axe head's clean. Handle next.",
+   "places": [
+    "bay"
+   ],
+   "weight": 6,
+   "moment": "rag"
+  },
+  {
+   "id": "bay-shadow",
+   "text": "Work lamp throws my shadow up the wall. Big guy.",
+   "places": [
+    "bay"
+   ],
+   "weight": 6,
+   "moment": "glance"
+  },
+  {
+   "id": "bay-bench",
+   "text": "Bench is cold. Good cold.",
+   "places": [
+    "bay"
+   ],
+   "weight": 6,
+   "moment": "settle"
+  },
+  {
+   "id": "bay-owns",
+   "text": "Big door open. Night air coming in like it owns the place.",
+   "places": [
+    "bay"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "bay-true",
+   "text": "Turn it. Look down the edge. True.",
+   "places": [
+    "bay"
+   ],
+   "weight": 6,
+   "moment": "rag"
+  },
+  {
+   "id": "bay-reddark",
+   "text": "Engine's red even in the dark.",
+   "places": [
+    "bay"
+   ],
+   "weight": 6,
+   "moment": "glance"
+  },
+  {
+   "id": "bay-ready",
+   "text": "Hose racks full. Ready.",
+   "places": [
+    "bay"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "bay-nod",
+   "text": "Nod to myself. Done.",
+   "places": [
+    "bay"
+   ],
+   "weight": 6,
+   "moment": "settle"
+  },
+  {
+   "id": "bay-thirsty",
+   "text": "Wood handle drinks the oil. Thirsty thing.",
+   "places": [
+    "bay"
+   ],
+   "weight": 6,
+   "moment": "rag"
+  },
+  {
+   "id": "bay-doorstars",
+   "text": "Stars out past the door. Didn't see them till now.",
+   "places": [
+    "bay"
+   ],
+   "weight": 6,
+   "moment": "glance"
+  },
+  {
+   "id": "bay-wash",
+   "text": "Floor's wet from the wash. Smells like rain that isn't.",
+   "places": [
+    "bay"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "bay-both",
+   "text": "Tired and done. Not the same thing. Tonight both.",
+   "places": [
+    "bay"
+   ],
+   "weight": 6,
+   "moment": "settle"
+  },
+  {
+   "id": "bay-warms",
+   "text": "Slow strokes. The handle warms up.",
+   "places": [
+    "bay"
+   ],
+   "weight": 6,
+   "moment": "rag"
+  },
+  {
+   "id": "bay-roundtoo",
+   "text": "Moth's still going round. Me too, sort of.",
+   "places": [
+    "bay"
+   ],
+   "weight": 6,
+   "moment": "glance"
+  },
+  {
+   "id": "bay-stone",
+   "text": "Stone, then oil. Grandfather's order.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "rag"
+  },
+  {
+   "id": "bay-lined",
+   "text": "Boots lined up by the rig. Like they're waiting for the bell.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "bay-crickets",
+   "text": "Crickets out on the lot. Louder when I stop.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "bay-turnout",
+   "text": "Turnout coat on the hook. Arms out. Looks tired.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "bay-moreoil",
+   "text": "Rag's more oil than rag now. Still works.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "rag"
+  },
+  {
+   "id": "bay-better",
+   "text": "Hands smell of oil. Better than smoke.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "settle"
+  },
+  {
+   "id": "bay-ballgame",
+   "text": "Radio on the bench, low. Ball game, somebody else's town.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "bay-mud",
+   "text": "Tires still got mud from the ridge. Morning job.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "bay-sanded",
+   "text": "Sanded the handle smooth last spring. Still smooth.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "rag"
+  },
+  {
+   "id": "bay-backwards",
+   "text": "Tick. Tick. Engine's telling the day backwards.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "bay-ragdown",
+   "text": "Shoulders down. Rag down. Breath out.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "settle"
+  },
+  {
+   "id": "bay-thinking",
+   "text": "Moth landed on the lamp. Went still. Thinking.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "bay-wrong",
+   "text": "Bay clock says one. Bay clock's always wrong.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "bay-lamp",
+   "text": "Shine on the head. Can see the lamp in it.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "rag"
+  },
+  {
+   "id": "bay-inspection",
+   "text": "Station cat walking the bumper. Inspection.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "bay-hydrant",
+   "text": "Hydrant out front catching the streetlight.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "bay-notch",
+   "text": "Little notch in the blade. A rock on the ridge did that. Leave it. It's a story.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "rag"
+  },
+  {
+   "id": "bay-step",
+   "text": "Sit on the step of the rig. Feet on the floor.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "settle"
+  },
+  {
+   "id": "bay-chalk",
+   "text": "Chalkboard says who's on. Somebody drew a cat.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "bay-bigmoon",
+   "text": "Moon in the doorway. Big as the door.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "bay-nohurry",
+   "text": "Not in a hurry. The tool isn't either.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "rag"
+  },
+  {
+   "id": "bay-foam",
+   "text": "Coffee in a foam cup on the bench. Gone cold. Doesn't matter.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "bay-chain",
+   "text": "Saw chain next. Tomorrow. Maybe tonight.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "rag"
+  },
+  {
+   "id": "bay-crooked",
+   "text": "Brush truck's parked crooked. Fix it in the morning. Or not.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "bay-trio",
+   "text": "Lamp hums. Moth hums. I hum. Bad trio.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "bay-plan",
+   "text": "Sit heavy. Get up light. That's the plan.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "settle"
+  },
+  {
+   "id": "bay-chrome",
+   "text": "Wipe the water spots off the chrome. Nobody'll notice. I'll notice.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "rag"
+  },
+  {
+   "id": "bay-nozzles",
+   "text": "Nozzles in a row, all pointing the same way. Good.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "bay-hay",
+   "text": "Warm wind through the door. Smells like cut hay.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "bay-waving",
+   "text": "Gloves drying on the mirror. Fingers out like they're waving.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "rag"
+  },
+  {
+   "id": "bay-stay",
+   "text": "Big door's track squeaks at the same spot every time. Oil it tomorrow. Said that last week.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "bay-bumper",
+   "text": "Lean on the bumper. Engine's still warm.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "settle"
+  },
+  {
+   "id": "bay-dog",
+   "text": "Lot's empty. One streetlight. One dog crossing.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "bay-lives",
+   "text": "Done. Back on the rack. Right where it lives.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "rag"
+  },
+  {
+   "id": "bay-fish",
+   "text": "Grease on my forearm in the shape of a fish.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "bay-fold",
+   "text": "Fold the rag. Fold it again. Clean side out.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "rag"
+  },
+  {
+   "id": "bay-mirror",
+   "text": "Rig's mirror shows me tired. Rig doesn't mind.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "bay-ladder",
+   "text": "Ladder up on the rack. Never climbed it at a fire. Climbed it for a cat once.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "bay-oilnight",
+   "text": "Long breath out. Oil and night.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "settle"
+  },
+  {
+   "id": "bay-hears",
+   "text": "Grandfather never hurried a tool. Said it can hear you.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "rag"
+  },
+  {
+   "id": "bay-cones",
+   "text": "Orange cones stacked by the wall. Party hats for the road.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "bay-smell",
+   "text": "Little bit of rain coming, maybe. Nose says so.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "bay-candle",
+   "text": "Old candle stub rubbed on the handle. Works better than anything in a can.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "rag"
+  },
+  {
+   "id": "bay-scanner",
+   "text": "Scanner chirps. Cat in a tree two towns over. Not ours.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "bay-company",
+   "text": "Just me and the rig. Good company. Doesn't talk.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "settle"
+  },
+  {
+   "id": "bay-web",
+   "text": "Spider web on the mirror, gold in the lamp. Leaving it.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "bay-gave",
+   "text": "Bolt on the axe head finally gave. New one in. Good as ever.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "rag"
+  },
+  {
+   "id": "bay-tank",
+   "text": "Tank on the rig full to the top. Sleeps easy.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "bay-time",
+   "text": "Rag going in time with the ticks. Didn't plan that.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "rag"
+  },
+  {
+   "id": "bay-grey",
+   "text": "Sky over the lot going grey. Didn't mean to stay this long.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "bay-drying",
+   "text": "Washed the rig at sundown. She's drying slow.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "bay-halfway",
+   "text": "Untie the boots. Don't take them off. Halfway to bed.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "settle"
+  },
+  {
+   "id": "bay-across",
+   "text": "Thumb across the edge, never along. Uncle's rule.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "rag"
+  },
+  {
+   "id": "bay-sweep",
+   "text": "Swept the bay. Sweeping's the best thinking.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "bay-office",
+   "text": "Light's on in the captain's office. He's up too. Neither of us says.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "bay-oilcan",
+   "text": "Oil can with the dent. Older than the station.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "rag"
+  },
+  {
+   "id": "bay-church",
+   "text": "Night shift's quiet as a church.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "bay-trade",
+   "text": "Sat down for a minute an hour ago.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "settle"
+  },
+  {
+   "id": "bay-twomoons",
+   "text": "Moon on the chrome. Two moons.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "bay-onemore",
+   "text": "Last stroke. Always one more than I need.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "rag"
+  },
+  {
+   "id": "bay-outlines",
+   "text": "Every tool in its outline on the wall. Nobody missing.",
+   "places": [
+    "bay"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "bay-egg-knuckle",
+   "text": "The moth landed on my knuckle once. Stayed till I finished the whole handle. Supervisor.",
+   "places": [
+    "bay"
+   ],
+   "weight": 1,
+   "moment": "glance",
+   "rare": true
+  },
+  {
+   "id": "bay-egg-older",
+   "text": "Engine's older than the new guy. Some nights I talk to it more.",
+   "places": [
+    "bay"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "bay-egg-still",
+   "text": "This axe was my grandfather's. Handle's been changed three times. Head's been changed twice. Still his.",
+   "places": [
+    "bay"
+   ],
+   "weight": 1,
+   "moment": "rag",
+   "rare": true
+  },
+  {
+   "id": "bay-egg-wrongrig",
+   "text": "Bell rang once while I was half asleep on this bench. I was on the rig before I woke up. Wrong rig.",
+   "places": [
+    "bay"
+   ],
+   "weight": 1,
+   "moment": "settle",
+   "rare": true
+  },
+  {
+   "id": "bay-egg-hosebed",
+   "text": "Station cat sleeps in the hose bed. Rode to a fire once. Never left the truck. Best crew member.",
+   "places": [
+    "bay"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "bay-egg-owl",
+   "text": "An owl came in the big door once. Sat on the ladder. Left. Never wrote it up.",
+   "places": [
+    "bay"
+   ],
+   "weight": 1,
+   "moment": "glance",
+   "rare": true
+  },
+  {
+   "id": "bay-egg-approving",
+   "text": "Feels like the rig's watching me clean its tools. Approving. Mostly.",
+   "places": [
+    "bay"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "bay-egg-shirt",
+   "text": "This rag was a shirt. My first station shirt. Promoted.",
+   "places": [
+    "bay"
+   ],
+   "weight": 1,
+   "moment": "rag",
+   "rare": true
+  }
+ ]
+}

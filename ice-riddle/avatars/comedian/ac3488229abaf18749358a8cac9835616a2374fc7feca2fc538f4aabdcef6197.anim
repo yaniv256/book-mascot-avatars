@@ -1,0 +1,826 @@
+{
+ "kind": "thoughts",
+ "place": "kitchen",
+ "label": "Written in his voice by the face's maker. Text only: the page shows it, or reads it in an inner voice made by a speech model.",
+ "thoughts": [
+  {
+   "id": "kitchen-laugh",
+   "text": "There's a laugh in the second line. I can feel it. Can't see it.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "write"
+  },
+  {
+   "id": "kitchen-snow",
+   "text": "Snow. The big lazy kind. Nowhere to be either.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "glance"
+  },
+  {
+   "id": "kitchen-radiator",
+   "text": "Radiator's filing another complaint.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-brisket",
+   "text": "Brisket's good cold. Don't tell her.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-clock",
+   "text": "Clock's four minutes fast. Gets her places.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-tap",
+   "text": "Tap. Tap. Nothing. Tap. There it is.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "write"
+  },
+  {
+   "id": "kitchen-dog",
+   "text": "Somebody's walking a dog in this. Respect.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "kitchen-yellow",
+   "text": "Same yellow lamp. Everything in here is the same yellow.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-setup",
+   "text": "Cut the setup. The setup is always too long.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "write"
+  },
+  {
+   "id": "kitchen-needswork",
+   "text": "She's in the act again. She'll never hear it. She'd say it needs work.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-working",
+   "text": "This is me, working.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-salt",
+   "text": "Snow is sticking. Tomorrow the whole block is a bit about salt.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "kitchen-pays",
+   "text": "Nobody pays for this part. Best part.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-hat",
+   "text": "That's not a joke. That's a feeling with a hat on.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "write"
+  },
+  {
+   "id": "kitchen-homework",
+   "text": "Same chair I did homework in. Same results.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-fridge",
+   "text": "Fridge just sighed. Everybody's a critic.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-streetlight",
+   "text": "Streetlight's doing the snow a favour.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "kitchen-three",
+   "text": "Rule of three. I have two. Story of my life.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "write"
+  },
+  {
+   "id": "kitchen-train",
+   "text": "Bed at ten, like a woman with a train to catch.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-quiet",
+   "text": "Quiet house. Loudest quiet in the neighbourhood.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-paper",
+   "text": "Funny out loud, or funny on paper. Pick one.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "write"
+  },
+  {
+   "id": "kitchen-bed",
+   "text": "Should go to bed. Said that an hour ago. Funnier now.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-flake",
+   "text": "One flake on the glass, holding on. Good for you.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "kitchen-kettle",
+   "text": "The whole kitchen's off duty except me.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-mother",
+   "text": "Wrote 'my mother'. Crossed it out. Wrote 'my mother'.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "write"
+  },
+  {
+   "id": "kitchen-minutes",
+   "text": "Tomorrow is twelve minutes. Eleven of them are fine.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-pause",
+   "text": "Breathe. Don't rush the pause. The pause is the joke.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-window",
+   "text": "The window is the only one here who laughs at everything.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "kitchen-egg-up",
+   "text": "Somebody's up. Ma? No. The radiator.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "kitchen-egg-best",
+   "text": "Best joke I ever wrote, I wrote at this table. Nobody laughed. She laughed.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 1,
+   "moment": "write",
+   "rare": true
+  },
+  {
+   "id": "kitchen-egg-late",
+   "text": "If you're up this late too, eat something. There's brisket.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 1,
+   "moment": "glance",
+   "rare": true
+  },
+  {
+   "id": "kitchen-fine",
+   "text": "Opener's fine. Fine is the worst thing a joke can be.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "write"
+  },
+  {
+   "id": "kitchen-tag",
+   "text": "Found a tag. Tags are the change you find in the couch.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "write"
+  },
+  {
+   "id": "kitchen-plough",
+   "text": "Snowplough going by, slow, like it's reading the street.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "glance"
+  },
+  {
+   "id": "kitchen-teapot",
+   "text": "Her teapot's shaped like a cottage. Nobody in this family has ever seen a cottage.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-thursday",
+   "text": "Thursday crowd won't get this. Thursday crowd gets nothing. I love the Thursday crowd.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "write"
+  },
+  {
+   "id": "kitchen-squeak",
+   "text": "This chair squeaks on the word \"but\". Every time.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-otherlamp",
+   "text": "Lamp across the street's still on. Somebody else is writing a bad joke.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "glance"
+  },
+  {
+   "id": "kitchen-shorter",
+   "text": "Shorter. Shorter. There.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "write"
+  },
+  {
+   "id": "kitchen-balance",
+   "text": "Cold brisket, warm kitchen. Balance.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-pigeon",
+   "text": "Pigeon on the sill, puffed up like a man in a big coat. Same.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "glance"
+  },
+  {
+   "id": "kitchen-crumbs",
+   "text": "Crumbs on the notebook. Proof of work.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-tie",
+   "text": "Second draft. Same joke, wearing a tie.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "write"
+  },
+  {
+   "id": "kitchen-fence",
+   "text": "Crossed out so much the page looks like a fence.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "write"
+  },
+  {
+   "id": "kitchen-magnets",
+   "text": "Fridge magnets from places she's never been. Gifts. From me. Hint.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-calendar",
+   "text": "Calendar's still on October. Time moves slower in this kitchen. Cheaper, too.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-callback",
+   "text": "A callback to the first joke. The first joke doesn't know yet.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "write"
+  },
+  {
+   "id": "kitchen-footprints",
+   "text": "One set of footprints across the street, already filling in.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "kitchen-facedown",
+   "text": "Phone face down. If it can't see me, I'm not here.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-heel",
+   "text": "Heel of the rye. Her favourite part. I'm leaving it. Growth.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-walkoff",
+   "text": "Big finish. Small finish. No finish, walk off. Classic.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "write"
+  },
+  {
+   "id": "kitchen-cabinet",
+   "text": "Cabinet door won't close all the way. It's been eavesdropping since the nineties.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-angel",
+   "text": "Kid across the way made a snow angel. Strong reviews.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "kitchen-truer",
+   "text": "The truer it gets, the less I can say it on stage.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "write"
+  },
+  {
+   "id": "kitchen-spoon",
+   "text": "A spoon in the drying rack, balanced perfect. I'm not touching that. That's art.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-knock",
+   "text": "Knock knock. Who's there. Nobody. Okay, that one's mine now.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "write"
+  },
+  {
+   "id": "kitchen-worse",
+   "text": "Radiator went quiet. Somehow that's worse.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-stool",
+   "text": "Same stool I stood on to reach the cookies. Now I sit on it to reach nothing.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-bus",
+   "text": "Last bus, empty, lit up like a fish tank.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "kitchen-stop",
+   "text": "It's not the words. It's where you stop.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "write"
+  },
+  {
+   "id": "kitchen-doily",
+   "text": "There's a doily under the salt shaker. The salt shaker has never once touched furniture.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-soup",
+   "text": "Soup in the freezer, labelled in her handwriting. Soup. She's thorough.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-tenth",
+   "text": "Did this bit nine nights to nothing. Tenth night it killed. Same words.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "write"
+  },
+  {
+   "id": "kitchen-posture",
+   "text": "Somebody built a snowman with better posture than me.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "kitchen-slippers",
+   "text": "Her slippers by the door, pointed at the bedroom. Even her slippers go to bed on time.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-crowdwork",
+   "text": "Can't do crowd work at a kitchen table. The fridge won't participate.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "write"
+  },
+  {
+   "id": "kitchen-haircut",
+   "text": "School photo on the fridge. The haircut was her idea. I've never recovered.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-early",
+   "text": "Midnight. The clock says twelve-oh-four. She'd call that early.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-fog",
+   "text": "My breath on the window. Fog with opinions.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "kitchen-mean",
+   "text": "Too mean. Funny, but mean. She'd give me the look.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "write"
+  },
+  {
+   "id": "kitchen-look",
+   "text": "The look. She can do the look from the next room, asleep.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-classic",
+   "text": "If it kills Tuesday, it's new material. If it dies, it's a classic.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "write"
+  },
+  {
+   "id": "kitchen-whisper",
+   "text": "Snow's got the whole block whispering.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "kitchen-words",
+   "text": "Fridge is humming. Doesn't know the words either.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-onejoke",
+   "text": "My father told one joke his whole life. Told it great.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-comeback",
+   "text": "Wrote a comeback for a heckle I got years ago. Ready now.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "write"
+  },
+  {
+   "id": "kitchen-tea",
+   "text": "Made tea. I don't drink tea. It's what you do in this kitchen at night.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-car",
+   "text": "Car under the snow out there. Somebody's going to have a morning.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "kitchen-full",
+   "text": "Notebook's almost full. Half of it is the same joke.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "write"
+  },
+  {
+   "id": "kitchen-stairs",
+   "text": "Stairs creaked. Nobody. The house does the bit by itself.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-shovel",
+   "text": "Guy shovelling his steps at midnight. Optimist. Or he can't sleep either. Optimist.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "kitchen-rhythm",
+   "text": "Read it out loud, quiet, so she won't wake. Whispered, it's a different joke.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "write"
+  },
+  {
+   "id": "kitchen-egg-film",
+   "text": "If anybody's listening, this is the part they never put in the special. It's the good part.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "kitchen-egg-louder",
+   "text": "She reviewed my first set from the third row. One word. Louder. Still the best note I ever got.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "kitchen-egg-fridge",
+   "text": "Every night around one the fridge does eight seconds of tight material. I've timed it.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "kitchen-egg-tough",
+   "text": "Grandfather's chair creaks right on my punchline. Tough crowd, the other side.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 1,
+   "moment": "write",
+   "rare": true
+  },
+  {
+   "id": "kitchen-egg-kettle",
+   "text": "Once I did a whole set to this kitchen at four in the morning. The kettle clicked off at the end. Standing ovation.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "kitchen-egg-job",
+   "text": "Wonderful. Now find a job. She says it at the door like a blessing. It is.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 1,
+   "moment": "glance",
+   "rare": true
+  },
+  {
+   "id": "kitchen-cardinal",
+   "text": "Red bird on the fence in the snow. Only thing out there dressed for an occasion.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "kitchen-bits",
+   "text": "She keeps rubber bands on the doorknob. Forty of them. For an emergency nobody's ever had.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  }
+ ]
+}

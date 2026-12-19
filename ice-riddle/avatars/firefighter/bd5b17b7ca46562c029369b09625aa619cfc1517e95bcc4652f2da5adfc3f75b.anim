@@ -1,0 +1,853 @@
+{
+ "kind": "thoughts",
+ "place": "tailgate",
+ "label": "Written in his voice by the face's maker. Text only: the page shows it, or reads it in an inner voice made by a speech model.",
+ "thoughts": [
+  {
+   "id": "tailgate-home",
+   "text": "Everybody came home.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 6,
+   "moment": "settle"
+  },
+  {
+   "id": "tailgate-pink",
+   "text": "Pink light over a country that didn't burn.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 6,
+   "moment": "glance"
+  },
+  {
+   "id": "tailgate-legs",
+   "text": "Legs hurt. The good way.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "tailgate-lid",
+   "text": "Still warm. Somebody's gift.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "tailgate-ash",
+   "text": "Ash in the lines of my hands.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "palm"
+  },
+  {
+   "id": "tailgate-quiet",
+   "text": "Crew's gone quiet. That's how you know.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "tailgate-road",
+   "text": "Held it at the old road. All night.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "tailgate-notyet",
+   "text": "Not thinking about the fire. Not yet.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "settle"
+  },
+  {
+   "id": "tailgate-egg-coyote",
+   "text": "Coyote watched us the whole last hour. Didn't say much either.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 1,
+   "moment": "glance",
+   "rare": true
+  },
+  {
+   "id": "tailgate-meadow",
+   "text": "Meadow's still green. We kept it green.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 6,
+   "moment": "glance"
+  },
+  {
+   "id": "tailgate-truckback",
+   "text": "Truck's warm against my back.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 6,
+   "moment": "settle"
+  },
+  {
+   "id": "tailgate-blister",
+   "text": "New blister. Old spot. Old friend.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 6,
+   "moment": "palm"
+  },
+  {
+   "id": "tailgate-end",
+   "text": "Coffee tastes like the end of something.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "tailgate-birds",
+   "text": "Birds coming back. They heard it was over.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 6,
+   "moment": "glance"
+  },
+  {
+   "id": "tailgate-boots",
+   "text": "Boots full of ash. Shake them out later.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "tailgate-pink2",
+   "text": "Close my eyes. The light comes through pink.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 6,
+   "moment": "settle"
+  },
+  {
+   "id": "tailgate-sunface",
+   "text": "Sun on my face. Different from fire on my face.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "tailgate-knuckles",
+   "text": "Dirt in my knuckles. Won't come out till Thursday.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 6,
+   "moment": "palm"
+  },
+  {
+   "id": "tailgate-west",
+   "text": "Sky's clean in the west. Smoke went east and lay down.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 6,
+   "moment": "glance"
+  },
+  {
+   "id": "tailgate-sandwich",
+   "text": "Squashed sandwich in my pocket. Best meal of the week.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "tailgate-plan",
+   "text": "Sitting. That's the whole plan.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 6,
+   "moment": "settle"
+  },
+  {
+   "id": "tailgate-bestseat",
+   "text": "Tailgate's the best seat on any fire.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 6,
+   "moment": "settle"
+  },
+  {
+   "id": "tailgate-anyway",
+   "text": "Morning came anyway. It always does.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 6,
+   "moment": "glance"
+  },
+  {
+   "id": "tailgate-clean",
+   "text": "Tired all the way to the bone. Clean tired.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "tailgate-hose",
+   "text": "Hose coiled in the bed. Somebody did that right.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "tailgate-crewboss",
+   "text": "Crew boss walking the line one more time. Can't help it.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "tailgate-somebodyelse",
+   "text": "Gloves off. Hands look like somebody else's.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "palm"
+  },
+  {
+   "id": "tailgate-radio",
+   "text": "Radio's quiet. First time since yesterday.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "tailgate-deer",
+   "text": "Deer crossing the black. Sniffing. Moving on.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "tailgate-lungs",
+   "text": "Breath coming slow now. Lungs say thanks.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "settle"
+  },
+  {
+   "id": "tailgate-newguy",
+   "text": "New guy's asleep in the cab with his mouth open. Earned it.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "tailgate-comeback",
+   "text": "The ridge we lost is the one I'm looking at. Black. It'll come back.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "tailgate-jug",
+   "text": "Water warm from the jug. Still the best water.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "tailgate-cut",
+   "text": "Little cut on the thumb. Didn't feel it till now.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "palm"
+  },
+  {
+   "id": "tailgate-wetash",
+   "text": "Smell of wet ash. Not a bad smell, after.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "tailgate-stripes",
+   "text": "Light coming through the burnt trees in stripes.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "tailgate-metal",
+   "text": "Head back on the truck. Metal's cool.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "settle"
+  },
+  {
+   "id": "tailgate-helmet",
+   "text": "Helmet off. Hair stuck flat. Nobody cares.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "tailgate-hawk",
+   "text": "Hawk hunting the edge of the burn. Easy pickings.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "tailgate-pants",
+   "text": "Wiped my hands on my pants. Now my pants are worse.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "palm"
+  },
+  {
+   "id": "tailgate-laugh",
+   "text": "Somebody laughed down the line. Good sound.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "tailgate-oneminute",
+   "text": "One minute. Then I'll help coil the rest.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "settle"
+  },
+  {
+   "id": "tailgate-fence",
+   "text": "Old road's still there. So's the fence. So are we.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "tailgate-calves",
+   "text": "Calves cramping. Stretch. Don't.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "tailgate-plaid",
+   "text": "Thermos is somebody's mother's. Plaid. Older than the new guy.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "tailgate-lastsmoke",
+   "text": "Last little smoke in the snag. Watching it. It knows.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "tailgate-flour",
+   "text": "Rub the palms together. Ash falls like flour.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "palm"
+  },
+  {
+   "id": "tailgate-held",
+   "text": "Captain's on the radio saying held. Nice word.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "tailgate-humming",
+   "text": "Body's still humming. Like the cab after the saw.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "settle"
+  },
+  {
+   "id": "tailgate-cows",
+   "text": "Cows on the far fence. Didn't even move. They trusted us.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "tailgate-heads",
+   "text": "Counted heads twice. Same number. Good number.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "tailgate-ring",
+   "text": "Ring on my finger's black. Polish it on my shirt.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "palm"
+  },
+  {
+   "id": "tailgate-blushing",
+   "text": "One cloud, pink underneath. Looks like it's blushing about something.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "tailgate-song",
+   "text": "Quiet like after a song ends.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "tailgate-ground",
+   "text": "Ground's still warm. The good kind now.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "settle"
+  },
+  {
+   "id": "tailgate-pump",
+   "text": "Pump's off. First time in eleven hours. Ears still ringing.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "tailgate-yellow",
+   "text": "Little yellow flowers by the road. Didn't burn.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "tailgate-lines",
+   "text": "Life line, heart line, ash line.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "palm"
+  },
+  {
+   "id": "tailgate-ate",
+   "text": "Mother'll ask if I ate. I'll say yes. Sandwich counts.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "tailgate-sunrises",
+   "text": "Everybody in a different spot along the road. Each of us with our own sunrise.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "tailgate-sting",
+   "text": "Eyes stinging. Close them. Better.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "settle"
+  },
+  {
+   "id": "tailgate-granola",
+   "text": "Granola bar from two days ago. Tastes like a day ago.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "tailgate-horse",
+   "text": "Somebody's horse in the corral, ears up. Still nervous. Me too, a little.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "tailgate-wind",
+   "text": "Wind dropped at dawn. Thanks, wind.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "tailgate-tape",
+   "text": "Tape on two fingers. Tomorrow's problem.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "palm"
+  },
+  {
+   "id": "tailgate-stiff",
+   "text": "Shirt stiff with sweat and ash. Could stand up by itself.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "tailgate-road2",
+   "text": "Black on one side of the road. Green on the other. We were the road.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "tailgate-holds",
+   "text": "Somebody's boots next to mine on the bumper. Nobody talking. Good company.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "settle"
+  },
+  {
+   "id": "tailgate-knees",
+   "text": "Knees in the dirt all night. They'll tell me about it.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "tailgate-lookup",
+   "text": "Sun clears the hill. Everybody looks up at once.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "tailgate-lastcoffee",
+   "text": "Somebody poured the last coffee into my lid. Didn't say. Just did.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "tailgate-calluses",
+   "text": "Calluses got new calluses.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "palm"
+  },
+  {
+   "id": "tailgate-yawn",
+   "text": "Yawned so big my jaw clicked.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "tailgate-houses",
+   "text": "Houses down in the valley. Lights going off. They slept.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "tailgate-strange",
+   "text": "Nothing to do. Strange feeling. Good feeling.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "settle"
+  },
+  {
+   "id": "tailgate-nextshift",
+   "text": "Radio says next shift's coming. Let them.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "tailgate-ashfall",
+   "text": "Ash still falling a little. Like a snow that forgot to be cold.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "tailgate-beads",
+   "text": "Thumb across the palm. Again. Like worry beads.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "palm"
+  },
+  {
+   "id": "tailgate-ice",
+   "text": "Cooler's empty. We ate the ice.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "tailgate-prints",
+   "text": "Our boot prints in the ash. Hundreds. All going home.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "tailgate-sittingup",
+   "text": "Could sleep sitting up. Might.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "settle"
+  },
+  {
+   "id": "tailgate-smiling",
+   "text": "Caught myself smiling. At nothing. At the road.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "tailgate-magpie",
+   "text": "Magpie on the hood. Loud. Glad, maybe.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "tailgate-peach",
+   "text": "Ate a peach. Juice in the ash on my chin.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "tailgate-clear",
+   "text": "First water on my hands. Runs off black, then brown, then clear.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 3,
+   "moment": "palm"
+  },
+  {
+   "id": "tailgate-egg-supervisor",
+   "text": "A fawn walked right up to the truck at sunrise once. Looked the crew over. Walked off like a supervisor.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 1,
+   "moment": "glance",
+   "rare": true
+  },
+  {
+   "id": "tailgate-egg-sings",
+   "text": "Somebody on the crew always sings when it's over. Never the same song. Never admits it.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "tailgate-egg-thankyou",
+   "text": "Grandmother said ash in your palm is the fire saying thank you. I don't know. Feels like dirt.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 1,
+   "moment": "palm",
+   "rare": true
+  },
+  {
+   "id": "tailgate-egg-rained",
+   "text": "Fell asleep here once and dreamed it rained. Woke up and it had.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 1,
+   "moment": "settle",
+   "rare": true
+  },
+  {
+   "id": "tailgate-egg-owl",
+   "text": "Owl went over at dawn, late getting home. Same as us.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 1,
+   "moment": "glance",
+   "rare": true
+  },
+  {
+   "id": "tailgate-egg-coyote2",
+   "text": "Feels like somebody's keeping watch over the whole crew. Probably the coyote.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "tailgate-egg-lid",
+   "text": "This thermos lid's been on every fire for twelve years. Never once hurt. Lucky lid.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "tailgate-egg-apology",
+   "text": "Some dawns the light comes over the black so gentle it's like an apology.",
+   "places": [
+    "tailgate"
+   ],
+   "weight": 1,
+   "moment": "glance",
+   "rare": true
+  }
+ ]
+}

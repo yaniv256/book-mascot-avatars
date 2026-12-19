@@ -1,0 +1,826 @@
+{
+ "kind": "thoughts",
+ "place": "floor",
+ "label": "Written in her voice by the face's maker. Text only: the page shows it, or reads it in an inner voice made by a speech model.",
+ "thoughts": [
+  {
+   "id": "floor-sign",
+   "text": "One minus sign. Three days.",
+   "places": [
+    "floor"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "floor-proud",
+   "text": "It went out. I am a little bit proud.",
+   "places": [
+    "floor"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "floor-falling",
+   "text": "The whole world was falling up. Now it falls down. Good.",
+   "places": [
+    "floor"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "floor-hot",
+   "text": "Tea's still too hot. Everything's still too hot.",
+   "places": [
+    "floor"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "floor-cat",
+   "text": "The cat gave up on me hours ago. Fair.",
+   "places": [
+    "floor"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "floor-rain",
+   "text": "Rain on the window. Free soundtrack.",
+   "places": [
+    "floor"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "floor-floor",
+   "text": "Floor's better than the chair. Always was.",
+   "places": [
+    "floor"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "floor-door",
+   "text": "Next level: a door you can only see when you stop running.",
+   "places": [
+    "floor"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "floor-badly",
+   "text": "Draw it badly first. Badly is fast.",
+   "places": [
+    "floor"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "floor-fifteen",
+   "text": "Fifteen again. On the floor, against the bed.",
+   "places": [
+    "floor"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "floor-gift",
+   "text": "Nobody needs me until tomorrow. For once it feels like a gift.",
+   "places": [
+    "floor"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "floor-dreams",
+   "text": "The cat dreams in short levels.",
+   "places": [
+    "floor"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "floor-waterfall",
+   "text": "A hidden room behind the waterfall. Obviously.",
+   "places": [
+    "floor"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "floor-tired",
+   "text": "Too tired to sleep. Too happy to mind.",
+   "places": [
+    "floor"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "floor-teaches",
+   "text": "A good level teaches you before it asks you.",
+   "places": [
+    "floor"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "floor-bonus",
+   "text": "Rain's getting heavier. Bonus round.",
+   "places": [
+    "floor"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "floor-laughed",
+   "text": "I laughed out loud in an empty room. Nobody heard. Perfect.",
+   "places": [
+    "floor"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "floor-pencil",
+   "text": "A pencil is quicker than anything with a cable.",
+   "places": [
+    "floor"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "floor-sky",
+   "text": "What if the floor was the sky. No. Wait. Yes.",
+   "places": [
+    "floor"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "floor-letgo",
+   "text": "Breathe. The game is out there now. Let it go.",
+   "places": [
+    "floor"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "floor-playing",
+   "text": "Somewhere someone is playing it right now. Strange.",
+   "places": [
+    "floor"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "floor-headphones",
+   "text": "Headphones round my neck. Nothing playing. Better.",
+   "places": [
+    "floor"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "floor-week",
+   "text": "Little jump, big jump, rest. That's a level. That was my week.",
+   "places": [
+    "floor"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "floor-rhythm",
+   "text": "The rain goes short, short, long. Stealing that.",
+   "places": [
+    "floor"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "floor-ready",
+   "text": "Tea's ready now. I'm not.",
+   "places": [
+    "floor"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "floor-smile",
+   "text": "Crooked smile. Can't make it go away.",
+   "places": [
+    "floor"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "floor-gravity",
+   "text": "One wrong sign and gravity forgets itself.",
+   "places": [
+    "floor"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "floor-model",
+   "text": "Drew the cat. The real cat refuses to pose.",
+   "places": [
+    "floor"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "floor-egg-coin",
+   "text": "A coin hidden under the bed. I put it there at fifteen. Still there.",
+   "places": [
+    "floor"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "floor-egg-secret",
+   "text": "If you found this thought, you found the hidden level. Hi.",
+   "places": [
+    "floor"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "floor-egg-tiles",
+   "text": "My grandmother's house had a floor like this. Cold tiles, warm stories.",
+   "places": [
+    "floor"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "floor-checkpoint",
+   "text": "This is a checkpoint. I'm saving here.",
+   "places": [
+    "floor"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "floor-warmest",
+   "text": "The cat's blanket is the warmest level in the house.",
+   "places": [
+    "floor"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "floor-staircase",
+   "text": "Drew a staircase that goes up into the rain. Keeping it.",
+   "places": [
+    "floor"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "floor-jump",
+   "text": "A jump that feels like falling, until it doesn't. That's the one.",
+   "places": [
+    "floor"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "floor-hold",
+   "text": "Hands round the mug. Too hot to drink, perfect to hold.",
+   "places": [
+    "floor"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "floor-shoulders",
+   "text": "No deadline. My shoulders came down an inch.",
+   "places": [
+    "floor"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "floor-team",
+   "text": "The whole team is asleep, everywhere. A very quiet multiplayer.",
+   "places": [
+    "floor"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "floor-fingers",
+   "text": "Rain on the window, like fingers on a table, waiting.",
+   "places": [
+    "floor"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "floor-miss",
+   "text": "That little minus sign. I'll almost miss hating it.",
+   "places": [
+    "floor"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "floor-easy",
+   "text": "The cat's tail twitches like it's choosing a path. Left. Right. Asleep.",
+   "places": [
+    "floor"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "floor-seat",
+   "text": "Back against the bed. Best seat in the house, worst for the spine.",
+   "places": [
+    "floor"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "floor-nothingtofix",
+   "text": "Nothing to fix. I keep checking. Nothing to fix.",
+   "places": [
+    "floor"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "floor-boss",
+   "text": "The cat is the final boss of this bedroom. Undefeated.",
+   "places": [
+    "floor"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "floor-bedtimes",
+   "text": "Enemies should have bedtimes too. New mechanic.",
+   "places": [
+    "floor"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "floor-paw",
+   "text": "The cat's paw twitched. She's on the hard level.",
+   "places": [
+    "floor"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "floor-eraser",
+   "text": "The eraser is the most important tool I own.",
+   "places": [
+    "floor"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "floor-key",
+   "text": "Every good level hides the key somewhere you already walked past.",
+   "places": [
+    "floor"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "floor-mother",
+   "text": "My mother calls them my little games. She plays every one. Twice.",
+   "places": [
+    "floor"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "floor-handshake",
+   "text": "Someday someone finds the hidden room first. I want to shake their hand.",
+   "places": [
+    "floor"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "floor-sunset",
+   "text": "Pink light on one side of me, blue on the other. I'm my own sunset.",
+   "places": [
+    "floor"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "floor-growth",
+   "text": "Three days for one sign. Next time, two days. Growth.",
+   "places": [
+    "floor"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "floor-controller",
+   "text": "Knees up, sketchbook on them. The original controller.",
+   "places": [
+    "floor"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "floor-lost",
+   "text": "Drawing the map first. Then getting lost in it on purpose.",
+   "places": [
+    "floor"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "floor-retry",
+   "text": "Sip attempt number four. Still too hot. Retry.",
+   "places": [
+    "floor"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "floor-correctly",
+   "text": "Somewhere people are falling down in it right now. Correctly.",
+   "places": [
+    "floor"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "floor-brother",
+   "text": "My little brother found my first game's ending in ten minutes. I'd hidden it for a year.",
+   "places": [
+    "floor"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "floor-health",
+   "text": "The floor is cold through my socks. Low health, high morale.",
+   "places": [
+    "floor"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "floor-ladders",
+   "text": "Streetlight through the rain makes ladders on the wall. Climbable, I decide.",
+   "places": [
+    "floor"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "floor-thunder",
+   "text": "Thunder far off. Loading the next weather.",
+   "places": [
+    "floor"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "floor-corner",
+   "text": "Put a star in the corner of the page. Nobody will notice. That's the point.",
+   "places": [
+    "floor"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "floor-restart",
+   "text": "If tonight were a game I'd put the restart point right here. On this floor.",
+   "places": [
+    "floor"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "floor-snores",
+   "text": "The cat snores in three notes. Stealing those too.",
+   "places": [
+    "floor"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "floor-nowhere",
+   "text": "Small games are harder. Nowhere to hide a bad idea.",
+   "places": [
+    "floor"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "floor-ceiling",
+   "text": "Lying back a minute. The ceiling would make a good level. Too many cracks to count.",
+   "places": [
+    "floor"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "floor-coins",
+   "text": "Every coin I place, I imagine somebody's tiny happy noise.",
+   "places": [
+    "floor"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "floor-cooled",
+   "text": "The tea finally cooled. I finally didn't notice.",
+   "places": [
+    "floor"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "floor-pause",
+   "text": "Rain stopped for a second. Pause. Then it remembered.",
+   "places": [
+    "floor"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "floor-homework",
+   "text": "At ten I drew levels on the back of my homework. Got caught. Kept drawing.",
+   "places": [
+    "floor"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "floor-welcome",
+   "text": "Doors in my games open toward you. A little welcome.",
+   "places": [
+    "floor"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "floor-down",
+   "text": "Tomorrow gravity points down again. I'll miss it a little.",
+   "places": [
+    "floor"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "floor-sleeves",
+   "text": "Sleeves over my hands. The official uniform of after.",
+   "places": [
+    "floor"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "floor-legs",
+   "text": "Nobody's chasing me. I don't know what to do with my legs.",
+   "places": [
+    "floor"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "floor-upstairs",
+   "text": "Upstairs someone's walking in circles. Puzzle level, probably.",
+   "places": [
+    "floor"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "floor-eyes",
+   "text": "My eyes feel like the end of a long level. Good tired.",
+   "places": [
+    "floor"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "floor-eleven",
+   "text": "Sketchbook number eleven. They all have the same cat in them.",
+   "places": [
+    "floor"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "floor-bubbles",
+   "text": "A level made of bubbles. You pop the floor you stand on. Mean. Perfect.",
+   "places": [
+    "floor"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "floor-hum",
+   "text": "Humming our title music without meaning to. It lives in me now.",
+   "places": [
+    "floor"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "floor-onekid",
+   "text": "I don't build for everybody. I build for one tired kid at two in the morning. I was her.",
+   "places": [
+    "floor"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "floor-belly",
+   "text": "Cat rolled over. Showed the belly. A trap, like every belly.",
+   "places": [
+    "floor"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "floor-item",
+   "text": "Found my glasses on my head. Hidden item.",
+   "places": [
+    "floor"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "floor-slowone",
+   "text": "One drop racing another down the glass. I'm betting on the slow one.",
+   "places": [
+    "floor"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "floor-mix",
+   "text": "Rain sounds different on the roof than on the window. Two layers. Nice mix.",
+   "places": [
+    "floor"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "floor-biscuit",
+   "text": "Last biscuit in the tin. I earned it at the minus sign.",
+   "places": [
+    "floor"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "floor-egg-wake",
+   "text": "In every game I make there's a sleeping cat somewhere. If you wake it, you lose. Nobody has lost yet.",
+   "places": [
+    "floor"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "floor-egg-sit",
+   "text": "Hey. You, watching me draw. Yes. You found the floor level. Sit.",
+   "places": [
+    "floor"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "floor-egg-spoon",
+   "text": "Once I dreamed a whole level, woke up, drew it, and it was just a spoon. Good spoon though.",
+   "places": [
+    "floor"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "floor-egg-world",
+   "text": "If the rain ever stops the exact moment I put the pencil down, I'll know the world was made by somebody like me.",
+   "places": [
+    "floor"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "floor-egg-credits",
+   "text": "Somewhere in the credits of every game I made is the word cat. Look carefully.",
+   "places": [
+    "floor"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "floor-egg-luck",
+   "text": "I still leave one tiny thing falling up somewhere in every level. For luck.",
+   "places": [
+    "floor"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  }
+ ]
+}

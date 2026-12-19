@@ -1,0 +1,826 @@
+{
+ "kind": "thoughts",
+ "place": "dressing",
+ "label": "Written in her voice by the face's maker. Text only: the page shows it, or reads it in an inner voice made by a speech model.",
+ "thoughts": [
+  {
+   "id": "dressing-walk",
+   "text": "The last song is still in me. Let it walk out slow.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-hum",
+   "text": "Hum it. Mouth closed. Nobody but me.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-honey",
+   "text": "Tea with honey. Too hot. Wait.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-swimming",
+   "text": "Tired in the good way. Like after swimming.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-makeup",
+   "text": "The make-up stays on. The night isn't over.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-flowers",
+   "text": "Somebody I will never meet left flowers.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-changed",
+   "text": "There. That one. The room changed.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-gown",
+   "text": "The gown is resting too.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-band",
+   "text": "The band went to find food. I'm full of music.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-backrow",
+   "text": "That low note in the bridge. It found the back row.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-knocking",
+   "text": "The stage manager stopped knocking. Bless him.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-applause",
+   "text": "Applause takes a while to leave the body.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-forme",
+   "text": "One more time. Only for me.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-tired",
+   "text": "My voice is tired the way a voice should be.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-low",
+   "text": "Breathe low. All the way down. There.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-bulbs",
+   "text": "Bulbs round the mirror. A small audience that never leaves.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-cooked",
+   "text": "My grandmother sang this one while she cooked. Slower than me.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-hall",
+   "text": "The hall is empty now. It still hums back.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-shoes",
+   "text": "Don't take the shoes off yet. Then it's over.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-throat",
+   "text": "Honey on the tongue. Rest now, throat. You did well.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-twice",
+   "text": "A song ends twice. Once out there. Once in here.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-rowtwelve",
+   "text": "Somebody in row twelve cried. I heard it in the rest.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-eyes",
+   "text": "Eyes closed. The room is whatever I want it to be.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-mine",
+   "text": "No encore for this one. It's mine.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-garden",
+   "text": "The flowers smell like somebody's garden.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-longer",
+   "text": "I hold the last note longer in here. Nobody to stop me.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-habit",
+   "text": "In for four. Out for eight. Old habit. Good habit.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-afraid",
+   "text": "Every night I am afraid. Every night it goes with the first note.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-egg-feel",
+   "text": "Did you feel the room change? I did.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "dressing-egg-door",
+   "text": "Somebody listening at the door? Then come in. Quietly.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "dressing-egg-aunts",
+   "text": "First song I ever sang was to a kitchen full of aunts. Hardest crowd.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "dressing-after",
+   "text": "The mirror has seen me before the show and after. It prefers after.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-notein",
+   "text": "The quiet in here has a note in it. Low. Mine.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-petal",
+   "text": "A petal dropped on the table. Even the flowers are taking a bow.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-moveout",
+   "text": "The hum lives in my chest now. It will move out by morning.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-spoon",
+   "text": "Honey off the spoon, slow. Everything slow now.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-feet",
+   "text": "Feet aching. Good feet. They held the ground all night.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-half",
+   "text": "Robe on, make-up on. Half of me is still out there.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-steam",
+   "text": "Steam off the tea, rising like the end of a long note.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-three",
+   "text": "Hum. Breathe. Hum. That's all.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-ring",
+   "text": "The ringing in my ears is still applause. Let it ring.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-full",
+   "text": "Alone, and full. Not the same as lonely.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-slower",
+   "text": "I took the bridge slower tonight. They came with me.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-lipstick",
+   "text": "Lipstick on the rim of the cup. A small signature.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-lighting",
+   "text": "Three bows. The third was for the lighting man.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-lives",
+   "text": "Big breath before the last chorus. Nobody sees it. It's where the song lives.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-card",
+   "text": "A card in the flowers. Just two words, thank you. Enough.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-corridor",
+   "text": "Somebody laughing in the corridor. The band's back with food.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-noon",
+   "text": "Tomorrow, no talking till noon. Doctor's orders. My orders.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-aisle",
+   "text": "My mother sits in the same seat every time. Aisle, left side. Easy escape. She never leaves.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-choir",
+   "text": "Church choir at eight. Back row. They moved me forward in a week.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-nerves",
+   "text": "The nerves come back in the morning. Tonight they owe me rest.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-vibrato",
+   "text": "One bulb on the mirror flickers. It's been doing vibrato all night.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-shape",
+   "text": "The gown on its hanger still has the shape of me in it.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-order",
+   "text": "Warm water first, then the tea, then the honey. The order matters.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-kept",
+   "text": "Laughed in the middle of the second verse tonight. They laughed too. Kept it.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-lowone",
+   "text": "Didn't reach for the high one tonight. Didn't need to. The low one did it.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-city",
+   "text": "Outside the stage door, the city is singing its own song. Too fast. Lovely.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-early",
+   "text": "Someone clapped too early in the quiet song. I loved them for it.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-pins",
+   "text": "Pins out, one by one. My hair sighs.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-balcony",
+   "text": "Every hall has a spot where the sound comes back. Tonight it was the balcony corner.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-harmony",
+   "text": "Humming a third under the tune. Harmony for nobody.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-goodorder",
+   "text": "Tired legs, open throat, clear head. The good order.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-scarf",
+   "text": "Scarf round my neck. My throat's coat.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-stagedark",
+   "text": "Lights off on the stage now. I can feel it go dark from here.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-setlist",
+   "text": "The set list taped to the mirror, crossed out song by song. All gone.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-notmine",
+   "text": "A song on someone's radio down the hall. Not mine. Good. A night off from me.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-smallapplause",
+   "text": "Rain on the little window. Applause, but small.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-cables",
+   "text": "The stagehand winds cables in circles. Same tempo as my slow song.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-ribs",
+   "text": "Low breath. Ribs wide. Like my teacher's hand on my back.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-lilies",
+   "text": "Lilies. Too strong. Perfect.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-worthit",
+   "text": "Tea went cold while I hummed. Worth it.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-soup",
+   "text": "I learned to hold a note stirring soup. Stir, breathe, stir.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-onething",
+   "text": "I write down one thing after every show. Tonight: the back row.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-forgot",
+   "text": "Forgot a word in the second song. Hummed it. Nobody knew.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-catching",
+   "text": "The last song is shorter in here. It's catching its breath too.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-mirror",
+   "text": "Singing tiny, for the mirror. The mirror can take it.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-sigh",
+   "text": "A sigh is just a note that doesn't need an audience.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-rings",
+   "text": "Rings off. My hands are lighter than the night.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-mug",
+   "text": "My old mug. Chipped. It comes on every tour.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-thursday",
+   "text": "Nobody needs a song from me until Thursday.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-moon",
+   "text": "No window to the sky in here. I put the moon in the last song instead.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-shoesoff",
+   "text": "One shoe off. Then I sat with the other one in my hand for ten minutes.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-velvet",
+   "text": "The chair is old red velvet, worn shiny where a hundred singers sat after. Good company.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "dressing-egg-walls",
+   "text": "Some nights I think the hall keeps a little of every song. Somewhere in the walls, a choir of leftovers.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "dressing-egg-tothem",
+   "text": "The flowers are from somebody I'll never meet. I'll sing the next one to them.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "dressing-egg-car",
+   "text": "Somewhere a little girl just heard me and is humming in the back of a car going home. Hello, little one.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "dressing-egg-humback",
+   "text": "If the mirror ever hums back, I'm staying another hour.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "dressing-egg-foryou",
+   "text": "You heard that? The hum? That was for you. Don't tell the band.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "dressing-egg-lift",
+   "text": "The longest note I ever held, I held in a lift that broke down. Eleven strangers clapped.",
+   "places": [
+    "dressing"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  }
+ ]
+}
