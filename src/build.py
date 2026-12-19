@@ -233,7 +233,7 @@ function dribbleDraw(on,hx,hy,pinch){{var NS="http://www.w3.org/2000/svg";if(!DB
     document.getElementById("db-sil").setAttribute("d",pl(1));document.getElementById("db-lit").setAttribute("d",pl(0.86));return}}
   document.getElementById("db-sil").setAttribute("d",shp(40,64));document.getElementById("db-lit").setAttribute("d",shp(32,56))}}
 function dribbleStep(T){{if(!DOTS.length)return;if(dbStart===null){{if(dbTest!==null&&!dbDone&&T>1500){{dbStart=T;dbDone=true}}else if(dribw.length&&T>=dribw[0]&&T<dribw[0]+1600&&jStart===null&&pStart===null){{dribw.shift();dbStart=T}}else{{if(dribw.length&&T>=dribw[0]+1600)dribw.shift();return}}DBs=[0,0]}}
-  /* 0.20.2 (stt-e1008254): pick up and HOLD (panel 2: dot on the fingertips at shoulder height, held 0.5 s, he looks at it), dribble twice
+  /* 0.20.7 (3 fresh viewers on 0.20.6: 'the hand never presses or catches'): the palm drives down 230 units with the dot and rises to meet it. 0.20.2 (stt-e1008254): pick up and HOLD (panel 2: dot on the fingertips at shoulder height, held 0.5 s, he looks at it), dribble twice
      with a SPLASH at the floor (panel 4: dot squashed flat ~1.6x wide, 0.45 tall, three red strokes, hand at its lowest), then CATCH it in the
      hand (held 0.3 s) and place it back. */
   var d=T-dbStart,R0=[461,622],HOLD=[343.8,587.0],PALM=[416,760],GROUND=1298,dot=null,hand=null,sqz=0,e=function(x){{return x*x*(3-2*x)}},HREST=[560,760];
@@ -242,9 +242,9 @@ function dribbleStep(T){{if(!DOTS.length)return;if(dbStart===null){{if(dbTest!==
   else if(d<900){{PIN=1;var b=Math.sin((d-400)/500*Math.PI)*10;dot=[HOLD[0],HOLD[1]-b];hand=under(dot)}}
   else if(d<2300){{PIN=0;var c=Math.floor((d-900)/700),u=(d-900-c*700)/700,top=HOLD[1]+60,TOPH=[PALM[0],top-62];
     if(c===0&&u<0.12){{var g0=u/0.12;dot=[HOLD[0]+(PALM[0]-HOLD[0])*g0,HOLD[1]+(top-HOLD[1])*g0];hand=[dot[0],dot[1]-62]}}
-    else if(u<0.45){{var g=(u-(c===0?0.12:0))/(0.45-(c===0?0.12:0));dot=[PALM[0],top+(GROUND-top)*g*g];hand=[PALM[0],TOPH[1]+90*Math.sin(Math.min(1,g*1.4)*Math.PI/2)]}}
-    else if(u<0.57){{dot=[PALM[0],GROUND];sqz=1-Math.abs((u-0.51)/0.06);hand=[PALM[0],TOPH[1]+90];if(!DBs[c]){{DBs[c]=1;groundMarks(PALM[0],GROUND+20);post({{b3plugin:"sfx",name:pick(SPRINGS)}})}}}}
-    else{{var g2=(u-0.57)/0.43,f=1-(1-g2)*(1-g2);dot=[PALM[0],GROUND+(top-GROUND)*f];hand=[PALM[0],TOPH[1]+90*(1-f)]}}}}
+    else if(u<0.45){{var g=(u-(c===0?0.12:0))/(0.45-(c===0?0.12:0));dot=[PALM[0],top+(GROUND-top)*g*g];hand=[PALM[0],TOPH[1]+230*Math.sin(Math.min(1,g*1.4)*Math.PI/2)]}}
+    else if(u<0.57){{dot=[PALM[0],GROUND];sqz=1-Math.abs((u-0.51)/0.06);hand=[PALM[0],TOPH[1]+230];if(!DBs[c]){{DBs[c]=1;groundMarks(PALM[0],GROUND+20);post({{b3plugin:"sfx",name:pick(SPRINGS)}})}}}}
+    else{{var g2=(u-0.57)/0.43,f=1-(1-g2)*(1-g2);dot=[PALM[0],GROUND+(top-GROUND)*f];hand=[PALM[0],TOPH[1]+230*(1-f)]}}}}
   else if(d<2600){{PIN=1;dot=[PALM[0],HOLD[1]+60];hand=[dot[0],dot[1]-62]}}
   else if(d<3000){{PIN=1;var k2=e((d-2600)/400);dot=[PALM[0]+(R0[0]-PALM[0])*k2,HOLD[1]+60+(R0[1]-HOLD[1]-60)*k2];hand=[dot[0]+(HREST[0]-dot[0])*k2,dot[1]-62+(HREST[1]-dot[1]+62)*k2]}}
   else{{dbStart=null;LOOKAT=null;dribbleDraw(false);DOTS[0].x=0;DOTS[0].y=0;DOTS[0].vx=0;DOTS[0].vy=0;DOTS[0].el.setAttribute("transform","");return}}
