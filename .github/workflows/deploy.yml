@@ -53,6 +53,8 @@ jobs:
           mkdir -p ~/.ssh && printf '%s\n' "$KEY" > ~/.ssh/deploy && chmod 600 ~/.ssh/deploy && printf '%s\n' "$KNOWN" > ~/.ssh/known_hosts
           ssh -i ~/.ssh/deploy bounce-deploy@oncejs.org < site.tgz | tee deploy.log
           grep -Eq 'voice server (updated and answering|unchanged)' deploy.log || { echo "voice server not installed"; exit 1; }
-          ! curl -fsS -o /dev/null https://realtimevoice.dev/bounce/server/bounce-voice.mjs || { echo "server source is being published"; exit 1; }
+          # the voice server's source must NOT be served: require exactly 404 (any other answer, or no answer, fails; no red curl line in a good run)
+          code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 20 https://realtimevoice.dev/bounce/server/bounce-voice.mjs || true)
+          [ "$code" = 404 ] && echo "voice server source is not published (404)" || { echo "server source check: expected 404, got '$code'"; exit 1; }
           curl -fsS https://realtimevoice.dev/bounce/frame.html | cmp - frame.html && echo "live frame matches this commit"
           curl -fsS https://realtimevoice.dev/bounce/ice-riddle/index.html | cmp - ice-riddle/index.html && echo "live ice riddle matches this commit"
