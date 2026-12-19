@@ -122,8 +122,9 @@ https://realtimevoice.dev/bounce/ice-riddle/ — a short science riddle for Scie
 riddle and gives three hints; the second hint brings in a water-molecule simulation with a temperature slider
 (`ice-riddle/sim/`, Tomas's sim, a cartoon, not to scale). A picker offers 13 characters (Bounce and 12 portraits), and
 each speaks the lesson in its own voice. The lines are scripted and pre-recorded (`ice-riddle/clips/<voice>/`, made through
-this repo's voice server, `POST /bounce/speak {text, voice}`); nothing there is an AI tutor. A question box for a live
-tutor is in the page but stays hidden until its service exists. First load is about 0.5 MB; a face downloads when picked.
+this repo's voice server, `POST /bounce/speak {text, voice}`); A question box (typed, or spoken through the
+browser's speech recognition) asks a hosted AI tutor (Qwen), which answers in the picked character's voice and can move the
+simulation; the box hides itself when that service is down, and the footer says which state you are in. First load is about 0.5 MB; a face downloads when picked.
 Published by the same CI deploy as this page.
 
 Credits: Bounce by Dan McCreary, art CC BY-NC-SA 4.0 (see LICENSE-ART). The 12 other portraits (Babel3 avatar library,

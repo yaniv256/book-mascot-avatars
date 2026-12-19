@@ -69,7 +69,7 @@
     if (sess) endSession();
     if (starting && starting.voice === voice) return starting.p;
     var p = (probed ? Promise.resolve(probed) : call("POST", "/session", { lab: LAB.id, voice: voice })).then(function (r) {
-      if (r.status !== 200 || !r.data.session) throw r;
+      if ((r.status !== 200 && r.status !== 201) || !r.data.session) throw r;
       return attach(r.data.session, voice);
     });
     starting = { voice: voice, p: p };
@@ -188,9 +188,15 @@
     b.addEventListener("click", function () {
       if (rec) { rec.stop(); return; }
       try { rec = new SR(); } catch (e) { b.remove(); return; }
-      rec.lang = "en-US"; rec.interimResults = false; rec.maxAlternatives = 1;
+      rec.lang = "en-US"; rec.interimResults = true; rec.maxAlternatives = 1;
       b.setAttribute("aria-pressed", "true"); status("Listening…", "thinking");
-      rec.onresult = function (e) { var t = e.results[0][0].transcript; $("tb-q").value = t; status(""); ask(t, "voice"); };
+      /* live transcription: the words appear in the box as they are heard; the final result is sent */
+      rec.onresult = function (e) {
+        var t = "", fin = false;
+        for (var i = 0; i < e.results.length; i++) { t += e.results[i][0].transcript; if (e.results[i].isFinal) fin = true; }
+        $("tb-q").value = t;
+        if (fin && t.trim()) { status(""); ask(t, "voice"); }
+      };
       rec.onerror = function () { status("I didn't catch that. You can type your question instead.", "err"); };
       rec.onend = function () { rec = null; b.setAttribute("aria-pressed", "false"); if ($("tb-status").textContent === "Listening…") status(""); };
       rec.start();
@@ -211,7 +217,7 @@
     return call("POST", "/session", { lab: LAB.id, voice: voice }).then(function (r) {
       if (r.status === 0 || r.status === 404 || r.status === 403 || r.status >= 500) return false;
       enable();
-      if (r.status === 200 && r.data.session) start(voice, r).catch(function () {});
+      if ((r.status === 200 || r.status === 201) && r.data.session) start(voice, r).catch(function () {});   // the probe's session is the first question's (the server answers 201; a second /session would spend one of 2 per IP)
       else if (r.status === 400 || r.status === 429) { var m = failure(r); if (r.status === 429) dead = m; }
       return true;
     });
