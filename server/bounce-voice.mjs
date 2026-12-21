@@ -2,7 +2,7 @@
 // The page plays the wav and sends the words to frame.html as its timeline (see ../host.html). Node 20+, no dependencies.
 //
 // Two ways to make the speech, chosen by BOUNCE_VOICE in .env (see .env.example):
-//   hosted  speech from DeepInfra (Chatterbox Turbo, cloned from ../voice.wav once, the voice id cached in .voice-id),
+//   hosted  speech from DeepInfra (Chatterbox Turbo, cloned from ../voice.wav once, the voice id cached in .voice-id in the state dir: stateDir()),
 //           word and phoneme times from the Babel3 voice API's aligner (/v1/audio/alignments).
 //   local   a speech server on this machine that answers both at once (once.js service/bounce_voice_server.py: Chatterbox Turbo
 //           on a GPU + the forced aligner), at BOUNCE_LOCAL_URL.
@@ -20,9 +20,15 @@ loadEnv(join(ROOT, 'server', '.env'));
 const E = process.env, MODE = E.BOUNCE_VOICE || 'hosted', PORT = Number(E.BOUNCE_PORT || 8787), MAX_CHARS = Number(E.BOUNCE_MAX_CHARS || 400);
 const need = (k) => { if (!E[k]) throw new Error(`${k} is not set (server/.env)`); return E[k]; };
 
+// Where the voice-id caches live: BOUNCE_STATE_DIR, else systemd's StateDirectory= (STATE_DIRECTORY, first path if several), else
+// server/ in the checkout (local dev). Under systemd the code directory is read-only, so writing next to the code fails with EROFS.
+function stateDir() {
+  const d = E.BOUNCE_STATE_DIR || (E.STATE_DIRECTORY || '').split(':')[0] || join(ROOT, 'server');
+  mkdirSync(d, { recursive: true }); return d;
+}
 // ---- hosted: DeepInfra speech + Babel3 alignment
 async function deepinfraVoiceId() {
-  const cache = join(ROOT, 'server', '.voice-id'); if (existsSync(cache)) return readFileSync(cache, 'utf8').trim();
+  const cache = join(stateDir(), '.voice-id'); if (existsSync(cache)) return readFileSync(cache, 'utf8').trim();
   const auth = { authorization: 'Bearer ' + need('DEEPINFRA_API_KEY') }, NAME = 'bounce-avatar-voice';
   // reuse the voice if this account already registered it (a restart without the cache must not register a second copy)
   const known = await fetch((E.DEEPINFRA_URL || 'https://api.deepinfra.com') + '/v1/voices', { headers: auth }).then((r) => r.ok ? r.json() : {}).catch(() => ({}));
@@ -42,7 +48,7 @@ const VOICES = E.BOUNCE_VOICES_FILE ? JSON.parse(readFileSync(E.BOUNCE_VOICES_FI
 const pending = new Map();
 function voiceUnavailable(why) { const e = new Error('voice unavailable: ' + why); e.code = 503; return e; }
 async function avatarVoiceId(name) {
-  const dir = join(ROOT, 'server', '.voice-ids'), cache = join(dir, name);
+  const dir = join(stateDir(), '.voice-ids'), cache = join(dir, name);
   if (existsSync(cache)) return readFileSync(cache, 'utf8').trim();
   const r = await fetch((E.DEEPINFRA_URL || 'https://api.deepinfra.com') + '/v1/voices', { headers: { authorization: 'Bearer ' + need('DEEPINFRA_API_KEY') } });
   if (!r.ok) throw voiceUnavailable('deepinfra voices: ' + r.status);
