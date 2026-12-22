@@ -10,6 +10,8 @@ Bounce is a talking avatar: a cartoon ball with arms, sneakers and a headband, d
 
 Nothing here is a video. One short reference clip was generated once and used only to trace from; everything you see is drawn live.
 
+This repo also holds a second avatar, **Bailey the Beaver**, the mascot of Dan's *Ecology* textbook: see [`bailey/`](bailey/).
+
 ## Files
 
 | File | What it is |
@@ -21,6 +23,7 @@ Nothing here is a video. One short reference clip was generated once and used on
 | `player.js` | A host for ordinary web pages: plays a clip and makes him talk (Apache-2.0). |
 | `tools/make-clip.py` | Makes a clip (audio + phoneme timeline) offline with the Kokoro voice. |
 | `demo/` | A static page showing the player, with a sample clip. |
+| `bailey/` | Bailey the Beaver, a second avatar for the same player and protocol, with his own page and sources. |
 | `voice.wav` | A 9 s sample of his voice, for voice cloning (e.g. Chatterbox Turbo). |
 | `assets/*.wav` | His sound effects: landings and the springy dots. |
 | `LICENSE-ART` | CC BY-NC-SA 4.0, for the artwork. |
