@@ -277,6 +277,7 @@
       var o = {};
       if (el.dataset.frame) o.frame = new URL(el.dataset.frame, location.href).href;
       if (el.dataset.assets) o.assets = new URL(el.dataset.assets, location.href).href;
+      if (el.dataset.title) o.title = el.dataset.title;
       el.bouncePlayer = mount(el, o);
     });
   }

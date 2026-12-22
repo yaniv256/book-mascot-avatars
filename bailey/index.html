@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bailey the Beaver, a talking mascot</title>
+<style>
+  body{font-family:system-ui,sans-serif;max-width:46em;margin:2em auto;padding:0 1em;line-height:1.5;color:#222}
+  code{background:#f2f2f2;padding:.1em .3em;border-radius:.2em}
+  pre{overflow-x:auto;max-width:100%}
+</style>
+<script src="../player.js" defer></script>
+</head>
+<body>
+<h1>Bailey the Beaver</h1>
+<p>Bailey is the mascot of Dan McCreary's free online <em>Ecology</em> textbook. Press <strong>Play</strong>:
+he raises a hand on <em>Hi</em>, puts his hands on his hips on <em>dam</em>, and opens his arms on <em>connected</em>.</p>
+
+<div class="bounce-player" data-clip="clips/hello.json" data-frame="frame.html" data-title="Bailey the Beaver, the talking mascot"></div>
+
+<h2>On your own page</h2>
+<pre><code>&lt;script src="player.js" defer&gt;&lt;/script&gt;
+&lt;div class="bounce-player" data-clip="clips/hello.json" data-frame="bailey/frame.html"
+     data-title="Bailey the Beaver, the talking mascot"&gt;&lt;/div&gt;</code></pre>
+
+<p>Character and drawing: Dan McCreary, from <a href="https://github.com/dmccreary/book-mascots">book-mascots</a>.
+The artwork and voice sample are <a href="../LICENSE-ART">CC BY-NC-SA 4.0</a>; the code is <a href="../LICENSE-CODE">Apache-2.0</a>.
+His voice comes from a clip generated with Seedance 2.5. See also <a href="../">Bounce</a>.</p>
+</body>
+</html>
