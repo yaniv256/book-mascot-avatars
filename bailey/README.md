@@ -1,5 +1,9 @@
 # Bailey the Beaver
 
+![Bailey in motion](preview.gif)
+
+[Try Bailey live](https://realtimevoice.dev/bounce/bailey/) · [Artwork](src/plate.webp)
+
 Bailey is the mascot of Dan McCreary's free online *Ecology* textbook. This is Dan's own drawing, made to talk: the mouth, the eyelids and the gestures are drawn live in the browser. He uses the same messages (`../PROTOCOL.md`) and the same web player (`../player.js`) as Bounce.
 
 See him: serve the repo folder (`python3 -m http.server`) and open `/bailey/`.
