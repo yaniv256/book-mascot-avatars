@@ -1,67 +1,66 @@
-# Bounce
+# Book Mascot Avatars
 
-Bounce is a talking avatar: a cartoon ball with arms, sneakers and a headband, drawn as vectors and animated live in the browser while he speaks. He is the mascot Dan McCreary drew for his free online textbooks, traced shape by shape into a face that moves with its voice.
+Bounce and Bailey are talking mascots drawn by Dan McCreary and animated live in the browser. Both use the same web player and speech protocol.
 
-**Try him live: https://realtimevoice.dev/bounce/** (deployed automatically from `main`).
+| Bounce | Bailey the Beaver |
+| --- | --- |
+| [![Bounce, a ball with sneakers and a headband, idling](bounce/preview.gif)](https://realtimevoice.dev/bounce/) | [![Bailey, a beaver in a green hard hat, idling](bailey/preview.gif)](https://realtimevoice.dev/bounce/bailey/) |
+| [Live demo](https://realtimevoice.dev/bounce/) · [Avatar files](bounce/) · [Vector art](bounce/src/art/rest.svg) | [Live demo](https://realtimevoice.dev/bounce/bailey/) · [Avatar files](bailey/) · [Artwork](bailey/src/plate.webp) |
 
-- His mouth takes one of nine drawn shapes for each sound, timed from the speech's phoneme times.
-- He blinks, glances around, and bounces as in his reference clip, with a landing sound.
-- A few gestures fire on words (a hand to his chin on "hmm", both arms up on "whoa", a sideways point on "there"), rationed so he does not flail; he pushes the blue dots beside him when idle.
-
-Nothing here is a video. One short reference clip was generated once and used only to trace from; everything you see is drawn live.
-
-This repo also holds a second avatar, **Bailey the Beaver**, the mascot of Dan's *Ecology* textbook: see [`bailey/`](bailey/).
+The silent loops show each avatar at rest. Open the demos to hear them speak and see their gestures. Code is Apache-2.0; artwork is CC BY-NC-SA 4.0.
 
 ## Files
 
+Bounce lives in `bounce/`; Bailey lives in `bailey/`. The player and protocol are shared. The deployed site also keeps Bounce’s old asset URLs for existing embeds.
+
 | File | What it is |
 |---|---|
-| `frame.html` | The whole avatar: one self-contained page (vector shapes, motion, triggers). |
+| `bounce/frame.html` | The whole avatar: one self-contained page (vector shapes, motion, triggers). |
 | `index.html`, `host.js`, `rules.js`, `device.js` | The live page: speak box, voice sources, gesture-rule editor, on-device voice. |
 | `server/bounce-voice.mjs` | The voice server behind the API source (Node 20+, no dependencies). |
-| `manifest.json` | Name, version, features, credit, licence, and a sha256 for every file. |
+| `bounce/manifest.json` | Name, version, features, credit, licence, and a sha256 for every file. |
 | `player.js` | A host for ordinary web pages: plays a clip and makes him talk (Apache-2.0). |
 | `tools/make-clip.py` | Makes a clip (audio + phoneme timeline) offline with the Kokoro voice. |
 | `demo/` | A static page showing the player, with a sample clip. |
 | `bailey/` | Bailey the Beaver, a second avatar for the same player and protocol, with his own page and sources. |
-| `voice.wav` | A 9 s sample of his voice, for voice cloning (e.g. Chatterbox Turbo). |
-| `assets/*.wav` | His sound effects: landings and the springy dots. |
+| `bounce/voice.wav` | A 9 s sample of his voice, for voice cloning (e.g. Chatterbox Turbo). |
+| `bounce/assets/*.wav` | His sound effects: landings and the springy dots. |
 | `LICENSE-ART` | CC BY-NC-SA 4.0, for the artwork. |
 | `LICENSE-CODE` | Apache-2.0, for the code. |
 
-## Sources: frame.html is built, not hand-edited
+## Sources: bounce/frame.html is built, not hand-edited
 
 | Path | What it is |
 |---|---|
-| `src/art/rest.svg` | His resting drawing: the vector shapes traced by hand over the clip. |
-| `src/art/keys/keys.json` | The nine mouth shapes, each a second drawing of the mouth's shapes with the same point counts. |
-| `src/art/keys/blink.json`, `poses.json`, `body-rest.json` | Closed eyes; the jump's body poses; which shape is which part. |
-| `src/art/keys/gesture-*.json`, `library.json` | Each gesture as a second drawing of the arm shapes, and the words that trigger it. |
-| `src/art/clip-ball.json` | The ball's centre per frame of the reference clip: the height of his jump. |
-| `src/player.html` | The player: the page, its styles and all the motion, mouth, gesture, jump and sound code, with `{{name}}` slots for the data. |
-| `src/build.py` | Fills the slots from the drawings above and writes `frame.html` (and `manifest.json`): `python3 src/build.py <version>`. |
+| `bounce/src/art/rest.svg` | His resting drawing: the vector shapes traced by hand over the clip. |
+| `bounce/src/art/keys/keys.json` | The nine mouth shapes, each a second drawing of the mouth's shapes with the same point counts. |
+| `bounce/src/art/keys/blink.json`, `poses.json`, `body-rest.json` | Closed eyes; the jump's body poses; which shape is which part. |
+| `bounce/src/art/keys/gesture-*.json`, `library.json` | Each gesture as a second drawing of the arm shapes, and the words that trigger it. |
+| `bounce/src/art/clip-ball.json` | The ball's centre per frame of the reference clip: the height of his jump. |
+| `bounce/src/player.html` | The player: the page, its styles and all the motion, mouth, gesture, jump and sound code, with `{{name}}` slots for the data. |
+| `bounce/src/build.py` | Fills the slots from the drawings above and writes `bounce/frame.html` (and `bounce/manifest.json`): `python3 bounce/src/build.py <version>`. |
 
-Rebuilding from `src/` reproduces the published `frame.html` byte for byte. The player is its own file now (`src/player.html`); the next step is to read gestures from Once.js trigger rules instead of
+Rebuilding from `bounce/src/` reproduces the published `bounce/frame.html` byte for byte. The player is its own file now (`bounce/src/player.html`); the next step is to read gestures from Once.js trigger rules instead of
 hand-written code, then move the player into its own Apache-2.0 repo that this one brings in.
 
-## What he does
+## What Bounce does
 
 - **Talks** with lip-synced mouth shapes, and **smiles** on happy words (happy, glad, fun, love, smile, laugh): the grin opens and the cheeks rise in an arc around the corners of his mouth.
 - **Pushes his dots** on *push*, *poke*, *nudge* or *boop*: he leans away, his arm comes out from behind his ball, the palm presses the nearest dot, three red strokes flash with the spring sound, and the trail flies out and springs back.
 - **Dribbles** on *dribble* or *basketball*: he lifts the nearest dot up by his face, looks at it, bounces it twice with a splash on the floor, catches it and puts it back.
 - Jumps at the start of every reply, blinks, looks around, and gestures (point, raise, side) on matching words.
 
-## Using him
+## Using Bounce
 
-`frame.html` speaks the `b3plugin/0` message protocol used by Babel3 avatar slots: the host page loads it in a sandboxed iframe and posts the speech timeline (words and phoneme times) to it. To install in a Babel3 daemon, copy this folder to `~/.b3/plugins/avatars/bounce/` and pick "Bounce" in the avatar menu.
+`bounce/frame.html` speaks the `b3plugin/0` message protocol used by Babel3 avatar slots: the host page loads it in a sandboxed iframe and posts the speech timeline (words and phoneme times) to it. To install in a Babel3 daemon, copy this folder to `~/.b3/plugins/avatars/bounce/` and pick "Bounce" in the avatar menu.
 
-To use him elsewhere, load `frame.html` in an iframe and post it the same messages: `PROTOCOL.md` lists them, and `host.html` is a working plain page that drives him with no server and no Babel3.
+To use him elsewhere, load `bounce/frame.html` in an iframe and post it the same messages: `PROTOCOL.md` lists them, and `host.html` is a working plain page that drives him with no server and no Babel3.
 
-## Giving him a voice
+## Giving Bounce a voice
 
 The live page (`index.html`) offers three sources for his speech and its lip-sync times:
 
-- **API** (live): speech from DeepInfra (Chatterbox Turbo, his voice cloned from `voice.wav`), word and phoneme times from Babel3's
+- **API** (live): speech from DeepInfra (Chatterbox Turbo, his voice cloned from `bounce/voice.wav`), word and phoneme times from Babel3's
   alignment API, both called by `server/bounce-voice.mjs`. The server needs a DeepInfra key and a Babel3 API secret (`b3sk_...`,
   scoped to `voice:alignments`, with its own spending limit), read from `server/.env` (see `server/.env.example`).
   **Per-avatar voices:** `POST /speak {text, voice}` speaks in any of the 13 Babel3 avatar voices (`bounce`, `botanist`, `comedian`, `editor`,
@@ -94,13 +93,13 @@ To show a local server to yourself from anywhere through a Babel3 agent: start t
 `b3 start --app-port 8787` and open `https://hey-code.ai/app/a/<agent>/index.html` while logged in (only the owner gets in).
 
 With no voice at all, the page moves his mouth to made-up times, silently. `rules.js` lets a visitor edit the word-to-gesture
-rules (`src/art/keys/library.json`, without the drawings) and try them live.
+rules (`bounce/src/art/keys/library.json`, without the drawings) and try them live.
 
 ### On an ordinary web page
 
 Live demo: https://realtimevoice.dev/bounce/demo/ (published by the deploy workflow together with `player.js`).
 
-`player.js` is that host for a plain static page (a MkDocs book, GitHub Pages), with no server and no daemon. Copy `frame.html`, `player.js` and `assets/` together, then:
+`player.js` is that host for a plain static page (a MkDocs book, GitHub Pages), with no server and no daemon. Copy `bounce/frame.html`, `player.js` and `bounce/assets/` together, then:
 
 ```html
 <script src="player.js" defer></script>
@@ -138,6 +137,6 @@ Credits: Bounce by Dan McCreary, art CC BY-NC-SA 4.0 (see LICENSE-ART). The 12 o
 Two licences, for two kinds of content:
 
 - **The artwork** (the character's drawing as traced into the vector shapes, the mouth shapes and poses, the voice sample and the sound effects) is a derivative of Dan McCreary's drawing ([github.com/dmccreary/book-mascots](https://github.com/dmccreary/book-mascots), CC BY-NC-SA 4.0) and is shared under the same licence, **CC BY-NC-SA 4.0** (`LICENSE-ART`): non-commercial use, with credit, and derivatives under the same licence.
-- **The code** (the player, timing, motion and protocol logic in `frame.html`) is **Apache-2.0** (`LICENSE-CODE`), free for any use including commercial. It is not covered by the artwork's non-commercial terms.
+- **The code** (the player, timing, motion and protocol logic in `bounce/frame.html`) is **Apache-2.0** (`LICENSE-CODE`), free for any use including commercial. It is not covered by the artwork's non-commercial terms.
 
 Character and drawing: **Dan McCreary**.

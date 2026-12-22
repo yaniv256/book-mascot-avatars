@@ -4,7 +4,7 @@ const f = document.getElementById('b'), send = (m) => f.contentWindow.postMessag
 const sounds = {}; // his sound effects, loaded on demand from assets/
 addEventListener('message', (e) => { const d = e.data || {}; if (e.source !== f.contentWindow) return;
   if (d.b3plugin === 'hello') log('Bounce says hello: ' + JSON.stringify(d));
-  if (d.b3plugin === 'sfx') { const a = sounds[d.name] || (sounds[d.name] = new Audio('assets/' + d.name + '.wav')); setTimeout(() => { a.currentTime = 0; a.play().catch(() => {}); }, Math.max(0, (d.at ?? performance.now()) - performance.now())); } });
+  if (d.b3plugin === 'sfx') { const a = sounds[d.name] || (sounds[d.name] = new Audio('bounce/assets/' + d.name + '.wav')); setTimeout(() => { a.currentTime = 0; a.play().catch(() => {}); }, Math.max(0, (d.at ?? performance.now()) - performance.now())); } });
 f.onload = () => send({ b3plugin: 'init', timeOrigin: performance.timeOrigin });
 // With server/bounce-voice.mjs behind this page, Speak asks it for real speech and its measured word/phoneme times; without it,
 // the made-up times below drive the mouth silently.

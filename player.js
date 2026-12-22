@@ -30,8 +30,8 @@
   "use strict";
   var here = (document.currentScript && document.currentScript.src) || location.href;
   var DEFAULTS = {
-    frame: new URL("frame.html", here).href,
-    assets: new URL("assets/", here).href,
+    frame: new URL("bounce/frame.html", here).href,
+    assets: new URL("bounce/assets/", here).href,
     title: "Bounce, the talking mascot",
   };
   var CSS =
