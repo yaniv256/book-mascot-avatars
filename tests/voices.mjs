@@ -15,7 +15,7 @@ const pinned = JSON.parse(readFileSync(root + 'server/voices.json', 'utf8'));
 const inServer = JSON.parse(/\.voices : (\{.*\});/.exec(readFileSync(root + 'server/bounce-voice.mjs', 'utf8'))[1]);
 assert.deepEqual(inServer, Object.fromEntries(Object.entries(pinned.voices).map(([k, v]) => [k, { sample_sha256: v.sample_sha256, deepinfra_name: v.deepinfra_name, ...(v.reference ? { reference: v.reference } : {}) }])), 'server table == voices.json');
 assert.equal(Object.keys(inServer).length, 13);
-assert.equal(createHash('sha256').update(readFileSync(root + 'voice.wav')).digest('hex'), inServer.bounce.sample_sha256, 'voice.wav is the pinned bounce sample');
+assert.equal(createHash('sha256').update(readFileSync(root + 'bounce/voice.wav')).digest('hex'), inServer.bounce.sample_sha256, 'voice.wav is the pinned bounce sample');
 for (const [v, e] of Object.entries(inServer)) if (v !== 'bounce') assert.equal(e.deepinfra_name, `b3-avatar-${v}-${e.sample_sha256.slice(0, 8)}` + (e.reference ? '-x2' : ''));
 for (const v of ['professor', 'singer', 'listener', 'editor']) assert.match(inServer[v].reference || '', /x2/, v + ' uses the doubled sample (under 5 s)');
 
