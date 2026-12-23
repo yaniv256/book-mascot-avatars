@@ -6,7 +6,7 @@ const sounds = Object.create(null);
 const download = document.getElementById('download-clip');
 let renderedClip = null;
 function keepClip(text, audio, words, duration) {
-  renderedClip = { format: 'bounce-clip/1', text, audio, durationMs: Math.round(duration * 1000),
+  renderedClip = { gestures: window.appliedGestureRules, format: 'bounce-clip/1', text, audio, durationMs: Math.round(duration * 1000),
     segments: [{ text, startMs: 0, pieces: words.map(w => ({ ...w, kind: 'word' })) }] };
   if (download) download.disabled = false;
 }
@@ -33,7 +33,7 @@ async function exportClip(clip) {
 <main style="max-width:44rem;margin:auto"><div id="clip"></div><p>Character art: Dan McCreary, book-mascots (CC BY-NC-SA 4.0). Player code: Apache-2.0.</p></main>
 <script id="clip-data" type="application/json">${packet}</script>
 <script>${script.replace(/<\/script/gi, '<\\/script')}</script>
-<script>const p=JSON.parse(document.getElementById('clip-data').textContent); BouncePlayer.mount(document.getElementById('clip'),{frame:p.frame,title:p.title,embeddedSounds:p.effects}).load(p.clip);</script></html>`;
+<script>const p=JSON.parse(document.getElementById('clip-data').textContent); BouncePlayer.mount(document.getElementById('clip'),{frame:p.frame,title:p.title,embeddedSounds:p.effects,gestures:p.clip.gestures}).load(p.clip);</script></html>`;
   const url = URL.createObjectURL(new Blob([html], { type: 'text/html' }));
   const link = document.createElement('a'); link.href = url; link.download = voice + '-clip.html';
   document.body.append(link); link.click(); link.remove(); setTimeout(() => URL.revokeObjectURL(url), 60000);
@@ -44,9 +44,11 @@ if (download) download.onclick = async () => {
   finally { download.disabled = !renderedClip; }
 }; // his sound effects, loaded on demand from assets/
 addEventListener('message', (e) => { const d = e.data || {}; if (e.source !== f.contentWindow) return;
-  if (d.b3plugin === 'hello') log('Avatar ready: ' + JSON.stringify(d));
+  if (d.b3plugin === 'hello') { initFrame(); log('Ready'); }
   if (d.b3plugin === 'sfx' && typeof d.name === 'string' && /^[a-z0-9-]+$/i.test(d.name)) { const a = sounds[d.name] || (sounds[d.name] = new Audio(soundBase + d.name + '.wav')); setTimeout(() => { a.currentTime = 0; a.play().catch(() => {}); }, Math.max(0, (d.at ?? performance.now()) - performance.now())); } });
-f.onload = () => send({ b3plugin: 'init', timeOrigin: performance.timeOrigin });
+function initFrame() { send({ b3plugin: 'init', timeOrigin: performance.timeOrigin }); }
+f.addEventListener('load', initFrame);
+initFrame();
 // With server/bounce-voice.mjs behind this page, Speak asks it for real speech and its measured word/phoneme times; without it,
 // the made-up times below drive the mouth silently.
 async function speakReal(text, via) {
@@ -82,7 +84,7 @@ async function playWithTimes(text, wavBuf, words) {
 // enable the sources this server offers
 // the server says which sources it offers, and why any is off (its config: BOUNCE_SOURCES, BOUNCE_OFF_<SOURCE>)
 fetch(speechBase + 'health').then((r) => r.json()).then((h) => {
-  for (const s of h.sources || []) { const el = document.querySelector('input[name=via][value=' + s + ']'); if (el) { el.disabled = false; const n = el.parentElement.querySelector('.soon'); if (n) n.remove(); } }
+  for (const s of h.sources || []) { const el = document.querySelector('input[name=via][value=' + s + ']'); if (el && !el.parentElement.hidden) { el.disabled = false; const n = el.parentElement.querySelector('.soon'); if (n) n.remove(); } }
   for (const [s, why] of Object.entries(h.off || {})) { const el = document.querySelector('input[name=via][value=' + s + ']'), n = el && el.parentElement.querySelector('.soon i'); if (n) n.textContent = 'Turned off on this site by its host: ' + why + '.'; }
 }).catch(() => {});
 const via = () => (document.querySelector('input[name=via]:checked') || {}).value || 'api';

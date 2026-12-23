@@ -30,6 +30,8 @@ jobs:
         run: |
           python3 bailey/src/build.py && git diff --exit-code -- bailey
           node -e 'const h=require("fs").readFileSync("bailey/frame.html","utf8");for(const [,s] of h.matchAll(/<script[^>]*>([\s\S]*?)<\/script>/g))new Function(s);console.log("Bailey: scripts parse")'
+      - name: both frames use the same gesture-rule interpreter
+        run: node tests/gesture-rules.cjs
       - name: page and server scripts parse
         run: node --check host.js && node --check device.js && node --check server/bounce-voice.mjs
       - name: the voice server recovers when the voice API forgets its token, and uses the reported cost
@@ -47,9 +49,9 @@ jobs:
       - name: pack the site
         run: |
           # versioned script URLs: Cloudflare kept serving the previous host.js for hours after a deploy
-          sed -i -E 's#src="(host|rules|device)\.js"#src="\1.js?v=${{ github.sha }}"#' index.html && grep -c '?v=' index.html
+          sed -i -E 's#src="(host|rules|device|gesture-runtime)\.js"#src="\1.js?v=${{ github.sha }}"#' index.html && grep -c '?v=' index.html
           cp -r bounce/{frame.html,manifest.json,voice.wav,assets} . # keep existing public URLs and the voice service path
-          tar -czf site.tgz index.html host.html host.js device.js frame.html manifest.json rules.js voice.wav assets LICENSE-ART LICENSE-CODE vendor device server/bounce-voice.mjs ice-riddle player.js demo bailey bounce/frame.html bounce/manifest.json bounce/voice.wav bounce/assets
+          tar -czf site.tgz index.html host.html host.js device.js frame.html manifest.json rules.js gesture-runtime.js voice.wav assets LICENSE-ART LICENSE-CODE vendor device server/bounce-voice.mjs ice-riddle player.js demo bailey bounce/frame.html bounce/manifest.json bounce/voice.wav bounce/assets
       - name: publish to realtimevoice.dev/bounce
         env:
           KEY: ${{ secrets.ONCEJS_DEPLOY_KEY }}

@@ -7,7 +7,7 @@ plate = base64.b64encode(open(os.path.join(S, 'plate.webp'), 'rb').read()).decod
 html = ('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>' + name + '</title>'
         '<!-- Bailey the Beaver, a mascot by Dan McCreary (github.com/dmccreary/book-mascots), CC BY-NC-SA 4.0. Changed: a drawn mouth, eyelids and gestures were added; same licence. The code is Apache-2.0. -->'
         '<style>html,body{margin:0;height:100%;background:transparent;overflow:hidden}canvas{display:block;width:100%;height:100%;object-fit:contain;object-position:50% 100%}</style></head><body><canvas id="c"></canvas><script>\n'
-        + read('mouth.js') + '\nconst TORSO=' + read('torso.json') + ';\n' + read('core.js') + read('gestures.js') + '\nconst PLATE="data:image/webp;base64,' + plate + '";\n' + live + '</script></body></html>')
+        + read('mouth.js') + '\nconst TORSO=' + read('torso.json') + ';\n' + read('core.js') + read('gestures.js') + '\nconst PLATE="data:image/webp;base64,' + plate + '";\n' + open(os.path.join(os.path.dirname(OUT), 'gesture-runtime.js'), encoding='utf-8').read() + live + '</script></body></html>')
 open(os.path.join(OUT, 'frame.html'), 'w', encoding='utf-8').write(html)
 sha = lambda f: hashlib.sha256(open(os.path.join(OUT, f), 'rb').read()).hexdigest()
 json.dump({'id': 'bailey', 'name': name, 'version': V, 'entry': 'frame.html', 'sandbox': 'allow-scripts', 'needs': ['voice'], 'optional': ['events'], 'size': 300, 'protocol': 'b3plugin/0', 'features': ['voice'],
