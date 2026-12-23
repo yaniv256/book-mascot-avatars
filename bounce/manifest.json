@@ -19,7 +19,7 @@
  "credit": "Character and drawing: Dan McCreary, github.com/dmccreary/book-mascots, CC BY-NC-SA 4.0. Vector tracing and mouth keys: this avatar's maker; same licence.",
  "license": "CC-BY-NC-SA-4.0",
  "sha256": {
-  "frame.html": "7cd92e0cf11e7f6b8eb3b100c532a3e20f40b7d1d79f5364cdf3ccb7860ab84a",
+  "frame.html": "224ba1ffefafa21b6719f5cc5cc31fa4e2a5e4b2f51c34cb8ae545ffab393460",
   "voice.wav": "d18844d012f7d4d3e584616f46d221dbb90ffecb60968250d530dc1c1197c502",
   "assets/dots-a.wav": "c2b24193ae66ca9875ba82f028e6d230ed4fc787dbac9226d9f4cbaea126fdc6",
   "assets/dots-b.wav": "7592c227acf8e626306a3f541c5cb948b1bb24f0b91e7e783f3c6c7f0efbdd70",
@@ -119,5 +119,5 @@
  "voice": {
   "file": "voice.wav"
  },
- "build": "bounce-avatar.dev fa2de8c+ rest.svg, keys/keys.json"
+ "build": "bounce-avatar.dev 2550125+ rest.svg, keys/keys.json"
 }

@@ -4,8 +4,16 @@ Bounce and Bailey the Beaver are talking mascots drawn by Dan McCreary and anima
 
 | Bounce | Bailey the Beaver |
 | --- | --- |
-| [![Bounce idling](bounce/preview.gif)](https://realtimevoice.dev/bounce/) | [![Bailey idling](bailey/preview.gif)](https://realtimevoice.dev/bounce/bailey/) |
-| [Live demo](https://realtimevoice.dev/bounce/) · [Avatar files](bounce/) · [Vector drawing](bounce/src/art/rest.svg) | [Live demo](https://realtimevoice.dev/bounce/bailey/) · [Avatar files](bailey/) · [Artwork](bailey/src/plate.webp) |
+| [![Bounce idling](bounce/preview.gif)](https://realtimevoice.dev/bounce/) | [![Bailey idling](bailey/preview.gif)](https://realtimevoice.dev/bounce/?avatar=bailey) |
+| [Live demo](https://realtimevoice.dev/bounce/) · [Avatar files](bounce/) · [Vector drawing](bounce/src/art/rest.svg) | [Live demo](https://realtimevoice.dev/bounce/?avatar=bailey) · [Avatar files](bailey/) · [Artwork](bailey/src/plate.webp) |
+
+## Choose how to generate speech
+
+| Where | What you can do |
+| --- | --- |
+| Shared demo | Pick Bounce or Bailey, type a line, edit the gesture JSON, and download a playable HTML clip. Hosted speech works for both voices; Bounce also has a browser-only WebGPU option. |
+| Local batch | Generate any number of clips from a JSON manifest using CPU Chatterbox Turbo and local phoneme alignment. Both mascots use their own voice references. The first run downloads models; no hosted speech calls are needed. |
+| Exported HTML | Play a saved clip offline or embed it in a site. The file contains the voice, timing, gesture map, avatar, and player. No new synthesis on replay. |
 
 ## Save a clip for your site
 
@@ -20,7 +28,7 @@ Playback starts when the visitor presses **Play**. Keep the attribution and foll
 
 ## Run the recorded examples locally
 
-From the repository root, run `python3 -m http.server 8000`. Open `http://localhost:8000/demo/` for Bounce or `http://localhost:8000/bailey/` for Bailey, and press **Play** on the recorded example. No credentials are needed. This static server does not generate new speech.
+From the repository root, run `python3 -m http.server 8000`. Open `http://localhost:8000/`, choose a mascot, and expand **Play a recorded example**. No credentials are needed. This static server does not generate new speech.
 
 For a custom static page, use [player.js](player.js). The [Bounce example](demo/index.html) needs the player, Bounce’s frame and sound assets, and both [the timing JSON](demo/clips/hello.json) and [the audio it names](demo/clips/hello.mp3). Keep the relative paths or set `data-frame`, `data-assets`, and `data-clip` to match your layout. The JSON format is `bounce-clip/1`, with word and phoneme times in milliseconds from the start of the audio.
 
@@ -43,23 +51,11 @@ The live demos use [host.js](host.js) to send text to [the voice server](server/
 
 If alignment is unavailable, the WAV still plays. The live page estimates word times from the text and audio duration, and the avatar guesses sounds from the letters. That fallback is approximate. The exported HTML saves the WAV and whichever timings the live page used; replay needs neither service.
 
-## Change Bounce’s gesture cues
+## Map words to gestures and export in batches
 
-On the [Bounce demo](https://realtimevoice.dev/bounce/), open the rule-file editor, edit the JSON array, and press **Apply**. This example uses the existing `think` drawing when Bounce says “hmm” or “wonder”:
+On either live demo, edit the gesture JSON, press **Apply**, then speak a line with a trigger word. A rule pairs `name` (an existing pose) with `words` (whole words separated by `|`). For example, `{"name":"wide","words":"dam"}` makes Bailey spread his arms when he says “dam”. Both demos and the batch exporter use the same rule interpreter. The editors show every word-triggered gesture in the default JSON. Use `[]` to turn off those cues without losing automatic motion such as blinking, breathing, and subtle head movement.
 
-```json
-[
-  { "name": "think", "words": "hmm|wonder", "in": 400, "hold": 1400, "out": 500, "front": "L" }
-]
-```
-
-- `name` selects a pose that already exists. The editor lists the available names; changing the rule doesn’t draw a new pose.
-- `words` is a whole-word pattern. `hmm|wonder` matches either word, not a substring of a longer word.
-- `in`, `hold`, and `out` are milliseconds to blend in, hold, and blend back. Optional `front` puts the chosen arm in front of Bounce’s body during the pose.
-
-[The editor](rules.js) sends the array as a `library` message. Bounce validates it and matches rules against the words in the same timeline used for speech. It plays one library gesture at a time, so a cue can wait for a jump or another gesture, or expire before it can play. The source library in [library.json](bounce/src/art/keys/library.json) pairs triggers with pose data; the browser editor changes the cues, not the artwork. Applying the example array replaces the editable library rather than adding one rule to it.
-
-The demo shows the Once.js-style split between a named action and its trigger. The editable file is JSON, not a Once.js program: `rules.js` sends it to Bounce’s player, and the avatar interprets it. Bailey uses the same speech timeline but has a separate [gesture table](bailey/src/gestures.js), not Bounce’s rule editor.
+To render several clips without a speech service, run `bash tools/batch-export.sh tools/batch-example.json ./exported-clips`. The script generates voices with Chatterbox Turbo and aligns the phonemes locally, or packages existing recordings. Each output is a standalone HTML file. The [local batch guide](tools/BATCH-EXPORT.md) walks through setup and the first run. The [illustrated instruction reference](INSTRUCTIONS.md) documents all manifest and rule fields, available poses, and how audio timings drive the animation.
 
 ## Example and credits
 
