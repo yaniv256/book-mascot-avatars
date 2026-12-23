@@ -25,7 +25,7 @@ const fake = createServer(async (req, res) => {
 const tmp = mkdtempSync(join(tmpdir(), 'bounce-state-'));
 function makeRoot(name, readOnly) {   // a checkout with only what the hosted path reads: the server and voice.wav
   const root = join(tmp, name); mkdirSync(join(root, 'server'), { recursive: true });
-  copyFileSync(join(repo, 'server/bounce-voice.mjs'), join(root, 'server/bounce-voice.mjs')); copyFileSync(join(repo, 'voice.wav'), join(root, 'voice.wav'));
+  copyFileSync(join(repo, 'server/bounce-voice.mjs'), join(root, 'server/bounce-voice.mjs')); copyFileSync(join(repo, 'bounce', 'voice.wav'), join(root, 'voice.wav'));
   if (readOnly) { chmodSync(join(root, 'server'), 0o555); chmodSync(root, 0o555); }
   return root;
 }
