@@ -2,7 +2,47 @@
 
 const f = document.getElementById('b'), send = (m) => f.contentWindow.postMessage(m, '*'), log = (s) => document.getElementById('log').textContent = s;
 const { voice = 'bounce', speechBase = '', soundBase = 'bounce/assets/' } = document.body.dataset;
-const sounds = Object.create(null); // his sound effects, loaded on demand from assets/
+const sounds = Object.create(null);
+const download = document.getElementById('download-clip');
+let renderedClip = null;
+function keepClip(text, audio, words, duration) {
+  renderedClip = { format: 'bounce-clip/1', text, audio, durationMs: Math.round(duration * 1000),
+    segments: [{ text, startMs: 0, pieces: words.map(w => ({ ...w, kind: 'word' })) }] };
+  if (download) download.disabled = false;
+}
+async function exportClip(clip) {
+  const get = async url => {
+    const r = await fetch(url);
+    if (!r.ok) throw new Error('Could not load ' + url);
+    return r;
+  };
+  const dataUrl = async r => {
+    const blob = await r.blob();
+    return new Promise((resolve, reject) => {
+      const reader = new FileReader(); reader.onload = () => resolve(reader.result);
+      reader.onerror = () => reject(reader.error); reader.readAsDataURL(blob);
+    });
+  };
+  const [script, frame, ...effects] = await Promise.all([
+    get(speechBase + 'player.js').then(r => r.text()), get(f.src).then(dataUrl),
+    ...(voice === 'bounce' ? ['land', 'dots-b'].map(async name => [name, await get(soundBase + name + '.wav').then(dataUrl)]) : [])
+  ]);
+  const title = voice === 'bailey' ? 'Bailey the Beaver' : 'Bounce';
+  const packet = JSON.stringify({ clip, frame, title, effects: Object.fromEntries(effects) }).replace(/</g, '\\u003c');
+  const html = `<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${title} — playable clip</title>
+<main style="max-width:44rem;margin:auto"><div id="clip"></div><p>Character art: Dan McCreary, book-mascots (CC BY-NC-SA 4.0). Player code: Apache-2.0.</p></main>
+<script id="clip-data" type="application/json">${packet}</script>
+<script>${script.replace(/<\/script/gi, '<\\/script')}</script>
+<script>const p=JSON.parse(document.getElementById('clip-data').textContent); BouncePlayer.mount(document.getElementById('clip'),{frame:p.frame,title:p.title,embeddedSounds:p.effects}).load(p.clip);</script></html>`;
+  const url = URL.createObjectURL(new Blob([html], { type: 'text/html' }));
+  const link = document.createElement('a'); link.href = url; link.download = voice + '-clip.html';
+  document.body.append(link); link.click(); link.remove(); setTimeout(() => URL.revokeObjectURL(url), 60000);
+}
+if (download) download.onclick = async () => {
+  download.disabled = true;
+  try { await exportClip(renderedClip); } catch (e) { log('Export failed: ' + e.message); }
+  finally { download.disabled = !renderedClip; }
+}; // his sound effects, loaded on demand from assets/
 addEventListener('message', (e) => { const d = e.data || {}; if (e.source !== f.contentWindow) return;
   if (d.b3plugin === 'hello') log('Avatar ready: ' + JSON.stringify(d));
   if (d.b3plugin === 'sfx' && typeof d.name === 'string' && /^[a-z0-9-]+$/i.test(d.name)) { const a = sounds[d.name] || (sounds[d.name] = new Audio(soundBase + d.name + '.wav')); setTimeout(() => { a.currentTime = 0; a.play().catch(() => {}); }, Math.max(0, (d.at ?? performance.now()) - performance.now())); } });
@@ -19,6 +59,7 @@ async function speakReal(text, via) {
     const ws = [...text.matchAll(/[A-Za-z']+/g)], span = a.duration * 1000, each = span / Math.max(1, ws.length);
     ws.forEach((m, i) => words.push({ text: m[0], startMs: i * each, endMs: i * each + each * 0.8 }));
   }
+  keepClip(text, a.src, words, a.duration);
   const pieces = words.map((w) => ({ text: w.text, kind: 'word', startMs: t0 + w.startMs, endMs: t0 + w.endMs, phonemes: (w.phonemes || []).map((p) => ({ p: p.p, startMs: t0 + p.startMs, endMs: t0 + p.endMs })) }));
   send({ b3plugin: 'timeline', value: { segments: [{ text, startMs: t0, endMs: t0 + a.duration * 1000, pieces }] } });
   setTimeout(() => a.play(), 120);
@@ -29,6 +70,10 @@ let device = false;
 async function playWithTimes(text, wavBuf, words) {
   const url = URL.createObjectURL(new Blob([wavBuf], { type: 'audio/wav' })), a = new Audio(url);
   await new Promise((ok) => { a.oncanplaythrough = ok; a.load(); });
+  if (download) keepClip(text, await new Promise((ok, fail) => {
+    const reader = new FileReader(); reader.onload = () => ok(reader.result); reader.onerror = () => fail(reader.error);
+    reader.readAsDataURL(new Blob([wavBuf], { type: 'audio/wav' }));
+  }), words, a.duration);
   const t0 = performance.now() + 120;
   const pieces = words.map((w) => ({ text: w.text, kind: 'word', startMs: t0 + w.startMs, endMs: t0 + w.endMs, phonemes: (w.phonemes || []).map((p) => ({ p: p.p, startMs: t0 + p.startMs, endMs: t0 + p.endMs })) }));
   send({ b3plugin: 'timeline', value: { segments: [{ text, startMs: t0, endMs: t0 + a.duration * 1000, pieces }] } });

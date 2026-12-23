@@ -9,6 +9,17 @@ Bounce and Bailey are talking mascots drawn by Dan McCreary and animated live in
 
 The silent loops show each avatar at rest. Open the demos to hear them speak and see their gestures. Code is Apache-2.0; artwork is CC BY-NC-SA 4.0.
 
+## Export a spoken clip
+
+On either live demo, type a line and press Speak. Once the audio is ready, choose **Download playable HTML**. The file contains the rendered audio, speech timing, avatar and player. It opens offline and never calls the speech service. To embed it, upload the HTML file to your site and include it with an iframe:
+
+```html
+<iframe src="/clips/bailey-clip.html" title="Bailey the Beaver"
+        width="480" height="560" loading="lazy"></iframe>
+```
+
+Keep the attribution when sharing the file, and follow the artwork and voice terms. Playback begins when the viewer presses Play.
+
 ## Files
 
 Bounce lives in `bounce/`; Bailey lives in `bailey/`. The player and protocol are shared. The deployed site also keeps Bounce’s old asset URLs for existing embeds.
