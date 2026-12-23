@@ -11,11 +11,19 @@
 </style>
 <script src="../player.js" defer></script>
 </head>
-<body>
+<body data-voice="bailey" data-speech-base="../">
 <h1>Bailey the Beaver</h1>
 <p>Bailey is the mascot of Dan McCreary's free online <em>Ecology</em> textbook. Press <strong>Play</strong>:
 he raises a hand on <em>Hi</em>, puts his hands on his hips on <em>dam</em>, and opens his arms on <em>connected</em>.</p>
 
+<h2>Make Bailey speak</h2>
+<iframe id="b" src="frame.html" sandbox="allow-scripts" title="Bailey the Beaver" style="width:100%;height:300px;border:0"></iframe>
+<label for="t">What should Bailey say?</label>
+<input id="t" value="Hi! One dam can make a whole wetland." maxlength="500">
+<button id="go" type="button">Speak</button>
+<p id="log" role="status"></p>
+<script src="../host.js"></script>
+<h2>Play a recorded example</h2>
 <div class="bounce-player" data-clip="clips/hello.json" data-frame="frame.html" data-title="Bailey the Beaver, the talking mascot"></div>
 
 <h2>On your own page</h2>

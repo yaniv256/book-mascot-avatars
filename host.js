@@ -1,15 +1,16 @@
 // host.js: the page logic of index.html (same as host.html's inline script): drives frame.html over postMessage (see PROTOCOL.md).
 
 const f = document.getElementById('b'), send = (m) => f.contentWindow.postMessage(m, '*'), log = (s) => document.getElementById('log').textContent = s;
-const sounds = {}; // his sound effects, loaded on demand from assets/
+const { voice = 'bounce', speechBase = '', soundBase = 'bounce/assets/' } = document.body.dataset;
+const sounds = Object.create(null); // his sound effects, loaded on demand from assets/
 addEventListener('message', (e) => { const d = e.data || {}; if (e.source !== f.contentWindow) return;
-  if (d.b3plugin === 'hello') log('Bounce says hello: ' + JSON.stringify(d));
-  if (d.b3plugin === 'sfx') { const a = sounds[d.name] || (sounds[d.name] = new Audio('bounce/assets/' + d.name + '.wav')); setTimeout(() => { a.currentTime = 0; a.play().catch(() => {}); }, Math.max(0, (d.at ?? performance.now()) - performance.now())); } });
+  if (d.b3plugin === 'hello') log('Avatar ready: ' + JSON.stringify(d));
+  if (d.b3plugin === 'sfx' && typeof d.name === 'string' && /^[a-z0-9-]+$/i.test(d.name)) { const a = sounds[d.name] || (sounds[d.name] = new Audio(soundBase + d.name + '.wav')); setTimeout(() => { a.currentTime = 0; a.play().catch(() => {}); }, Math.max(0, (d.at ?? performance.now()) - performance.now())); } });
 f.onload = () => send({ b3plugin: 'init', timeOrigin: performance.timeOrigin });
 // With server/bounce-voice.mjs behind this page, Speak asks it for real speech and its measured word/phoneme times; without it,
 // the made-up times below drive the mouth silently.
 async function speakReal(text, via) {
-  const r = await fetch('speak?via=' + (via || 'api'), { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ text }) });
+  const r = await fetch(speechBase + 'speak?via=' + (via || 'api'), { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ text, voice }) });
   if (!r.ok) throw new Error((await r.json().catch(() => ({}))).error || r.status);
   const d = await r.json(), a = new Audio('data:audio/wav;base64,' + d.wav);
   await new Promise((ok) => { a.oncanplaythrough = ok; a.load(); });
@@ -35,7 +36,7 @@ async function playWithTimes(text, wavBuf, words) {
 }
 // enable the sources this server offers
 // the server says which sources it offers, and why any is off (its config: BOUNCE_SOURCES, BOUNCE_OFF_<SOURCE>)
-fetch('health').then((r) => r.json()).then((h) => {
+fetch(speechBase + 'health').then((r) => r.json()).then((h) => {
   for (const s of h.sources || []) { const el = document.querySelector('input[name=via][value=' + s + ']'); if (el) { el.disabled = false; const n = el.parentElement.querySelector('.soon'); if (n) n.remove(); } }
   for (const [s, why] of Object.entries(h.off || {})) { const el = document.querySelector('input[name=via][value=' + s + ']'), n = el && el.parentElement.querySelector('.soon i'); if (n) n.textContent = 'Turned off on this site by its host: ' + why + '.'; }
 }).catch(() => {});
@@ -51,7 +52,7 @@ document.getElementById('go').onclick = async () => {
   const text = document.getElementById('t').value, v = via();
   if (v === 'device') { try { await deviceReady(); log('speaking on this device...'); const t = performance.now(); const r = await BounceDevice.speak(text); await playWithTimes(text, r.wav, r.words);
       log('spoken on this device in ' + ((performance.now() - t) / 1000).toFixed(1) + ' s (' + r.words.length + ' words aligned)'); return; } catch (e) { log('on-device voice failed: ' + e.message); return; } }
-  if (v === 'api' || v === 'host') { try { log(v === 'api' ? 'asking the API...' : 'asking our host...'); await speakReal(text, v); return; } catch (e) { log((v === 'api' ? 'API' : 'Host') + ' voice failed (' + e.message + '): made-up times, no sound'); } }
+  if (v === 'api' || v === 'host') { try { log(v === 'api' ? 'asking the API...' : 'asking our host...'); await speakReal(text, v); return; } catch (e) { if (voice !== 'bounce') { log('Speech unavailable: ' + e.message); return; } log((v === 'api' ? 'API' : 'Host') + ' voice failed (' + e.message + '): made-up times, no sound'); } }
   const t0 = performance.now() + 300, pieces = []; let t = t0;
   for (const m of text.matchAll(/[A-Za-z']+/g)) { const ms = 180 + 45 * m[0].length; pieces.push({ text: m[0], kind: 'word', startMs: t, endMs: t + ms, charStart: m.index, charEnd: m.index + m[0].length }); t += ms + 70; }
   send({ b3plugin: 'timeline', value: { segments: [{ text, startMs: t0, endMs: t + 200, pieces }] } });
