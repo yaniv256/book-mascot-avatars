@@ -109,7 +109,7 @@
       // Only while the clip is actually playing: the frame keeps its idle life (landings, springs) while paused.
       if (!started || muted || !audio || audio.paused || !/^[a-z0-9-]+$/i.test(name)) return;
       var c = ctx();
-      var p = sfxCache[name] || (sfxCache[name] = fetch(opts.assets + name + ".wav")
+      var p = sfxCache[name] || (sfxCache[name] = fetch(opts.embeddedSounds ? (opts.embeddedSounds[name] || "data:application/octet-stream,") : opts.assets + name + ".wav")
         .then(function (r) { if (!r.ok) throw new Error(r.status); return r.arrayBuffer(); })
         .then(function (b) { return c.decodeAudioData(b); }));
       p.then(function (buf) {
