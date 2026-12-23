@@ -1,0 +1,620 @@
+{
+ "format": "bounce-clip/1",
+ "text": "Hi, builders! I'm Bailey the Beaver. One dam can make a whole wetland, full of frogs, fish, and wood ducks. See? Everything's connected!",
+ "audio": "hello.mp3",
+ "durationMs": 9952,
+ "voice": "Bailey's own sample (voice.wav); word times from Whisper, sounds spread evenly within each word",
+ "segments": [
+  {
+   "text": "Hi, builders!",
+   "startMs": 0,
+   "pieces": [
+    {
+     "text": "Hi",
+     "startMs": 0,
+     "endMs": 400,
+     "phonemes": [
+      {
+       "p": "HH",
+       "startMs": 0,
+       "endMs": 200
+      },
+      {
+       "p": "AY",
+       "startMs": 200,
+       "endMs": 400
+      }
+     ]
+    },
+    {
+     "text": "builders",
+     "startMs": 460,
+     "endMs": 680,
+     "phonemes": [
+      {
+       "p": "B",
+       "startMs": 460,
+       "endMs": 497
+      },
+      {
+       "p": "IH",
+       "startMs": 497,
+       "endMs": 533
+      },
+      {
+       "p": "L",
+       "startMs": 533,
+       "endMs": 570
+      },
+      {
+       "p": "D",
+       "startMs": 570,
+       "endMs": 607
+      },
+      {
+       "p": "ER",
+       "startMs": 607,
+       "endMs": 643
+      },
+      {
+       "p": "Z",
+       "startMs": 643,
+       "endMs": 680
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "I'm Bailey the Beaver.",
+   "startMs": 1320,
+   "pieces": [
+    {
+     "text": "I'm",
+     "startMs": 1320,
+     "endMs": 1480,
+     "phonemes": [
+      {
+       "p": "AY",
+       "startMs": 1320,
+       "endMs": 1400
+      },
+      {
+       "p": "M",
+       "startMs": 1400,
+       "endMs": 1480
+      }
+     ]
+    },
+    {
+     "text": "Bailey",
+     "startMs": 1480,
+     "endMs": 1720,
+     "phonemes": [
+      {
+       "p": "B",
+       "startMs": 1480,
+       "endMs": 1540
+      },
+      {
+       "p": "EY",
+       "startMs": 1540,
+       "endMs": 1600
+      },
+      {
+       "p": "L",
+       "startMs": 1600,
+       "endMs": 1660
+      },
+      {
+       "p": "IY",
+       "startMs": 1660,
+       "endMs": 1720
+      }
+     ]
+    },
+    {
+     "text": "the",
+     "startMs": 1720,
+     "endMs": 1940,
+     "phonemes": [
+      {
+       "p": "DH",
+       "startMs": 1720,
+       "endMs": 1830
+      },
+      {
+       "p": "AH",
+       "startMs": 1830,
+       "endMs": 1940
+      }
+     ]
+    },
+    {
+     "text": "Beaver",
+     "startMs": 1940,
+     "endMs": 2140,
+     "phonemes": [
+      {
+       "p": "B",
+       "startMs": 1940,
+       "endMs": 1990
+      },
+      {
+       "p": "IY",
+       "startMs": 1990,
+       "endMs": 2040
+      },
+      {
+       "p": "V",
+       "startMs": 2040,
+       "endMs": 2090
+      },
+      {
+       "p": "ER",
+       "startMs": 2090,
+       "endMs": 2140
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "One dam can make a whole wetland, full of frogs, fish, and wood ducks.",
+   "startMs": 2920,
+   "pieces": [
+    {
+     "text": "One",
+     "startMs": 2920,
+     "endMs": 3060,
+     "phonemes": [
+      {
+       "p": "W",
+       "startMs": 2920,
+       "endMs": 2967
+      },
+      {
+       "p": "AH",
+       "startMs": 2967,
+       "endMs": 3013
+      },
+      {
+       "p": "N",
+       "startMs": 3013,
+       "endMs": 3060
+      }
+     ]
+    },
+    {
+     "text": "dam",
+     "startMs": 3060,
+     "endMs": 3380,
+     "phonemes": [
+      {
+       "p": "D",
+       "startMs": 3060,
+       "endMs": 3167
+      },
+      {
+       "p": "AE",
+       "startMs": 3167,
+       "endMs": 3273
+      },
+      {
+       "p": "M",
+       "startMs": 3273,
+       "endMs": 3380
+      }
+     ]
+    },
+    {
+     "text": "can",
+     "startMs": 3380,
+     "endMs": 3680,
+     "phonemes": [
+      {
+       "p": "K",
+       "startMs": 3380,
+       "endMs": 3480
+      },
+      {
+       "p": "AE",
+       "startMs": 3480,
+       "endMs": 3580
+      },
+      {
+       "p": "N",
+       "startMs": 3580,
+       "endMs": 3680
+      }
+     ]
+    },
+    {
+     "text": "make",
+     "startMs": 3680,
+     "endMs": 3880,
+     "phonemes": [
+      {
+       "p": "M",
+       "startMs": 3680,
+       "endMs": 3747
+      },
+      {
+       "p": "EY",
+       "startMs": 3747,
+       "endMs": 3813
+      },
+      {
+       "p": "K",
+       "startMs": 3813,
+       "endMs": 3880
+      }
+     ]
+    },
+    {
+     "text": "a",
+     "startMs": 3880,
+     "endMs": 4040,
+     "phonemes": [
+      {
+       "p": "AH",
+       "startMs": 3880,
+       "endMs": 4040
+      }
+     ]
+    },
+    {
+     "text": "whole",
+     "startMs": 4040,
+     "endMs": 4380,
+     "phonemes": [
+      {
+       "p": "HH",
+       "startMs": 4040,
+       "endMs": 4153
+      },
+      {
+       "p": "OW",
+       "startMs": 4153,
+       "endMs": 4267
+      },
+      {
+       "p": "L",
+       "startMs": 4267,
+       "endMs": 4380
+      }
+     ]
+    },
+    {
+     "text": "wetland",
+     "startMs": 4380,
+     "endMs": 5040,
+     "phonemes": [
+      {
+       "p": "W",
+       "startMs": 4380,
+       "endMs": 4474
+      },
+      {
+       "p": "EH",
+       "startMs": 4474,
+       "endMs": 4569
+      },
+      {
+       "p": "T",
+       "startMs": 4569,
+       "endMs": 4663
+      },
+      {
+       "p": "L",
+       "startMs": 4663,
+       "endMs": 4757
+      },
+      {
+       "p": "AE",
+       "startMs": 4757,
+       "endMs": 4851
+      },
+      {
+       "p": "N",
+       "startMs": 4851,
+       "endMs": 4946
+      },
+      {
+       "p": "D",
+       "startMs": 4946,
+       "endMs": 5040
+      }
+     ]
+    },
+    {
+     "text": "full",
+     "startMs": 5320,
+     "endMs": 5520,
+     "phonemes": [
+      {
+       "p": "F",
+       "startMs": 5320,
+       "endMs": 5387
+      },
+      {
+       "p": "UH",
+       "startMs": 5387,
+       "endMs": 5453
+      },
+      {
+       "p": "L",
+       "startMs": 5453,
+       "endMs": 5520
+      }
+     ]
+    },
+    {
+     "text": "of",
+     "startMs": 5520,
+     "endMs": 5700,
+     "phonemes": [
+      {
+       "p": "AH",
+       "startMs": 5520,
+       "endMs": 5610
+      },
+      {
+       "p": "V",
+       "startMs": 5610,
+       "endMs": 5700
+      }
+     ]
+    },
+    {
+     "text": "frogs",
+     "startMs": 5700,
+     "endMs": 6080,
+     "phonemes": [
+      {
+       "p": "F",
+       "startMs": 5700,
+       "endMs": 5776
+      },
+      {
+       "p": "R",
+       "startMs": 5776,
+       "endMs": 5852
+      },
+      {
+       "p": "AA",
+       "startMs": 5852,
+       "endMs": 5928
+      },
+      {
+       "p": "G",
+       "startMs": 5928,
+       "endMs": 6004
+      },
+      {
+       "p": "Z",
+       "startMs": 6004,
+       "endMs": 6080
+      }
+     ]
+    },
+    {
+     "text": "fish",
+     "startMs": 6460,
+     "endMs": 6660,
+     "phonemes": [
+      {
+       "p": "F",
+       "startMs": 6460,
+       "endMs": 6527
+      },
+      {
+       "p": "IH",
+       "startMs": 6527,
+       "endMs": 6593
+      },
+      {
+       "p": "SH",
+       "startMs": 6593,
+       "endMs": 6660
+      }
+     ]
+    },
+    {
+     "text": "and",
+     "startMs": 6980,
+     "endMs": 7020,
+     "phonemes": [
+      {
+       "p": "AH",
+       "startMs": 6980,
+       "endMs": 6993
+      },
+      {
+       "p": "N",
+       "startMs": 6993,
+       "endMs": 7007
+      },
+      {
+       "p": "D",
+       "startMs": 7007,
+       "endMs": 7020
+      }
+     ]
+    },
+    {
+     "text": "wood",
+     "startMs": 7020,
+     "endMs": 7260,
+     "phonemes": [
+      {
+       "p": "W",
+       "startMs": 7020,
+       "endMs": 7100
+      },
+      {
+       "p": "UH",
+       "startMs": 7100,
+       "endMs": 7180
+      },
+      {
+       "p": "D",
+       "startMs": 7180,
+       "endMs": 7260
+      }
+     ]
+    },
+    {
+     "text": "ducks",
+     "startMs": 7260,
+     "endMs": 7560,
+     "phonemes": [
+      {
+       "p": "D",
+       "startMs": 7260,
+       "endMs": 7335
+      },
+      {
+       "p": "AH",
+       "startMs": 7335,
+       "endMs": 7410
+      },
+      {
+       "p": "K",
+       "startMs": 7410,
+       "endMs": 7485
+      },
+      {
+       "p": "S",
+       "startMs": 7485,
+       "endMs": 7560
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "See?",
+   "startMs": 8080,
+   "pieces": [
+    {
+     "text": "See",
+     "startMs": 8080,
+     "endMs": 8340,
+     "phonemes": [
+      {
+       "p": "S",
+       "startMs": 8080,
+       "endMs": 8210
+      },
+      {
+       "p": "IY",
+       "startMs": 8210,
+       "endMs": 8340
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Everything's connected!",
+   "startMs": 8820,
+   "pieces": [
+    {
+     "text": "Everything's",
+     "startMs": 8820,
+     "endMs": 9340,
+     "phonemes": [
+      {
+       "p": "EH",
+       "startMs": 8820,
+       "endMs": 8885
+      },
+      {
+       "p": "V",
+       "startMs": 8885,
+       "endMs": 8950
+      },
+      {
+       "p": "R",
+       "startMs": 8950,
+       "endMs": 9015
+      },
+      {
+       "p": "IY",
+       "startMs": 9015,
+       "endMs": 9080
+      },
+      {
+       "p": "TH",
+       "startMs": 9080,
+       "endMs": 9145
+      },
+      {
+       "p": "IH",
+       "startMs": 9145,
+       "endMs": 9210
+      },
+      {
+       "p": "NG",
+       "startMs": 9210,
+       "endMs": 9275
+      },
+      {
+       "p": "Z",
+       "startMs": 9275,
+       "endMs": 9340
+      }
+     ]
+    },
+    {
+     "text": "connected",
+     "startMs": 9340,
+     "endMs": 9640,
+     "phonemes": [
+      {
+       "p": "K",
+       "startMs": 9340,
+       "endMs": 9378
+      },
+      {
+       "p": "AH",
+       "startMs": 9378,
+       "endMs": 9415
+      },
+      {
+       "p": "N",
+       "startMs": 9415,
+       "endMs": 9452
+      },
+      {
+       "p": "EH",
+       "startMs": 9452,
+       "endMs": 9490
+      },
+      {
+       "p": "K",
+       "startMs": 9490,
+       "endMs": 9528
+      },
+      {
+       "p": "T",
+       "startMs": 9528,
+       "endMs": 9565
+      },
+      {
+       "p": "IH",
+       "startMs": 9565,
+       "endMs": 9602
+      },
+      {
+       "p": "D",
+       "startMs": 9602,
+       "endMs": 9640
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

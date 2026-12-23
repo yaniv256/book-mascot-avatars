@@ -1,25 +1,19 @@
-# Talking to Bounce (`b3plugin/0`)
+# Mascot iframe protocol (`b3plugin/0`)
 
-`frame.html` is driven entirely by `postMessage`. Load it in an iframe (`sandbox="allow-scripts"` is enough), then send it messages. Every message is an object with a `b3plugin` field naming its type.
+Load `bounce/frame.html` or `bailey/frame.html` in an iframe with `sandbox="allow-scripts"`. Send messages with `postMessage` and accept replies only from that iframe’s `contentWindow`. For speech and export without writing message code, use the [demo](README.md) or [batch tool](tools/BATCH-EXPORT.md).
 
-## Messages you send
+| Message to the avatar | Fields and behavior |
+| --- | --- |
+| `init` | `timeOrigin` is the host’s `performance.timeOrigin`; optional `features` advertises support such as `box` and `sfx`. This lets the avatar translate times onto its own clock. |
+| `library` | `value` is the entire [gesture map](INSTRUCTIONS.md#gesture-map-both-demos-and-batch). Send it before `timeline`. Invalid maps leave the last valid map in effect. |
+| `timeline` | `value: {segments: [...]}`. Each segment has `text`, `startMs` and `pieces`. A piece has `text`, `kind: "word"`, `startMs`, `endMs`, and optional `phonemes` with `{p, startMs, endMs}` objects. Times are on the host’s `performance.now()` clock, not relative to the audio file. Use ARPAbet labels such as `HH`, `AY1`, or `M`. |
+| `level` | Optional `value` from 0 to 1 for audio energy. It is not a substitute for a phoneme timeline. |
 
-| `b3plugin` | Fields | What it does |
-|---|---|---|
-| `init` | `timeOrigin` (your page's `performance.timeOrigin`), `features` (optional list) | Aligns his clock with yours, so the times you send below mean the same moment to both pages. Send it first. |
-| `timeline` | `value: {segments: [...]}` | What he is about to say, with times. Each segment: `{text, startMs, endMs, pieces: [...]}`. Each piece is a word: `{text, kind: "word", startMs, endMs, charStart, charEnd, phonemes?}`. `phonemes` is a list of `{p, startMs, endMs}` with ARPAbet sounds (`"AA1"`, `"M"`...). Without phonemes he guesses rough sounds from the word's letters. All times are on your page's `performance.now()` clock. |
-| `level` | `value` (0..1) | The voice's loudness right now. Optional: the mouth follows the phoneme times; loudness only drives the fallback. |
-| `event` | `kind: "place.move"`, `leadMs`, `durationMs` | The host is about to move him on screen: he crouches, jumps and lands with the move. Also `kind: "listening.start"` / `"listening.end"`. |
+| Message from the avatar | What it means |
+| --- | --- |
+| `hello` | Frame is ready to receive `init`: includes its `id` and the message features it takes. |
+| `library-applied` | Result of a map edit: `poses`, `errors`, and `count` on success. Wait for success before sending speech that relies on the edit. |
+| `box` | Preferred width-to-height `aspect`. |
+| `sfx` | Bounce asks the host to play `{name, at?}` from `bounce/assets/`. `at` is on the host clock. Hosts without sound can ignore it. |
 
-Gestures fire by themselves from the words in the timeline: "hmm" (a hand to his chin), "whoa" (both arms up), words of emphasis (he points down), "there"/"see"/"over" (he points sideways). They are rationed, so not every trigger word gets one: each gesture at most once in 6 s, never while he is in a jump (he jumps when a reply starts; a gesture whose word falls in the jump waits and plays after the landing) and never while another arm gesture plays. In `host.html`'s sample sentence you will see the jump, then the hand to his chin for "Hmm" after he lands, the mouth throughout, and later gestures as their 6 s rests allow.
-
-## Messages he sends back (to `window.parent`)
-
-| `b3plugin` | Meaning |
-|---|---|
-| `hello` | He is loaded: `{id, takes: ["phonemes", "place"], placeLeadMs}`. |
-| `box` | The shape of box he wants: `{aspect}` (width / height). |
-| `sfx` | Play one of his sounds: `{name, at?}`. `name` is a file in `assets/` without `.wav`; `at` is a time on your clock. Hosts without sound can ignore it. |
-| `cues` | He has read a timeline and announced its sounds. |
-
-`host.html` in this repo is a minimal page that does all of this with no server and no Babel3: open it from a local web server (`python3 -m http.server`) and press Speak.
+The live host and the standalone clip player both convert audio-relative times to the page clock before sending `timeline`. If a word lacks phonemes, the avatar estimates the sounds from its spelling; if no word timeline is sent, there is nothing to match for word-triggered gestures.

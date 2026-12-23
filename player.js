@@ -30,8 +30,8 @@
   "use strict";
   var here = (document.currentScript && document.currentScript.src) || location.href;
   var DEFAULTS = {
-    frame: new URL("frame.html", here).href,
-    assets: new URL("assets/", here).href,
+    frame: new URL("bounce/frame.html", here).href,
+    assets: new URL("bounce/assets/", here).href,
     title: "Bounce, the talking mascot",
   };
   var CSS =
@@ -83,6 +83,7 @@
     }
     function init() {
       post({ b3plugin: "init", timeOrigin: performance.timeOrigin, features: ["box", "sfx"] });
+      if (opts.gestures) post({ b3plugin: "library", value: opts.gestures });
     }
 
     window.addEventListener("message", function (e) {
@@ -90,6 +91,10 @@
       var d = e.data;
       if (!d || typeof d.b3plugin !== "string") return;
       if (d.b3plugin === "hello") init();
+      else if (d.b3plugin === "library-applied") {
+        if (d.errors?.length) fail("gesture rules: " + d.errors.join("; "));
+        else if (audio && !audio.paused) sendTimeline();
+      }
       else if (d.b3plugin === "box" && d.aspect > 0) stage.style.aspectRatio = String(d.aspect);
       else if (d.b3plugin === "sfx" && d.name) playSfx(d.name, d.at);
     });
@@ -109,7 +114,7 @@
       // Only while the clip is actually playing: the frame keeps its idle life (landings, springs) while paused.
       if (!started || muted || !audio || audio.paused || !/^[a-z0-9-]+$/i.test(name)) return;
       var c = ctx();
-      var p = sfxCache[name] || (sfxCache[name] = fetch(opts.assets + name + ".wav")
+      var p = sfxCache[name] || (sfxCache[name] = fetch(opts.embeddedSounds ? (opts.embeddedSounds[name] || "data:application/octet-stream,") : opts.assets + name + ".wav")
         .then(function (r) { if (!r.ok) throw new Error(r.status); return r.arrayBuffer(); })
         .then(function (b) { return c.decodeAudioData(b); }));
       p.then(function (buf) {
@@ -155,21 +160,23 @@
         analyser = gain = null;
         words = [];
         (c.segments || []).forEach(function (g) { (g.pieces || []).forEach(function (w) { words.push(w); }); });
-        /* Captions: the clip's own text, punctuation and all, with each timed word
-           wrapped in a span found by searching forward through the text. */
+        // Alignment words may be lowercased or normalized. Wrap only whole
+        // source words and never insert an unmatched alignment token.
         cap.textContent = "";
-        var text = c.text || words.map(function (w) { return w.text; }).join(" "), pos = 0;
+        var text = c.text || words.map(w => w.text).join(" "), pos = 0, next = 0;
+        var tokens = [...text.matchAll(/[\p{L}\p{N}]+(?:['’][\p{L}\p{N}]+)*/gu)];
+        var norm = t => String(t).toLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
         wordEls = words.map(function (w) {
-          var at = text.indexOf(w.text, pos);
-          if (at >= 0) cap.appendChild(document.createTextNode(text.slice(pos, at)));
-          var s = document.createElement("span");
-          s.textContent = w.text;
-          if (at >= 0) { cap.appendChild(s); pos = at + w.text.length; }
-          if (at < 0) { cap.appendChild(document.createTextNode(" ")); cap.appendChild(s); } // not found in the text: still shown, so its highlight is visible
-          return s;
+          var key = norm(w.text), found = key ? tokens.findIndex((m, i) => i >= next && norm(m[0]) === key) : -1;
+          if (found < 0) return null;
+          var m = tokens[found], span = document.createElement("span");
+          cap.appendChild(document.createTextNode(text.slice(pos, m.index)));
+          span.textContent = m[0]; cap.appendChild(span);
+          pos = m.index + m[0].length; next = found + 1;
+          return span;
         });
         cap.appendChild(document.createTextNode(text.slice(pos)));
-        if (!words.length) cap.textContent = c.text || "";
+        lit = -1;
         playBtn.textContent = "Play";
         return c;
       });
@@ -227,7 +234,7 @@
       for (var i = 0; i < buf.length; i++) sum += buf[i] * buf[i];
       post({ b3plugin: "level", value: Math.min(1, Math.sqrt(sum / buf.length) * 4) });
       var ms = audio.currentTime * 1000, cur = -1;
-      for (var k = 0; k < words.length; k++) if (words[k].startMs <= ms && ms < words[k].endMs + 120) cur = k;
+      for (var k = 0; k < words.length; k++) if (words[k].startMs <= ms && ms < words[k].endMs) cur = k;
       highlight(cur);
       raf = requestAnimationFrame(tick);
     }
@@ -277,6 +284,7 @@
       var o = {};
       if (el.dataset.frame) o.frame = new URL(el.dataset.frame, location.href).href;
       if (el.dataset.assets) o.assets = new URL(el.dataset.assets, location.href).href;
+      if (el.dataset.title) o.title = el.dataset.title;
       el.bouncePlayer = mount(el, o);
     });
   }

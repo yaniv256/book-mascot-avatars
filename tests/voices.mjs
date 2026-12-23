@@ -14,14 +14,14 @@ const wav = Buffer.alloc(44 + 4800); wav.write('RIFF', 0); wav.write('WAVE', 8);
 const pinned = JSON.parse(readFileSync(root + 'server/voices.json', 'utf8'));
 const inServer = JSON.parse(/\.voices : (\{.*\});/.exec(readFileSync(root + 'server/bounce-voice.mjs', 'utf8'))[1]);
 assert.deepEqual(inServer, Object.fromEntries(Object.entries(pinned.voices).map(([k, v]) => [k, { sample_sha256: v.sample_sha256, deepinfra_name: v.deepinfra_name, ...(v.reference ? { reference: v.reference } : {}) }])), 'server table == voices.json');
-assert.equal(Object.keys(inServer).length, 13);
-assert.equal(createHash('sha256').update(readFileSync(root + 'voice.wav')).digest('hex'), inServer.bounce.sample_sha256, 'voice.wav is the pinned bounce sample');
+assert.equal(Object.keys(inServer).length, 14);
+assert.equal(createHash('sha256').update(readFileSync(root + 'bounce/voice.wav')).digest('hex'), inServer.bounce.sample_sha256, 'voice.wav is the pinned bounce sample');
 for (const [v, e] of Object.entries(inServer)) if (v !== 'bounce') assert.equal(e.deepinfra_name, `b3-avatar-${v}-${e.sample_sha256.slice(0, 8)}` + (e.reference ? '-x2' : ''));
 for (const v of ['professor', 'singer', 'listener', 'editor']) assert.match(inServer[v].reference || '', /x2/, v + ' uses the doubled sample (under 5 s)');
 
 const prof = inServer.professor.deepinfra_name;
 let speech = [], adds = 0, lists = 0;
-const registered = new Map([['bounce-avatar-voice', 'v-bounce'], [prof, 'id-prof'], [inServer.botanist.deepinfra_name, 'id-bot']]);
+const registered = new Map([['bounce-avatar-voice', 'v-bounce'], [prof, 'id-prof'], [inServer.bailey.deepinfra_name, 'id-bailey'], [inServer.botanist.deepinfra_name, 'id-bot']]);
 const fake = createServer(async (req, res) => {
   const chunks = []; for await (const c of req) chunks.push(c); const body = Buffer.concat(chunks);
   const j = (c, o) => { res.writeHead(c, { 'content-type': 'application/json' }); res.end(JSON.stringify(o)); };
@@ -46,6 +46,9 @@ try {
   assert.equal(readFileSync(ids + '/' + prof, 'utf8'), 'id-prof'); assert.equal(lists, l0 + 1, 'resolved by name once');
   [c] = await speak({ text: 'hi', voice: 'professor' }); assert.equal(c, 200); assert.equal(speech.at(-1), 'id-prof'); assert.equal(lists, l0 + 1, 'then the cache');
 
+  [c, d] = await speak({ text: 'A dam makes a wetland.', voice: 'bailey' }); assert.equal(c, 200); assert.equal(d.voice, 'bailey'); assert.equal(speech.at(-1), 'id-bailey');
+  assert.equal(createHash('sha256').update(readFileSync(root + 'bailey/voice.wav')).digest('hex'), inServer.bailey.sample_sha256);
+
   const before = speech.length;
   [c, d] = await speak({ text: 'hi', voice: 'poet' }); assert.equal(c, 503); assert.equal(d.error, 'voice_unavailable');
   assert.equal(speech.length, before, 'no speech call when the voice is not registered'); assert.ok(!existsSync(ids + '/' + inServer.poet.deepinfra_name));
@@ -54,6 +57,6 @@ try {
   assert.equal(speech.at(-1), 'id-bot', 'its own voice was tried, nothing substituted');
   for (const v of ['nobody', '__proto__', 'constructor', prof, 'PROFESSOR', 7]) { [c, d] = await speak({ text: 'hi', voice: v }); assert.equal(c, 400, String(v)); assert.equal(d.error, 'unknown_voice'); }
   assert.equal(adds, 0, 'the server never registers a voice');
-  for (const v of speech) assert.ok(v === 'v-bounce' || v === 'id-prof' || v === 'id-bot', 'only mapped ids reach DeepInfra: ' + v);
+  for (const v of speech) assert.ok(v === 'v-bounce' || v === 'id-prof' || v === 'id-bot' || v === 'id-bailey', 'only mapped ids reach DeepInfra: ' + v);
   console.log('PASS voices: table pinned; default unchanged; name resolved once then cached; unregistered 503 without speech; upstream speech failure 503; unknown 400; never registers');
 } finally { srv.kill(); fake.close(); rmSync(ids, { recursive: true, force: true }); rmSync(root + 'server/.voice-id', { force: true }); }
