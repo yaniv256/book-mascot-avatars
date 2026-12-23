@@ -1,0 +1,78 @@
+{
+ "m1": {
+  "clip": "A",
+  "frame": 167
+ },
+ "m2": {
+  "clip": "A",
+  "frame": 31
+ },
+ "m3": {
+  "clip": "A",
+  "frame": 164
+ },
+ "ee1": {
+  "clip": "A",
+  "frame": 60
+ },
+ "ee2": {
+  "clip": "A",
+  "frame": 147
+ },
+ "ee3": {
+  "clip": "A",
+  "frame": 224
+ },
+ "C1": {
+  "clip": "A",
+  "frame": 144
+ },
+ "C2": {
+  "clip": "A",
+  "frame": 41
+ },
+ "C3": {
+  "clip": "A",
+  "frame": 186
+ },
+ "C4": {
+  "clip": "A",
+  "frame": 109
+ },
+ "aa1": {
+  "clip": "A",
+  "frame": 36
+ },
+ "aa2": {
+  "clip": "A",
+  "frame": 182
+ },
+ "E1": {
+  "clip": "A",
+  "frame": 75
+ },
+ "E2": {
+  "clip": "A",
+  "frame": 154
+ },
+ "oo1": {
+  "clip": "A",
+  "frame": 161
+ },
+ "fv1": {
+  "clip": "A",
+  "frame": 140
+ },
+ "fv2": {
+  "clip": "A",
+  "frame": 193
+ },
+ "H1": {
+  "clip": "A",
+  "frame": 109
+ },
+ "H2": {
+  "clip": "A",
+  "frame": 186
+ }
+}

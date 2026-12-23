@@ -1,0 +1,299 @@
+{
+ "format": "bounce-clip/1",
+ "text": "Make a guess. Any guess. Wrong guesses are how scientists warm up.",
+ "audio": "r2-guess.mp3",
+ "durationMs": 5180,
+ "voice": "babel3/bounce (DeepInfra chatterbox-turbo, realtimevoice.dev/bounce/speak)",
+ "segments": [
+  {
+   "text": "Make a guess. Any guess. Wrong guesses are how scientists warm up.",
+   "startMs": 0,
+   "pieces": [
+    {
+     "text": "Make",
+     "startMs": 0,
+     "endMs": 330,
+     "phonemes": [
+      {
+       "p": "M",
+       "startMs": 0,
+       "endMs": 81
+      },
+      {
+       "p": "EY1",
+       "startMs": 81,
+       "endMs": 243
+      },
+      {
+       "p": "K",
+       "startMs": 243,
+       "endMs": 330
+      }
+     ]
+    },
+    {
+     "text": "a",
+     "startMs": 330,
+     "endMs": 360,
+     "phonemes": [
+      {
+       "p": "AH0",
+       "startMs": 330,
+       "endMs": 360
+      }
+     ]
+    },
+    {
+     "text": "guess.",
+     "startMs": 360,
+     "endMs": 900,
+     "phonemes": [
+      {
+       "p": "G",
+       "startMs": 360,
+       "endMs": 480
+      },
+      {
+       "p": "EH1",
+       "startMs": 480,
+       "endMs": 660
+      },
+      {
+       "p": "S",
+       "startMs": 660,
+       "endMs": 870
+      }
+     ]
+    },
+    {
+     "text": "Any",
+     "startMs": 1380,
+     "endMs": 1610,
+     "phonemes": [
+      {
+       "p": "EH1",
+       "startMs": 1380,
+       "endMs": 1472
+      },
+      {
+       "p": "N",
+       "startMs": 1472,
+       "endMs": 1533
+      },
+      {
+       "p": "IY0",
+       "startMs": 1533,
+       "endMs": 1610
+      }
+     ]
+    },
+    {
+     "text": "guess.",
+     "startMs": 1610,
+     "endMs": 2130,
+     "phonemes": [
+      {
+       "p": "G",
+       "startMs": 1610,
+       "endMs": 1730
+      },
+      {
+       "p": "EH1",
+       "startMs": 1730,
+       "endMs": 1910
+      },
+      {
+       "p": "S",
+       "startMs": 1910,
+       "endMs": 2120
+      }
+     ]
+    },
+    {
+     "text": "Wrong",
+     "startMs": 2570,
+     "endMs": 2910,
+     "phonemes": [
+      {
+       "p": "R",
+       "startMs": 2570,
+       "endMs": 2652
+      },
+      {
+       "p": "AO1",
+       "startMs": 2652,
+       "endMs": 2815
+      },
+      {
+       "p": "NG",
+       "startMs": 2815,
+       "endMs": 2910
+      }
+     ]
+    },
+    {
+     "text": "guesses",
+     "startMs": 2910,
+     "endMs": 3380,
+     "phonemes": [
+      {
+       "p": "G",
+       "startMs": 2910,
+       "endMs": 2982
+      },
+      {
+       "p": "EH1",
+       "startMs": 2982,
+       "endMs": 3090
+      },
+      {
+       "p": "S",
+       "startMs": 3090,
+       "endMs": 3216
+      },
+      {
+       "p": "AH0",
+       "startMs": 3216,
+       "endMs": 3284
+      },
+      {
+       "p": "Z",
+       "startMs": 3284,
+       "endMs": 3380
+      }
+     ]
+    },
+    {
+     "text": "are",
+     "startMs": 3380,
+     "endMs": 3480,
+     "phonemes": [
+      {
+       "p": "AA1",
+       "startMs": 3380,
+       "endMs": 3447
+      },
+      {
+       "p": "R",
+       "startMs": 3447,
+       "endMs": 3480
+      }
+     ]
+    },
+    {
+     "text": "how",
+     "startMs": 3480,
+     "endMs": 3650,
+     "phonemes": [
+      {
+       "p": "HH",
+       "startMs": 3480,
+       "endMs": 3526
+      },
+      {
+       "p": "AW1",
+       "startMs": 3526,
+       "endMs": 3650
+      }
+     ]
+    },
+    {
+     "text": "scientists",
+     "startMs": 3650,
+     "endMs": 4400,
+     "phonemes": [
+      {
+       "p": "S",
+       "startMs": 3650,
+       "endMs": 3753
+      },
+      {
+       "p": "AY1",
+       "startMs": 3753,
+       "endMs": 3900
+      },
+      {
+       "p": "AH0",
+       "startMs": 3900,
+       "endMs": 3956
+      },
+      {
+       "p": "N",
+       "startMs": 3956,
+       "endMs": 4015
+      },
+      {
+       "p": "T",
+       "startMs": 4015,
+       "endMs": 4078
+      },
+      {
+       "p": "IH0",
+       "startMs": 4078,
+       "endMs": 4130
+      },
+      {
+       "p": "S",
+       "startMs": 4130,
+       "endMs": 4233
+      },
+      {
+       "p": "T",
+       "startMs": 4233,
+       "endMs": 4297
+      },
+      {
+       "p": "S",
+       "startMs": 4297,
+       "endMs": 4400
+      }
+     ]
+    },
+    {
+     "text": "warm",
+     "startMs": 4400,
+     "endMs": 4680,
+     "phonemes": [
+      {
+       "p": "W",
+       "startMs": 4400,
+       "endMs": 4455
+      },
+      {
+       "p": "AO1",
+       "startMs": 4455,
+       "endMs": 4565
+      },
+      {
+       "p": "R",
+       "startMs": 4565,
+       "endMs": 4620
+      },
+      {
+       "p": "M",
+       "startMs": 4620,
+       "endMs": 4680
+      }
+     ]
+    },
+    {
+     "text": "up.",
+     "startMs": 4680,
+     "endMs": 4970,
+     "phonemes": [
+      {
+       "p": "AH1",
+       "startMs": 4680,
+       "endMs": 4825
+      },
+      {
+       "p": "P",
+       "startMs": 4825,
+       "endMs": 4970
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

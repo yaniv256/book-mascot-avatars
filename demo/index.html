@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bounce web player demo</title>
+<style>
+  body{font-family:system-ui,sans-serif;max-width:46em;margin:2em auto;padding:0 1em;line-height:1.5;color:#222}
+  code{background:#f2f2f2;padding:.1em .3em;border-radius:.2em}
+  pre{overflow-x:auto;max-width:100%}
+</style>
+<script src="../player.js" defer></script>
+</head>
+<body>
+<h1>Bounce web player demo</h1>
+<p>Bounce talks on an ordinary static page: the audio and its phoneme times are
+files beside this page, so there is no server and nothing to pay per reader.
+Press <strong>Play</strong>.</p>
+
+<div class="bounce-player" data-clip="clips/hello.json"></div>
+
+<h2>On your own page</h2>
+<pre><code>&lt;script src="player.js" defer&gt;&lt;/script&gt;
+&lt;div class="bounce-player" data-clip="clips/hello.json"&gt;&lt;/div&gt;</code></pre>
+<p>Make a clip with <code>tools/make-clip.py</code>; see the README.</p>
+</body>
+</html>

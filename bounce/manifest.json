@@ -1,7 +1,7 @@
 {
  "id": "bounce",
- "name": "Bounce 0.18.2",
- "version": "0.18.2",
+ "name": "Bounce 0.20.7",
+ "version": "0.20.7",
  "entry": "frame.html",
  "sandbox": "allow-scripts",
  "needs": [
@@ -17,9 +17,9 @@
  ],
  "description": "Bounce, a mascot by Dan McCreary, traced to vectors by hand. His mouth follows the sounds of the words: nine drawn shapes chosen by the host's phoneme times, 0.1 s ahead of the sound as in his clip; where a sentence has no phoneme times the mouth stays at rest (no loudness fallback). He blinks (a drawn closed-eye key) and bounces as in his clip (frames 54-95: crouch, take-off, feet dangling, flat for landing, arms lagging and settling; half the clip's height) with a landing sound, when he starts to speak and now and then when idle. Gestures: on a word of emphasis he points down twice (clip frame 111); on 'evidence' he raises a finger (clip frame 150); a nod with a little sideways slide on words of assent (clip frame 24); his brows move now and then and lift at the top of a jump; his eyes look around in quick jumps.",
  "credit": "Character and drawing: Dan McCreary, github.com/dmccreary/book-mascots, CC BY-NC-SA 4.0. Vector tracing and mouth keys: this avatar's maker; same licence.",
- "license": "CC-BY-NC-SA-4.0 (artwork: shapes, voice sample, sounds) AND Apache-2.0 (code)",
+ "license": "CC-BY-NC-SA-4.0",
  "sha256": {
-  "frame.html": "1daeaba7c17960a8679d00aaee5aac6bc3a01cae5ffd24e1a0a6f9e254e3a240",
+  "frame.html": "224ba1ffefafa21b6719f5cc5cc31fa4e2a5e4b2f51c34cb8ae545ffab393460",
   "voice.wav": "d18844d012f7d4d3e584616f46d221dbb90ffecb60968250d530dc1c1197c502",
   "assets/dots-a.wav": "c2b24193ae66ca9875ba82f028e6d230ed4fc787dbac9226d9f4cbaea126fdc6",
   "assets/dots-b.wav": "7592c227acf8e626306a3f541c5cb948b1bb24f0b91e7e783f3c6c7f0efbdd70",
@@ -119,5 +119,5 @@
  "voice": {
   "file": "voice.wav"
  },
- "build": "bounce-avatar.dev a6785d3+ rest.svg, keys/keys.json"
+ "build": "bounce-avatar.dev 2550125+ rest.svg, keys/keys.json"
 }

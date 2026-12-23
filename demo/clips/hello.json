@@ -1,0 +1,489 @@
+{
+ "format": "bounce-clip/1",
+ "text": "Hi! I'm Bounce, and I'll be your guide. Hmm, let me think about that. Whoa, this chapter is going to be fun!",
+ "audio": "hello.mp3",
+ "durationMs": 6400,
+ "voice": "kokoro/am_puck",
+ "segments": [
+  {
+   "text": "Hi! I'm Bounce, and I'll be your guide. Hmm, let me think about that. Whoa, this chapter is going to be fun!",
+   "startMs": 225,
+   "pieces": [
+    {
+     "text": "Hi",
+     "startMs": 225,
+     "endMs": 500,
+     "phonemes": [
+      {
+       "p": "HH",
+       "startMs": 225,
+       "endMs": 275
+      },
+      {
+       "p": "AY",
+       "startMs": 400,
+       "endMs": 500
+      }
+     ]
+    },
+    {
+     "text": "I'm",
+     "startMs": 625,
+     "endMs": 725,
+     "phonemes": [
+      {
+       "p": "AY",
+       "startMs": 625,
+       "endMs": 675
+      },
+      {
+       "p": "M",
+       "startMs": 675,
+       "endMs": 725
+      }
+     ]
+    },
+    {
+     "text": "Bounce",
+     "startMs": 800,
+     "endMs": 1150,
+     "phonemes": [
+      {
+       "p": "B",
+       "startMs": 800,
+       "endMs": 850
+      },
+      {
+       "p": "AW",
+       "startMs": 925,
+       "endMs": 1000
+      },
+      {
+       "p": "N",
+       "startMs": 1000,
+       "endMs": 1100
+      },
+      {
+       "p": "S",
+       "startMs": 1100,
+       "endMs": 1150
+      }
+     ]
+    },
+    {
+     "text": "and",
+     "startMs": 1200,
+     "endMs": 1275,
+     "phonemes": [
+      {
+       "p": "AE",
+       "startMs": 1200,
+       "endMs": 1225
+      },
+      {
+       "p": "N",
+       "startMs": 1225,
+       "endMs": 1250
+      },
+      {
+       "p": "D",
+       "startMs": 1250,
+       "endMs": 1275
+      }
+     ]
+    },
+    {
+     "text": "I'll",
+     "startMs": 1350,
+     "endMs": 1425,
+     "phonemes": [
+      {
+       "p": "AY",
+       "startMs": 1350,
+       "endMs": 1400
+      },
+      {
+       "p": "L",
+       "startMs": 1400,
+       "endMs": 1425
+      }
+     ]
+    },
+    {
+     "text": "be",
+     "startMs": 1475,
+     "endMs": 1575,
+     "phonemes": [
+      {
+       "p": "B",
+       "startMs": 1475,
+       "endMs": 1525
+      },
+      {
+       "p": "IY",
+       "startMs": 1525,
+       "endMs": 1575
+      }
+     ]
+    },
+    {
+     "text": "your",
+     "startMs": 1625,
+     "endMs": 1725,
+     "phonemes": [
+      {
+       "p": "Y",
+       "startMs": 1625,
+       "endMs": 1650
+      },
+      {
+       "p": "UH",
+       "startMs": 1650,
+       "endMs": 1675
+      },
+      {
+       "p": "R",
+       "startMs": 1675,
+       "endMs": 1725
+      }
+     ]
+    },
+    {
+     "text": "guide",
+     "startMs": 1775,
+     "endMs": 2175,
+     "phonemes": [
+      {
+       "p": "G",
+       "startMs": 1775,
+       "endMs": 1825
+      },
+      {
+       "p": "AY",
+       "startMs": 1950,
+       "endMs": 2050
+      },
+      {
+       "p": "D",
+       "startMs": 2050,
+       "endMs": 2175
+      }
+     ]
+    },
+    {
+     "text": "Hmm",
+     "startMs": 2275,
+     "endMs": 2450,
+     "phonemes": [
+      {
+       "p": "HH",
+       "startMs": 2275,
+       "endMs": 2325
+      },
+      {
+       "p": "M",
+       "startMs": 2325,
+       "endMs": 2400
+      },
+      {
+       "p": "M",
+       "startMs": 2400,
+       "endMs": 2450
+      }
+     ]
+    },
+    {
+     "text": "let",
+     "startMs": 2525,
+     "endMs": 2625,
+     "phonemes": [
+      {
+       "p": "L",
+       "startMs": 2525,
+       "endMs": 2550
+      },
+      {
+       "p": "EH",
+       "startMs": 2575,
+       "endMs": 2600
+      },
+      {
+       "p": "T",
+       "startMs": 2600,
+       "endMs": 2625
+      }
+     ]
+    },
+    {
+     "text": "me",
+     "startMs": 2650,
+     "endMs": 2725,
+     "phonemes": [
+      {
+       "p": "M",
+       "startMs": 2650,
+       "endMs": 2675
+      },
+      {
+       "p": "IY",
+       "startMs": 2700,
+       "endMs": 2725
+      }
+     ]
+    },
+    {
+     "text": "think",
+     "startMs": 2775,
+     "endMs": 2925,
+     "phonemes": [
+      {
+       "p": "TH",
+       "startMs": 2775,
+       "endMs": 2800
+      },
+      {
+       "p": "IH",
+       "startMs": 2825,
+       "endMs": 2850
+      },
+      {
+       "p": "NG",
+       "startMs": 2850,
+       "endMs": 2900
+      },
+      {
+       "p": "K",
+       "startMs": 2900,
+       "endMs": 2925
+      }
+     ]
+    },
+    {
+     "text": "about",
+     "startMs": 2950,
+     "endMs": 3200,
+     "phonemes": [
+      {
+       "p": "AH",
+       "startMs": 2950,
+       "endMs": 3000
+      },
+      {
+       "p": "B",
+       "startMs": 3000,
+       "endMs": 3050
+      },
+      {
+       "p": "AW",
+       "startMs": 3125,
+       "endMs": 3175
+      },
+      {
+       "p": "T",
+       "startMs": 3175,
+       "endMs": 3200
+      }
+     ]
+    },
+    {
+     "text": "that",
+     "startMs": 3250,
+     "endMs": 3600,
+     "phonemes": [
+      {
+       "p": "DH",
+       "startMs": 3250,
+       "endMs": 3300
+      },
+      {
+       "p": "AE",
+       "startMs": 3400,
+       "endMs": 3475
+      },
+      {
+       "p": "T",
+       "startMs": 3475,
+       "endMs": 3600
+      }
+     ]
+    },
+    {
+     "text": "Whoa",
+     "startMs": 3725,
+     "endMs": 3925,
+     "phonemes": [
+      {
+       "p": "W",
+       "startMs": 3725,
+       "endMs": 3775
+      },
+      {
+       "p": "OW",
+       "startMs": 3875,
+       "endMs": 3925
+      }
+     ]
+    },
+    {
+     "text": "this",
+     "startMs": 4000,
+     "endMs": 4150,
+     "phonemes": [
+      {
+       "p": "DH",
+       "startMs": 4000,
+       "endMs": 4050
+      },
+      {
+       "p": "IH",
+       "startMs": 4050,
+       "endMs": 4100
+      },
+      {
+       "p": "S",
+       "startMs": 4100,
+       "endMs": 4150
+      }
+     ]
+    },
+    {
+     "text": "chapter",
+     "startMs": 4225,
+     "endMs": 4575,
+     "phonemes": [
+      {
+       "p": "CH",
+       "startMs": 4225,
+       "endMs": 4275
+      },
+      {
+       "p": "AE",
+       "startMs": 4350,
+       "endMs": 4400
+      },
+      {
+       "p": "P",
+       "startMs": 4400,
+       "endMs": 4450
+      },
+      {
+       "p": "T",
+       "startMs": 4450,
+       "endMs": 4500
+      },
+      {
+       "p": "AH",
+       "startMs": 4500,
+       "endMs": 4550
+      },
+      {
+       "p": "R",
+       "startMs": 4550,
+       "endMs": 4575
+      }
+     ]
+    },
+    {
+     "text": "is",
+     "startMs": 4625,
+     "endMs": 4700,
+     "phonemes": [
+      {
+       "p": "IH",
+       "startMs": 4625,
+       "endMs": 4675
+      },
+      {
+       "p": "Z",
+       "startMs": 4675,
+       "endMs": 4700
+      }
+     ]
+    },
+    {
+     "text": "going",
+     "startMs": 4750,
+     "endMs": 4900,
+     "phonemes": [
+      {
+       "p": "G",
+       "startMs": 4750,
+       "endMs": 4775
+      },
+      {
+       "p": "OW",
+       "startMs": 4825,
+       "endMs": 4850
+      },
+      {
+       "p": "IH",
+       "startMs": 4850,
+       "endMs": 4875
+      },
+      {
+       "p": "NG",
+       "startMs": 4875,
+       "endMs": 4900
+      }
+     ]
+    },
+    {
+     "text": "to",
+     "startMs": 4925,
+     "endMs": 4975,
+     "phonemes": [
+      {
+       "p": "T",
+       "startMs": 4925,
+       "endMs": 4950
+      },
+      {
+       "p": "AH",
+       "startMs": 4950,
+       "endMs": 4975
+      }
+     ]
+    },
+    {
+     "text": "be",
+     "startMs": 5000,
+     "endMs": 5100,
+     "phonemes": [
+      {
+       "p": "B",
+       "startMs": 5000,
+       "endMs": 5050
+      },
+      {
+       "p": "IY",
+       "startMs": 5050,
+       "endMs": 5100
+      }
+     ]
+    },
+    {
+     "text": "fun",
+     "startMs": 5175,
+     "endMs": 6075,
+     "phonemes": [
+      {
+       "p": "F",
+       "startMs": 5175,
+       "endMs": 5225
+      },
+      {
+       "p": "AH",
+       "startMs": 5325,
+       "endMs": 5425
+      },
+      {
+       "p": "N",
+       "startMs": 5425,
+       "endMs": 6075
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

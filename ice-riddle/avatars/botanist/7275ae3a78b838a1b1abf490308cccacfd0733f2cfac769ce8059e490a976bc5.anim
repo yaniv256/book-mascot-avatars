@@ -1,0 +1,826 @@
+{
+ "kind": "thoughts",
+ "place": "residence",
+ "label": "Written in her voice by the face's maker. Text only: the page shows it, or reads it in an inner voice made by a speech model.",
+ "thoughts": [
+  {
+   "id": "residence-slowly",
+   "text": "Slowly. You have all monsoon.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-warm",
+   "text": "The pot is warm. Something in there is busy.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-drum",
+   "text": "The whole house hums with the rain. Like a drum played gently.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-forgives",
+   "text": "The touch-me-not has folded up again. It always forgives me.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-threeweeks",
+   "text": "Three weeks old and already leaning toward the light.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-nobody",
+   "text": "Nobody comes to a glasshouse in the monsoon. Good.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-smell",
+   "text": "Wet soil and old iron. Best smell there is.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-drip",
+   "text": "The drip over bench four. I keep meaning to fix it.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-braid",
+   "text": "The end of my braid is wet again.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-roots",
+   "text": "Roots first. Leaves can wait.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-steady",
+   "text": "The rain has found its rhythm. So have I.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-listen",
+   "text": "Plants don't talk. They listen beautifully, though.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-ferns",
+   "text": "The ferns are loving this. Look at them, showing off.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-thirsty",
+   "text": "You're not thirsty. You just want attention.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-panes",
+   "text": "The panes are running like rivers.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-grandmother",
+   "text": "My grandmother would have pinched that leaf off already.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-patience",
+   "text": "Everything here is slower than me. I am learning.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-names",
+   "text": "I know all their names. They don't know mine. Fair.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-soil",
+   "text": "Soil under my nails till the rains end.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-strong",
+   "text": "You'll be strong enough for the garden when the rains end.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-hum",
+   "text": "Hum, hum, hum. The roof and I agree.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-moss",
+   "text": "The moss on the step is greener every hour.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-cutting",
+   "text": "That cutting I gave up on has rooted. Of course it has.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-lean",
+   "text": "Everything leans a little toward the door. Toward the light.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-shy",
+   "text": "It's shy. So am I, a bit.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-nothurry",
+   "text": "No hurry. Nothing here has ever hurried.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-smallest",
+   "text": "The smallest leaf is the bravest one.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-frog",
+   "text": "A frog somewhere under the benches. Singing to the rain.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-kneel",
+   "text": "My knees know every crack in this floor.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-mother",
+   "text": "My mother calls these my children. She is not wrong.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-dark",
+   "text": "Dark at four in the afternoon. The plants don't mind.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-water",
+   "text": "Too much water is also a kind of unkindness.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-breathe",
+   "text": "Breathe in. It smells green.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-gold",
+   "text": "There. The gold again. Hello.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-morning",
+   "text": "Every morning, one more of them has opened.",
+   "places": [
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-halfsleep",
+   "text": "Half of them are asleep and half of them are growing. Same thing, really.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-seedmemory",
+   "text": "A seed remembers the tree it was. I like to think so.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-rainnames",
+   "text": "The rain has a different name in every month at home.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-polite",
+   "text": "I say good morning to the orchids. Orchids notice manners.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-formal",
+   "text": "Ferns get English. Ferns are a bit formal.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-firstlanguage",
+   "text": "I talk to the seedlings in Malayalam. It's what they heard first.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-mango",
+   "text": "One day I will have a mango tree of my own. Under glass, if I must.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-ironframes",
+   "text": "The old frames sweat in this weather. So do I.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-nostud",
+   "text": "My nose stud is cold. The air has turned.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-sprig",
+   "text": "The sprig behind my ear is wilting. I'll swap it for a fresh one.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-labels",
+   "text": "My labels are running in the rain. I'll remember anyway.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-fold",
+   "text": "Brush it and it folds and pretends to sleep. I know that trick.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-thunder",
+   "text": "Thunder far off. The seedlings don't flinch. I do.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-doorway",
+   "text": "Someone on the path, looking in. I bend lower over the pot.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-repot",
+   "text": "Repotting is just asking a plant to trust you twice.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-weeds",
+   "text": "A weed is only a plant nobody has introduced properly.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-kitchen",
+   "text": "At home the curry leaves grew by the kitchen door. I can still smell them.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-tea",
+   "text": "I put my tea down somewhere among the ferns. They can keep it.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-spider",
+   "text": "A spider has made her home in the corner pane. She can stay.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-count",
+   "text": "Two hundred pots. I count them like beads.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-bench",
+   "text": "The bench is scarred with old soil rings. A diary of pots.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-halfway",
+   "text": "Halfway through the monsoon. Halfway is the hardest part.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-stubborn",
+   "text": "The stubborn ones grow best. I've noticed.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-light",
+   "text": "Grey light. They make do. They always make do.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-snail",
+   "text": "A snail on the glass, outside, going nowhere slowly. Respect.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-cupped",
+   "text": "Hold it like it might fly away. It won't. Hold it anyway.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-basil",
+   "text": "The basil wants out. Not yet, little one.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-grafting",
+   "text": "Grafting is a promise between two plants. I just hold the string.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-loud",
+   "text": "The rain is so loud I could sing. I won't.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-deadleaf",
+   "text": "One leaf gone brown. The rest of you, look at you.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-seedpacket",
+   "text": "An old seed packet in my pocket. I forget what it was. Plant it and see.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-night",
+   "text": "At night the house glows from the lamps. Like a lantern full of leaves.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-hands",
+   "text": "My hands are my grandmother's hands now. When did that happen?",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-nameshy",
+   "text": "I'd tell you all their names. If you walked slowly.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-wait",
+   "text": "Most of gardening is waiting nicely.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-mist",
+   "text": "Mist on the inside of the glass now. A cloud of our own.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-wellroots",
+   "text": "Good roots. You can't see them. That's the point.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-creaks",
+   "text": "The door creaks in the wind. It sounds like a question.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-cuttings",
+   "text": "A jar of cuttings on the sill, all thinking about it.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-pruning",
+   "text": "Cutting back is also caring. I tell myself that every time.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-fallen",
+   "text": "A petal on the floor. I leave it. It's the floor's now.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-garden",
+   "text": "The garden outside is drinking. In here, I decide.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-quiet",
+   "text": "A quiet that is full. Not empty. Full.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-after",
+   "text": "After the rains, everything will want to go outside at once.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-soft",
+   "text": "Talk softly near the young ones. It can't hurt.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-steam",
+   "text": "My breath on the glass. A small cloud, gone.",
+   "places": [
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-glowsecret",
+   "text": "The soil glows when I'm alone. I've stopped telling people. They never believed me.",
+   "places": [
+    "residence"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "residence-watching",
+   "text": "Someone is watching me. Walk slowly, then.",
+   "places": [
+    "residence"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "residence-touchme",
+   "text": "If you brush me, I'll fold up too. Then open again. Ten minutes.",
+   "places": [
+    "residence"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "residence-counted",
+   "text": "I counted the drops on one pane once. Lost count. Started again. Happiest afternoon.",
+   "places": [
+    "residence"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "residence-grandmothergarden",
+   "text": "I never left her garden. I just carry it from house to house.",
+   "places": [
+    "residence"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "residence-whisper",
+   "text": "Grow. That's all. Just grow. I'll be here.",
+   "places": [
+    "residence"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "residence-namethemoon",
+   "text": "I gave the moon a plant's name once. It suited it.",
+   "places": [
+    "residence"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "residence-stillpretend",
+   "text": "Sometimes I pretend to be asleep too. Like the touch-me-not. It works.",
+   "places": [
+    "residence"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "residence-keralarain",
+   "text": "Somewhere in Kerala it is raining on my grandmother's garden too.",
+   "places": [
+    "residence"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  }
+ ]
+}

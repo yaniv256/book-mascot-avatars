@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The Ice Riddle · a sketch for Science is WEIRD</title>
+<style>
+:root{--ink:#1d2433;--soft:#5b6478;--acc:#6b3fd4;--bg:#fbf8f2;--card:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-text-size-adjust:100%}
+main{max-width:560px;margin:0 auto;padding:0 14px 24px}
+h1{font-size:1.35em;margin:.6em 0 .1em}
+.sub{color:var(--soft);margin:0 0 .4em;font-size:.9em}
+/* character slot: sticky so the tutor stays in view while the lesson scrolls */
+#character{position:sticky;top:0;z-index:5;background:var(--bg);padding:6px 0 4px;border-bottom:1px solid #e8e2d6;display:grid;grid-template-columns:118px 1fr;gap:0 10px;align-items:start}
+#face{width:118px;aspect-ratio:2264/1614;max-height:150px}
+#character .bar{display:flex;gap:6px;align-items:center;font-size:.78em;flex-wrap:wrap}
+#character .bar button{font:inherit;padding:.3em .8em;border-radius:1em;border:1px solid currentColor;background:transparent;color:inherit;min-height:32px}
+#who{font-weight:600}
+#cap{font-size:.84em;line-height:1.35;max-height:5.5em;overflow:auto;margin:.2em 0 0}
+#cap span.on{background:#117bf2;color:#fff;border-radius:.2em}
+#soon{font-size:.78em;color:#a05a00;margin:.2em 0 0}
+#picker{margin:8px 0 0;font-size:.85em}
+#picker summary{cursor:pointer;color:var(--acc);font-weight:600;min-height:32px}
+#chips{display:flex;flex-wrap:wrap;gap:6px;margin:.4em 0}
+#chips button{font:inherit;font-size:.9em;padding:.35em .75em;border-radius:1em;border:1px solid #cfc7b8;background:#fff;min-height:36px}
+#chips button[aria-pressed=true]{background:var(--acc);color:#fff;border-color:var(--acc)}
+#chips button:disabled{opacity:.5}
+#chips small{opacity:.75}
+#credit{font-size:.8em;color:var(--soft);margin:.2em 0}
+.step,#sim{scroll-margin-top:110px}
+.step{background:var(--card);border-radius:14px;padding:12px 14px;margin:12px 0;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.step[hidden]{display:none}
+.step h2{font-size:1em;margin:0 0 .4em;color:var(--acc);text-transform:uppercase;letter-spacing:.04em}
+button.go{font:inherit;font-weight:600;border:0;border-radius:999px;background:var(--acc);color:#fff;padding:.65em 1.2em;min-height:44px;cursor:pointer}
+button.go:disabled{opacity:.45}
+button.go.ghost{background:transparent;color:var(--acc);border:2px solid var(--acc)}
+textarea{width:100%;font:inherit;border:1px solid #cfc7b8;border-radius:10px;padding:.5em;min-height:4.2em;resize:vertical}
+.mine{background:#fff6d8;border-left:4px solid #e6b800;padding:.4em .7em;border-radius:6px;margin:.4em 0}
+blockquote{margin:.3em 0;padding:.5em .8em;border-left:4px solid var(--acc);background:#f4f0ff;border-radius:6px;font-style:italic}
+blockquote cite{display:block;font-style:normal;font-size:.85em;color:var(--soft);margin-top:.3em}
+#sim{display:block;width:100%;height:660px;border:0;border-radius:10px}
+@media (min-width:700px){#sim{height:720px}}
+.row{display:flex;align-items:center;gap:8px;margin:.6em 0 .2em;font-size:.9em}
+.row input[type=range]{flex:1;height:32px}
+.note{font-size:.8em;color:var(--soft)}
+.flake{display:block;margin:.4em auto;width:150px;height:150px}
+#tb-status{font-size:.84em;margin:.2em 0 0;color:var(--soft)}
+#tb-status.err{color:#a05a00}
+#tb-status.thinking::after{content:"";display:inline-block;width:.6em;animation:dots 1.2s steps(4) infinite;overflow:hidden;vertical-align:bottom}
+@keyframes dots{0%{width:0}100%{width:1.2em}}
+#talkback{margin:12px 0}
+#talkback[hidden]{display:none}
+#tb-row{display:flex;gap:6px}
+#tb-row input{flex:1;min-width:0;font:inherit;border:1px solid #cfc7b8;border-radius:999px;padding:.55em .9em;min-height:44px}
+#tb-row button{font:inherit;min-height:44px;min-width:44px;border-radius:999px;border:1px solid var(--acc);background:#fff;color:var(--acc)}
+#tb-row button#tb-send{background:var(--acc);color:#fff;font-weight:600;padding:0 1em}
+#tb-row button[aria-pressed=true]{background:#ffe3e3}
+#tb-row button:disabled,#tb-row input:disabled{opacity:.5}
+#tb-you{font-size:.85em;color:var(--soft);margin:.5em 0 0}
+#tb-answer{background:#f4f0ff;border-radius:10px;padding:.5em .8em;margin:.3em 0 0}
+footer{font-size:.78em;color:var(--soft);border-top:1px solid #e8e2d6;margin-top:18px;padding-top:10px}
+footer a{color:inherit}
+</style>
+</head>
+<body>
+<main>
+  <h1>The Ice Riddle</h1>
+  <p class="sub">A riddle lesson in the Science is WEIRD style, with a helper who gives hints, never the answer.</p>
+
+  <!-- Character slot: any Babel3 library face (FaceHost), fed the scripted clips' word/phoneme times -->
+  <div id="character" aria-live="polite">
+    <div id="face"></div>
+    <div><div class="bar"><span id="who">Bounce</span><button type="button" id="replay" disabled>Replay</button><button type="button" id="mute" aria-pressed="false">Mute</button></div>
+      <p id="cap"></p><p id="soon" hidden>Voice coming soon: read along for now.</p><p id="tb-status" hidden role="status"></p></div>
+  </div>
+  <details id="picker"><summary>Choose your helper</summary>
+    <div id="chips"></div>
+    <p id="credit"></p>
+  </details>
+
+  <section class="step" id="s-start">
+    <h2>Riddle</h2>
+    <p>Turn your sound on, then let your helper ask.</p>
+    <button class="go" id="b-start">Start the riddle</button>
+  </section>
+
+  <section class="step" id="s-guess" hidden>
+    <h2>Your guess</h2>
+    <p style="margin-top:0">Why does frozen water cheat?</p>
+    <button class="go ghost" id="b-guessprompt">Make a guess</button>
+    <div id="guessbox" hidden>
+      <label for="guess" class="note">Your guess stays on this page; nobody reads it but you.</label>
+      <textarea id="guess" placeholder="I think ice floats because…"></textarea>
+      <button class="go" id="b-guess">That's my guess</button>
+    </div>
+    <p class="mine" id="mine" hidden></p>
+  </section>
+
+  <section class="step" id="s-h1" hidden>
+    <h2>Hint one</h2>
+    <button class="go" id="b-h1">Hint one</button>
+    <div id="h1" hidden>
+      <blockquote>“All things are made of atoms — little particles that move around in perpetual motion, attracting each other when they are a little distance apart, but repelling upon being squeezed into one another.”
+        <cite>Richard Feynman, <i>The Feynman Lectures on Physics</i>, vol. I, ch. 1</cite></blockquote>
+    </div>
+  </section>
+
+  <section class="step" id="s-h2" hidden>
+    <h2>Hint two</h2>
+    <button class="go" id="b-h2">Hint two</button>
+    <div id="h2" hidden>
+      <iframe id="sim" title="Water molecules: a cartoon, not to scale" src="./sim/"></iframe>
+      <p class="note" id="tread">Use the slider in the simulation · a cartoon of molecules, not to scale</p>
+    </div>
+  </section>
+
+  <section class="step" id="s-h3" hidden>
+    <h2>Hint three</h2>
+    <button class="go" id="b-h3">Hint three</button>
+  </section>
+
+  <section class="step" id="s-reveal" hidden>
+    <h2>Think you've got it?</h2>
+    <p class="note">Look back at your guess first. Then:</p>
+    <button class="go" id="b-reveal">Show me</button>
+    <div id="reveal" hidden>
+      <p><b>Ice is a crowd holding hands at arm's length.</b> Below 0 °C each water molecule grabs four neighbours (two hands, two hooks) and they lock into six-sided rings with open space inside. Same stuff, more room: ice is about 0.92 g/cm³, liquid water about 1.00, so ice floats.</p>
+    </div>
+  </section>
+
+  <section class="step" id="s-upside" hidden>
+    <h2>The upside-down part</h2>
+    <button class="go" id="b-upside">And here's the weird part…</button>
+    <div id="upside" hidden>
+      <svg class="flake" id="flake" viewBox="-50 -50 100 100" aria-label="A six-armed snowflake"></svg>
+      <p class="note" style="text-align:center">Six arms, because the rings have six sides.</p>
+    </div>
+  </section>
+
+  <section class="step" id="s-coda" hidden>
+    <h2>One last thing</h2>
+    <button class="go" id="b-coda">Why it matters</button>
+    <p id="coda" hidden>Lakes freeze from the top down. The ice lid keeps the water below it liquid, and the fish live through winter.</p>
+    <p id="again" hidden><button class="go ghost" onclick="location.reload()">Start over</button></p>
+  </section>
+
+  <section id="talkback" hidden aria-label="Ask your helper">
+    <form id="tb-row"><label for="tb-q" class="note" hidden>Ask a question</label>
+      <input id="tb-q" type="text" placeholder="Ask a question" autocomplete="off" enterkeyhint="send" maxlength="300">
+      <button type="submit" id="tb-send">Ask</button></form>
+    <p id="tb-you" hidden></p>
+    <p id="tb-answer" hidden></p>
+  </section>
+
+  <footer>A sketch for Science is WEIRD by Zara (an AI) and Yaniv, with Bounce by Dan McCreary (art <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>). <span id="foot-ai">The lesson lines are scripted and pre-recorded, each character in its own voice; nothing here is an AI tutor yet.</span></footer>
+</main>
+
+<script src="face-host.js"></script>
+<script src="talkback.js"></script>
+<script>
+"use strict";
+/* ---- Character: Babel3 library faces (avatars/library.json, release 168), each with its OWN voice.
+   A voice's scripted clips live in clips/voices.json -> {voiceId: {dir, made}}; a voice without clips shows
+   "voice coming soon" and the lesson goes on with captions only (never another avatar's voice). ---- */
+var IDS = ["r1-riddle","r2-guess","h1-feynman","h2-dance","h3-hands","reveal","upside-down","coda"];
+var Character = (function () {
+  var lib = null, voices = {}, cur = null, host = null, clipCache = {}, lastId = null, muted = false;
+  var face = document.getElementById("face"), cap = document.getElementById("cap"), soon = document.getElementById("soon");
+  var LINES = null;
+  function credit(e) {
+    return e.id === "bounce" ? "Bounce by Dan McCreary · art CC BY-NC-SA 4.0"
+      : e.name + ": " + e.credit + " License: Apache-2.0.";
+  }
+  function clip(id) {
+    var v = cur && voices[cur.voice]; if (!v) return Promise.resolve(null);
+    var key = cur.voice + "/" + id;
+    return clipCache[key] || (clipCache[key] = fetch(v.dir + id + ".json").then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (c) { c.audio = new URL(c.audio, new URL(v.dir, location.href)).href; return c; }));
+  }
+  function caption(text, words) {
+    cap.textContent = ""; var pos = 0, els = [];
+    (words || []).forEach(function (w) {
+      var at = text.indexOf(w.text, pos); if (at < 0) { els.push(null); return; }
+      cap.appendChild(document.createTextNode(text.slice(pos, at)));
+      var s = document.createElement("span"); s.textContent = w.text; cap.appendChild(s); els.push(s); pos = at + w.text.length;
+    });
+    cap.appendChild(document.createTextNode(text.slice(pos)));
+    return els;
+  }
+  function pick(e) {
+    if (host) host.destroy();
+    cur = e;
+    document.getElementById("who").textContent = e.name;
+    document.getElementById("credit").textContent = credit(e);
+    soon.hidden = !!voices[e.voice];
+    face.style.aspectRatio = "";
+    host = FaceHost.mount(face, e, { base: "avatars/" });
+    host.setMuted(muted);
+    document.querySelectorAll("#chips button[data-id]").forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.id === e.id)); });
+    if (voices[e.voice]) IDS.forEach(clip);
+    if (lastId) say(lastId, true);
+    if (window.Talkback) Talkback.onPick(e);
+  }
+  function say(id, silentOnly) {
+    lastId = id;
+    document.getElementById("replay").disabled = false;
+    var text = LINES ? LINES[id] : "";
+    if (!voices[cur.voice]) { caption(text, []); return Promise.resolve(); }
+    if (silentOnly) { caption(text, []); return Promise.resolve(); }
+    return clip(id).then(function (c) {
+      var words = []; (c.segments || []).forEach(function (g) { (g.pieces || []).forEach(function (w) { words.push(w); }); });
+      var els = caption(c.text, words), on = null;
+      host.onWord = function (i) { if (on) on.classList.remove("on"); on = els[i] || null; if (on) on.classList.add("on"); };
+      return host.say(c);
+    }).catch(function (e) { console.warn("clip", id, e); caption(text, []); });
+  }
+  document.getElementById("replay").addEventListener("click", function () { if (lastId) say(lastId); });
+  document.getElementById("mute").addEventListener("click", function () {
+    muted = !muted; this.textContent = muted ? "Unmute" : "Mute"; this.setAttribute("aria-pressed", String(muted)); if (host) host.setMuted(muted); });
+  var ready = Promise.all([
+    fetch("avatars/library.json").then(function (r) { return r.json(); }),
+    fetch("clips/voices.json").then(function (r) { return r.json(); }),
+    fetch("clips/lines.json").then(function (r) { return r.json(); })
+  ]).then(function (all) {
+    lib = all[0]; voices = all[1]; LINES = all[2];
+    var chips = document.getElementById("chips");
+    var list = lib.avatars.slice().sort(function (a, b) { return (b.id === "bounce") - (a.id === "bounce"); });
+    list.forEach(function (e) {
+      var b = document.createElement("button"); b.type = "button"; b.dataset.id = e.id;
+      b.innerHTML = e.name + (voices[e.voice] ? "" : " <small>(voice soon)</small>");
+      b.addEventListener("click", function () { pick(e); });
+      chips.appendChild(b);
+    });
+    var crow = document.createElement("button"); crow.type = "button"; crow.disabled = true; crow.id = "slot-crow";
+    crow.innerHTML = "Science is WEIRD crow <small>(coming)</small>"; chips.appendChild(crow);
+    pick(list[0]);
+  });
+  return { ready: ready, entry: function () { return cur; }, host: function () { return host; }, caption: caption,
+    say: function (id) { return ready.then(function () { return say(id); }); }, pick: function (id) {
+    return ready.then(function () { pick(lib.avatars.filter(function (e) { return e.id === id; })[0]); }); } };
+})();
+
+/* ---- Sim slot (Tomas's sim at ./sim/): it posts ice-ready / ice-state; we send setTemperature (deg C) and showBonds ---- */
+var sim = document.getElementById("sim"), simReady = false, want = { t: 30, bonds: false };
+function simSend(m) { if (sim.contentWindow) sim.contentWindow.postMessage(m, location.origin); }
+function simApply() { if (!simReady) return; simSend({ type: "setTemperature", value: want.t }); simSend({ type: "showBonds", value: want.bonds }); }
+function setTemp(t) { want.t = t; if (simReady) simSend({ type: "setTemperature", value: t }); }
+function setBonds(v) { want.bonds = v; if (simReady) simSend({ type: "showBonds", value: v }); }
+window.addEventListener("message", function (e) {
+  if (e.source !== sim.contentWindow || !e.data) return;
+  if (e.data.type === "ice-ready") { simReady = true; simApply(); }
+  else if (e.data.type === "ice-state") {
+    var d = e.data; want.t = d.temperature; want.bonds = d.bonds; window.iceState = d;
+    if (window.Talkback) Talkback.onState(d);
+    document.getElementById("tread").textContent = d.temperature + " °C · " + d.phase + " · density " + Number(d.density).toFixed(2) + " g/cm³ · a cartoon of molecules, not to scale";
+  }
+});
+
+/* ---- Talk-back: hidden unless the tutor endpoint answers the probe (talkback.js) ---- */
+Character.ready.then(function () {
+  Talkback.init({ voice: function () { return Character.entry().voice; }, host: Character.host, caption: Character.caption,
+    simState: function () { return window.iceState || null; },
+    simCue: function (a, v) { if (!simReady) return false; if (a === "setTemperature") setTemp(v); else setBonds(v); return true; },
+    showSim: function () { show("s-h2"); show("h2"); } });
+});
+
+/* ---- Lesson flow ---- */
+function $(id) { return document.getElementById(id); }
+function show(id) { var e = $(id); e.hidden = false; return e; }
+function next(id) { var e = show(id); setTimeout(function () { e.scrollIntoView({ behavior: "smooth", block: "nearest" }); }, 60); }
+function step(btn, clipId, after) {
+  $(btn).addEventListener("click", function () { this.disabled = true; Character.say(clipId); after(); });
+}
+step("b-start", "r1-riddle", function () { next("s-guess"); });
+step("b-guessprompt", "r2-guess", function () { $("b-guessprompt").hidden = true; show("guessbox"); $("guess").focus(); });
+$("b-guess").addEventListener("click", function () {
+  var t = $("guess").value.trim() || "(no guess yet; that's allowed)";
+  var m = show("mine"); m.textContent = "Your guess: " + t;
+  $("guessbox").hidden = true; next("s-h1");
+});
+step("b-h1", "h1-feynman", function () { show("h1"); next("s-h2"); });
+step("b-h2", "h2-dance", function () { show("h2"); setTemp(30); next("s-h3"); });
+step("b-h3", "h3-hands", function () { setBonds(true); next("s-reveal"); });
+step("b-reveal", "reveal", function () { setTemp(-10); show("reveal"); next("s-upside"); });
+step("b-upside", "upside-down", function () { show("upside"); next("s-coda"); });
+step("b-coda", "coda", function () { show("coda"); show("again"); });
+
+/* snowflake: one arm drawn six times */
+(function () {
+  var arm = '<g stroke="#5aa7e6" stroke-width="3" stroke-linecap="round" fill="none"><path d="M0 0V-44"/><path d="M0-16l-10-9M0-16l10-9M0-30l-8-7M0-30l8-7"/></g>', s = "";
+  for (var k = 0; k < 6; k++) s += '<g transform="rotate(' + k * 60 + ')">' + arm + "</g>";
+  $("flake").innerHTML = s + '<polygon points="0,-8 7,-4 7,4 0,8 -7,4 -7,-4" fill="#cfe8ff" stroke="#5aa7e6" stroke-width="1.5"/>';
+})();
+</script>
+</body>
+</html>

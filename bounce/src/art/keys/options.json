@@ -1,0 +1,58 @@
+{
+ "options": {
+  "m": [
+   167,
+   31,
+   164
+  ],
+  "ee": [
+   60,
+   147,
+   224
+  ],
+  "C": [
+   144,
+   41,
+   186,
+   109
+  ],
+  "aa": [
+   36,
+   182
+  ],
+  "E": [
+   75,
+   154
+  ],
+  "oo": [
+   161
+  ],
+  "fv": [
+   140,
+   193
+  ],
+  "H": [
+   109,
+   186
+  ]
+ },
+ "notes": {
+  "167": "your first pick",
+  "60": "your first pick",
+  "144": "your first pick",
+  "36": "your first pick",
+  "75": "your first pick",
+  "161": "your first pick (the only frame named for oo)",
+  "140": "your first pick",
+  "31": "named tonight: \"Frame 31 for M\"",
+  "164": "named tonight, later: \"we can do 164 for the M\"",
+  "147": "named tonight: \"147 for EE\"",
+  "224": "named tonight, last: \"224 for the EE\"",
+  "41": "named tonight: \"Frame 41 for C\"",
+  "186": "named tonight, later: \"we can do 186 for the C\"",
+  "109": "named tonight for \"E, or EE\"; shown here because by shape it is nearest C",
+  "182": "named tonight: \"182 for the A\"",
+  "154": "named tonight: \"154 maybe is for the E\"",
+  "193": "named tonight: \"maybe 193 for the FV\""
+ }
+}

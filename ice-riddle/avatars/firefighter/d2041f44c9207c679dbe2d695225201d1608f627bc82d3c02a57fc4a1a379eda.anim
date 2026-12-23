@@ -1,0 +1,916 @@
+{
+ "kind": "thoughts",
+ "place": "lookout",
+ "label": "Written in his voice by the face's maker. Text only: the page shows it, or reads it in an inner voice made by a speech model.",
+ "thoughts": [
+  {
+   "id": "residence-valley",
+   "text": "Whole valley, laid out like a map nobody folded.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "glance"
+  },
+  {
+   "id": "residence-smoke",
+   "text": "Smoke's lying down. Good.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "glance"
+  },
+  {
+   "id": "residence-wind",
+   "text": "Wind's the only one talking up here.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "residence-radio",
+   "text": "Radio's just hissing. Nobody needs me.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "settle"
+  },
+  {
+   "id": "residence-knees",
+   "text": "Knees had opinions about those stairs.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-fly",
+   "text": "Fly on the frame. Busy little man.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "residence-glass",
+   "text": "Glass is warm. Smells like old paint.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "residence-hour",
+   "text": "I could sit like this an hour. I think I will.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "settle"
+  },
+  {
+   "id": "residence-east",
+   "text": "Keep the east in the corner of my eye.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "residence-egg-heart",
+   "text": "Somebody carved a heart in this sill. Long before me.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "lookout-ridgeline",
+   "text": "Ridge line's clean today. Every tree where it should be.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "glance"
+  },
+  {
+   "id": "lookout-hawk",
+   "text": "Hawk riding the thermal. Hasn't flapped once. Show-off.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "glance"
+  },
+  {
+   "id": "lookout-oldchair",
+   "text": "Old chair up here. Fits me now.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "settle"
+  },
+  {
+   "id": "lookout-stairs",
+   "text": "Seventy-two stairs. Counted them coming up.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "lookout-south",
+   "text": "Wind came round from the south.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "lookout-dust",
+   "text": "Dust on the forest road. Ranger's truck, probably.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "glance"
+  },
+  {
+   "id": "lookout-sill",
+   "text": "Tap the sill. Old habit. Means all clear.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "tap"
+  },
+  {
+   "id": "lookout-building",
+   "text": "Clouds building over the peaks. Just building. Not raining.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "glance"
+  },
+  {
+   "id": "lookout-valleybreath",
+   "text": "Long breath. The valley takes one too.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "settle"
+  },
+  {
+   "id": "lookout-heat",
+   "text": "Heat coming off the rocks. You can see it wobble.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "lookout-coin",
+   "text": "Little lake down there, flat as a coin.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "glance"
+  },
+  {
+   "id": "lookout-friends",
+   "text": "Binoculars round my neck. Heavy little friends.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "lookout-leaning",
+   "text": "Wind leaning on the walls. Walls leaning back.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "settle"
+  },
+  {
+   "id": "lookout-counties",
+   "text": "Can see three counties from here. All of them quiet.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "glance"
+  },
+  {
+   "id": "lookout-height",
+   "text": "Coffee from the thermos. Tastes like height.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "lookout-snag",
+   "text": "Dry lightning hit that snag last week. Still standing.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "lookout-doe",
+   "text": "Doe and two fawns at the meadow edge. Not in a hurry.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "lookout-campfire",
+   "text": "Somebody's campfire smoke. Thin. Responsible.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "lookout-radio",
+   "text": "Tap the radio. Static says hello.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "tap"
+  },
+  {
+   "id": "lookout-mug",
+   "text": "Coffee mug's empty. Tapped it anyway.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "tap"
+  },
+  {
+   "id": "lookout-halfshut",
+   "text": "Eyes half shut. Still watching. That's the trick.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "settle"
+  },
+  {
+   "id": "lookout-finder",
+   "text": "Fire finder in the middle of the room. Brass, polished by a lot of elbows.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lookout-stool",
+   "text": "Stool in the corner with glass feet. For lightning. Hope I never need it.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lookout-lunch",
+   "text": "Ate lunch at ten. Long afternoon now.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lookout-bluer",
+   "text": "Mountains go blue, then bluer, then sky.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "lookout-spotter",
+   "text": "Little plane way out. Spotter, maybe. Waved anyway.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "lookout-gust",
+   "text": "Door rattles when the gust comes. Up here everything's got a voice.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lookout-kneesquiet",
+   "text": "Knees stopped complaining. They'll start again on the way down.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "settle"
+  },
+  {
+   "id": "lookout-fly",
+   "text": "Tap on the glass. The fly ignores me. Still busy.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "tap"
+  },
+  {
+   "id": "lookout-green",
+   "text": "Somebody painted these walls green a long time ago. Still holding.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lookout-cattle",
+   "text": "Cloud shadow crossing the valley. Slow as cattle.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "lookout-thread",
+   "text": "River's down to a thread. Needs the rain.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "lookout-allowed",
+   "text": "All of it's fine. I'm allowed to see that.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "settle"
+  },
+  {
+   "id": "lookout-jug",
+   "text": "Water jug half full. Good till evening.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lookout-toohigh",
+   "text": "Too high for town sounds. Just wind and the odd bird.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lookout-stripes",
+   "text": "Burned snags from the old fire. Grey stripes. Healing slow.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "lookout-relief",
+   "text": "Tap, tap. Counting the hours to my relief.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "tap"
+  },
+  {
+   "id": "lookout-thunderhead",
+   "text": "Thunderhead to the west. Watching it the way it watches me.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "lookout-tan",
+   "text": "Sun on my left arm all day. That arm's browner. Lookout tan.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lookout-longblink",
+   "text": "Not a nap. A long blink. There's a difference.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "settle"
+  },
+  {
+   "id": "lookout-elk",
+   "text": "Elk down by the spring. Big bull. Doesn't care about me.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "lookout-western",
+   "text": "Paperback on the bunk. A western. Know how it ends.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lookout-ants",
+   "text": "Hikers on the trail. Small as ants. Bright jackets.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "lookout-nobodybelieves",
+   "text": "Stars up here at night. Nobody believes how many.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lookout-pencil",
+   "text": "Pencil behind my ear. Haven't used it all day. Good day.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "tap"
+  },
+  {
+   "id": "lookout-hand",
+   "text": "Wind going through the grass down there like a hand.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "lookout-notyet",
+   "text": "Smell of rain somewhere. Not here. Not yet.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lookout-swallows",
+   "text": "Sitting still enough the swallows come back to the rail.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "settle"
+  },
+  {
+   "id": "lookout-longweek",
+   "text": "Old burn on that ridge. Remember that one. Long week.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "lookout-uncle",
+   "text": "My uncle sat a tower like this. Said you learn to see slow.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lookout-glint",
+   "text": "Sun off a windshield, miles out. Not smoke. Just a car.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "lookout-ringmark",
+   "text": "Ring on the sill where the mug sits. Years of mugs.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "tap"
+  },
+  {
+   "id": "lookout-crackers",
+   "text": "Crackers and coffee. Lookout supper.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lookout-gold",
+   "text": "Valley's green in the low places. Gold up high.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "lookout-heavylight",
+   "text": "Body heavy. Eyes light. Good way to keep watch.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "settle"
+  },
+  {
+   "id": "lookout-song",
+   "text": "Wind's got a song today. Low. Same three notes.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lookout-raven",
+   "text": "Raven on the railing. Looking at me like I owe him.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "lookout-neversame",
+   "text": "One valley, all day. Never the same twice.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lookout-knee",
+   "text": "Fingers drumming my knee. No tune. Just time.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "tap"
+  },
+  {
+   "id": "lookout-devil",
+   "text": "Dust devil out on the flats. Spins up. Gone.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "lookout-cooler",
+   "text": "Cooler's humming. Only other machine up here.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lookout-wide",
+   "text": "Let the eyes go wide. The whole horizon at once.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "settle"
+  },
+  {
+   "id": "lookout-spider",
+   "text": "Spider in the corner of the window. Better view than me.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lookout-mesa",
+   "text": "Mesa catching the last light. Red like a stove.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "lookout-checkin",
+   "text": "Radio crackles. Somebody checking in. Not me. Back to quiet.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lookout-plate",
+   "text": "Moon coming up already. Pale as a plate.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "lookout-letgo",
+   "text": "Shoulders let go. The wind holds them.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "settle"
+  },
+  {
+   "id": "lookout-rail",
+   "text": "Boots by the door. Feet up on the rail.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lookout-swifts",
+   "text": "Swifts under the catwalk, coming and going like a crew.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "lookout-entry",
+   "text": "Log entry: wind, sun, nothing. Best kind of entry.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "tap"
+  },
+  {
+   "id": "lookout-friday",
+   "text": "Relief comes Friday. Not counting. Little bit counting.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "lookout-soft",
+   "text": "Late light makes the pines look soft. They're not.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "lookout-egg-light",
+   "text": "Saw a light on the far ridge once, at midnight, moving slow. Logged it. Never found out.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 1,
+   "moment": "glance",
+   "rare": true
+  },
+  {
+   "id": "lookout-egg-cradle",
+   "text": "They say the tower sways in a big wind. Tonight it's rocking me like a cradle.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "lookout-egg-mirror",
+   "text": "Flashed the mirror at the old tower across the valley once, for fun. Somebody flashed back. Nobody's posted there.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 1,
+   "moment": "tap",
+   "rare": true
+  },
+  {
+   "id": "lookout-egg-count",
+   "text": "Counted the trees on that ridge once. Lost count at four hundred. Started over. Got farther.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "lookout-egg-twolookouts",
+   "text": "Coyote sat on that rock all evening, watching the same valley. Two lookouts.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 1,
+   "moment": "glance",
+   "rare": true
+  },
+  {
+   "id": "lookout-egg-wave",
+   "text": "If somebody's watching me watch, wave. ...Fine. I'll wave.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "lookout-egg-roots",
+   "text": "Dreamed the tower grew roots. Woke up feeling like it had.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 1,
+   "moment": "settle",
+   "rare": true
+  },
+  {
+   "id": "lookout-egg-somebody",
+   "text": "Every sunset up here I think somebody should see this. Then I remember. Somebody is.",
+   "places": [
+    "lookout",
+    "residence"
+   ],
+   "weight": 1,
+   "moment": "glance",
+   "rare": true
+  }
+ ]
+}

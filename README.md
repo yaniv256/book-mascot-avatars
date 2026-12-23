@@ -1,37 +1,43 @@
-# Bounce
+# Book Mascot Avatars
 
-Bounce is a talking avatar: a cartoon ball with arms, sneakers and a headband, drawn as vectors and animated live in the browser while he speaks. He is the mascot Dan McCreary drew for his free online textbooks, traced shape by shape into a face that moves with its voice.
+Make Bounce or Bailey say a line for your lesson, give a word its own gesture, and save the result as a playable web page.
 
-- His mouth takes one of nine drawn shapes for each sound, timed from the speech's phoneme times.
-- He blinks, glances around, and bounces as in his reference clip, with a landing sound.
-- A few gestures fire on words: a hand to his chin on "hmm", both arms up on "whoa"; he pushes the blue dots beside him when idle.
+| Bounce | Bailey the Beaver |
+| --- | --- |
+| [![Bounce idling](bounce/preview.gif)](https://realtimevoice.dev/bounce/) | [![Bailey idling](bailey/preview.gif)](https://realtimevoice.dev/bounce/?avatar=bailey) |
 
-Nothing here is a video. One short reference clip was generated once and used only to trace from; everything you see is drawn live.
+## Try the demo
 
-## Files
+Open the [shared demo](https://realtimevoice.dev/bounce/), choose a mascot, type a line, and press **Speak**. To cue a different gesture, edit the JSON map, press **Apply**, and say one of the words you mapped. The [illustrated guide](INSTRUCTIONS.md) shows the available gestures and gives a map you can copy.
 
-| File | What it is |
-|---|---|
-| `frame.html` | The whole avatar: one self-contained page (vector shapes, motion, triggers). |
-| `manifest.json` | Name, version, features, credit, licence, and a sha256 for every file. |
-| `voice.wav` | A 9 s sample of his voice, for voice cloning (e.g. Chatterbox Turbo). |
-| `assets/*.wav` | His sound effects: landings and the springy dots. |
-| `LICENSE-ART` | CC BY-NC-SA 4.0, for the artwork. |
-| `LICENSE-CODE` | Apache-2.0, for the code. |
+Press **Download playable HTML** to save the voice, lip sync, preset gestures, and avatar together. Open the file and press **Play**, or upload it to your site and embed it in an iframe. Playing the saved file does not contact a speech service or regenerate the voice.
 
-## Using him
+## Run the demo on your computer
 
-`frame.html` speaks the `b3plugin/0` message protocol used by Babel3 avatar slots: the host page loads it in a sandboxed iframe and posts the speech timeline (words and phoneme times) to it. To install in a Babel3 daemon, copy this folder to `~/.b3/plugins/avatars/bounce/` and pick "Bounce" in the avatar menu.
+On Linux, macOS, or Windows with WSL, install `uv`, then download or clone this repository. From the repository folder run:
 
-To use him elsewhere, load `frame.html` in an iframe and post it the same messages; the protocol is read from the top of the file.
+```sh
+bash tools/local-mascot.sh demo
+```
 
-## Credit and licence
+Open `http://127.0.0.1:8000/`. Choose either mascot and press **Speak**. The page uses local models automatically: Chatterbox Turbo generates the voice on your CPU, and PocketSphinx finds the word and phoneme timing. No API key or GPU is needed. Setup and the first speech request download the required packages and model weights; after that you can run with `HF_HUB_OFFLINE=1` to use the cached weights without a connection. Your text and reference audio stay on your computer.
 
-Two licences, for two kinds of content:
+The command starts a server reachable only from this computer. Leave the terminal open while using the demo; press Ctrl+C to stop it. A plain static server can replay recorded clips, but it cannot generate new speech. You do not need to start one separately or build either avatar.
 
-- **The artwork** (the character's drawing as traced into the vector shapes, the mouth shapes and poses, the voice sample and the sound effects) is a derivative of Dan McCreary's drawing ([github.com/dmccreary/book-mascots](https://github.com/dmccreary/book-mascots), CC BY-NC-SA 4.0) and is shared under the same licence, **CC BY-NC-SA 4.0** (`LICENSE-ART`): non-commercial use, with credit, and derivatives under the same licence.
-- **The code** (the player, timing, motion and protocol logic in `frame.html`) is **Apache-2.0** (`LICENSE-CODE`), free for any use including commercial. It is not covered by the artwork's non-commercial terms.
+## Make a set of clips at once
 
-Character and drawing: **Dan McCreary**.
+Put your lines, chosen avatars, and optional gesture maps in a JSON file like [this example](tools/batch-example.json). Then run:
 
-Dan McCreary also holds an additional permission for his textbooks and promotional material, including where ads are shown: see `GRANT-dmccreary.md`.
+```sh
+bash tools/local-mascot.sh batch tools/batch-example.json ./exported-clips
+```
+
+The batch tool uses the same local models as the local demo and writes one playable HTML file per entry. Read the [batch guide](tools/BATCH-EXPORT.md) for setup, existing recordings, and output options, or the [instruction reference](INSTRUCTIONS.md) for every field.
+
+## Credits and developer notes
+
+Character art by Dan McCreary, from [book-mascots](https://github.com/dmccreary/book-mascots). The mascot artwork is [CC BY-NC-SA 4.0](LICENSE-ART); the code is [Apache-2.0](LICENSE-CODE). See [The Ice Riddle](https://realtimevoice.dev/bounce/ice-riddle/) for a lesson using narrated clips.
+
+See the [additional permission for Dan McCreary](GRANT-dmccreary.md).
+
+If you want to modify the avatars, see [build and integration notes](DEVELOPING.md). You don't need them to use the demos or the batch tool.

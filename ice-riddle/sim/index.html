@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Ice Riddle</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#fffaf0;color:#102d45;font:16px/1.35 system-ui,sans-serif}
+main{max-width:620px;margin:auto;padding:12px}
+header,label,footer{display:flex;align-items:center;justify-content:space-between;gap:6px}
+h1{font:bold clamp(21px,5vw,30px) Georgia;margin:0}
+header{margin-bottom:10px}
+button{background:white;border:1px solid #879ba9;color:inherit;border-radius:22px;font:bold 14px system-ui;min-height:44px;padding:6px 14px}
+button[aria-pressed=true]{background:#164a56;color:white}
+figure{margin:0;background:#102d45;color:#f4fcff;border-radius:20px;overflow:hidden}
+canvas{width:100%;display:block;aspect-ratio:400/242}
+footer{padding:10px 14px;background:#193e56;font-size:14px}
+strong{color:#98f4e4}
+label{margin-top:12px;font-weight:700}
+output{font-size:21px;font-variant-numeric:tabular-nums}
+input{width:100%;height:44px;margin:0;accent-color:#145876;cursor:pointer}
+nav{display:flex;gap:6px}
+nav button{flex:1;padding:4px}
+p{margin:12px 0 6px}
+small{color:#455e70;display:block;font-size:13px}
+</style>
+<main>
+<header><h1>The Ice Riddle</h1><button id="hands" aria-pressed="false">Show hands</button></header>
+<figure>
+<canvas width="1200" height="726" role="img" aria-label="Water molecules"></canvas>
+<footer aria-live="polite"><strong id="phase"></strong><span id="density"></span></footer>
+</figure>
+<label for="temp">Temperature <output id="degrees" for="temp"></output></label>
+<input id="temp" type="range" min="-20" max="40" value="20">
+<nav aria-label="Quick temperatures"><button data-t="-10">Freeze</button><button data-t="4">Melt</button><button data-t="40">Warm up</button></nav>
+<p id="hint"></p>
+<small id="key" hidden>Dashes show hydrogen bonds. Two hands + two hooks = four neighbors in ice. This flat slice shows only three at an inner dot. The fourth is in another layer.</small>
+<small>A cartoon of molecules, not to scale. Densities are rounded.</small>
+</main>
+<script src="ice.js"></script>
+</html>

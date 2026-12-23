@@ -1,0 +1,826 @@
+{
+ "kind": "thoughts",
+ "place": "courtyard",
+ "label": "Written in her voice by the face's maker. Text only: the page shows it, or reads it in an inner voice made by a speech model.",
+ "thoughts": [
+  {
+   "id": "courtyard-twice",
+   "text": "I read that line twice. Not because it is wrong.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 6,
+   "moment": "read"
+  },
+  {
+   "id": "courtyard-again",
+   "text": "Because it is right. And I want it again.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 6,
+   "moment": "read"
+  },
+  {
+   "id": "courtyard-cutting",
+   "text": "Nothing here needs cutting. It is almost unbearable.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "courtyard-tea",
+   "text": "The tea is dark as a good sentence.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "courtyard-pool",
+   "text": "The pool is holding the last of the sky.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "courtyard-wind",
+   "text": "The wind wrote something on the water and took it back. Good instinct.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "courtyard-finger",
+   "text": "My finger under the line. As hers was.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 6,
+   "moment": "read"
+  },
+  {
+   "id": "courtyard-pencil",
+   "text": "I keep reaching for a pencil that isn't here.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "courtyard-jasmine",
+   "text": "The jasmine opens on its cue. Nobody gave it one.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "courtyard-checked",
+   "text": "An old poem. Not one word I would change. I checked.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 3,
+   "moment": "read"
+  },
+  {
+   "id": "courtyard-walls",
+   "text": "The walls are still warm. They kept the day for me.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "courtyard-comma",
+   "text": "A comma I would have argued with. The poet won.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 3,
+   "moment": "read"
+  },
+  {
+   "id": "courtyard-glass",
+   "text": "Tea in a glass. The proper way.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "courtyard-silence",
+   "text": "Silence, edited down to exactly enough.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "courtyard-earns",
+   "text": "This line is long. It earns it.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 3,
+   "moment": "read"
+  },
+  {
+   "id": "courtyard-sparrow",
+   "text": "A sparrow on the rim of the pool. Brief. Correct.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "courtyard-correct",
+   "text": "I would correct this finger in anyone else.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 3,
+   "moment": "read"
+  },
+  {
+   "id": "courtyard-evening",
+   "text": "In the evening even the walls stop talking.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "courtyard-slowly",
+   "text": "Turn the page slowly. Let the old one finish.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 3,
+   "moment": "read"
+  },
+  {
+   "id": "courtyard-tomorrow",
+   "text": "Nobody sends me anything until tomorrow. Let them try.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "courtyard-doors",
+   "text": "Some lines are doors. This one is a window.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 3,
+   "moment": "read"
+  },
+  {
+   "id": "courtyard-colour",
+   "text": "The sky is cutting itself down to one colour.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "courtyard-showoff",
+   "text": "Four lines. Nothing wasted. Show-off.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 3,
+   "moment": "read"
+  },
+  {
+   "id": "courtyard-fountain",
+   "text": "The fountain has said the same thing for forty years. Still true.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "courtyard-breathe",
+   "text": "Breathe. Reading is allowed to be slow.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "courtyard-shortest",
+   "text": "The best sentence on the page is the shortest.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 6,
+   "moment": "read"
+  },
+  {
+   "id": "courtyard-light",
+   "text": "I have opinions about this light. I will keep them.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "courtyard-cold",
+   "text": "The tea is going cold. That is its right.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "courtyard-egg-love",
+   "text": "The sentence I love most. I am not cutting it. Not tonight.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 1,
+   "moment": "read",
+   "rare": true
+  },
+  {
+   "id": "courtyard-egg-skipped",
+   "text": "My grandmother skipped one line in this book. I still skip it.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 1,
+   "moment": "read",
+   "rare": true
+  },
+  {
+   "id": "courtyard-egg-watch",
+   "text": "Someone is watching me read. Fine. Turn the page with me.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "courtyard-survive",
+   "text": "This line would survive me. I tried.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 6,
+   "moment": "read"
+  },
+  {
+   "id": "courtyard-verb",
+   "text": "A verb doing the work of three adjectives. Good.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 6,
+   "moment": "read"
+  },
+  {
+   "id": "courtyard-dusk",
+   "text": "Dusk, arriving without an introduction. Correct.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "courtyard-twofingers",
+   "text": "Two fingers round the glass. Enough warmth for the whole evening.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "courtyard-pomegranate",
+   "text": "A pomegranate on the sill, split open. It did not ask anyone first.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "courtyard-stanza",
+   "text": "The stanza breaks exactly where I would breathe.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 6,
+   "moment": "read"
+  },
+  {
+   "id": "courtyard-tile",
+   "text": "One blue tile is missing from the pool's edge. Forty years. Nobody has replaced it. Nobody should.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "courtyard-moth",
+   "text": "The first moth of the evening. Early. No one is counting.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "courtyard-jasminelouder",
+   "text": "The jasmine is louder now than it was at seven.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "courtyard-comma2",
+   "text": "My finger stops at the comma. So does my breath.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 6,
+   "moment": "read"
+  },
+  {
+   "id": "courtyard-sparrows",
+   "text": "Two sparrows arguing on the wall. Both wrong.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "courtyard-simple",
+   "text": "Simple. The hardest thing to leave alone.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 6,
+   "moment": "read"
+  },
+  {
+   "id": "courtyard-title",
+   "text": "The title is wrong. The poem forgave it.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 3,
+   "moment": "read"
+  },
+  {
+   "id": "courtyard-stars",
+   "text": "The poet writes stars and does not apologise. I respect that.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 3,
+   "moment": "read"
+  },
+  {
+   "id": "courtyard-aunt",
+   "text": "My aunt waters the jasmine at six. It waits until seven to open. A difficult author.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "courtyard-rinses",
+   "text": "Inside, someone washes a cup. Two rinses. A thorough house.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "courtyard-yes",
+   "text": "Someone wrote in this margin in pencil. One word. Yes.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 3,
+   "moment": "read"
+  },
+  {
+   "id": "courtyard-threetimes",
+   "text": "The same word three times. Each time it means something else. Clever thing.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 3,
+   "moment": "read"
+  },
+  {
+   "id": "courtyard-fig",
+   "text": "A fig leaf turns over in the wind. Revision.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "courtyard-padding",
+   "text": "The wall's shadow has crossed the pool. It took all evening. No hurry is the right speed for a shadow.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "courtyard-rhyme",
+   "text": "A rhyme I would have cut. I am glad nobody asked me.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 3,
+   "moment": "read"
+  },
+  {
+   "id": "courtyard-sugar",
+   "text": "A sugar cube held in the teeth, the tea through it. My uncle's method. Unimprovable.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "courtyard-spine",
+   "text": "The spine is broken at this page. Someone else loved it here too.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 3,
+   "moment": "read"
+  },
+  {
+   "id": "courtyard-explain",
+   "text": "The last line explains nothing. Good. Endings that explain are begging.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 3,
+   "moment": "read"
+  },
+  {
+   "id": "courtyard-credit",
+   "text": "The water moves. The tiles under it stay still and take the credit.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "courtyard-slower",
+   "text": "I am reading slower than the poem was written.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 3,
+   "moment": "read"
+  },
+  {
+   "id": "courtyard-lamp",
+   "text": "Someone lit the lamp inside. I do not need it yet.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "courtyard-dark",
+   "text": "One word I do not know. I will not look it up. Let it stay dark a little.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 3,
+   "moment": "read"
+  },
+  {
+   "id": "courtyard-stone",
+   "text": "Shoes off. The stone gives back the afternoon.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "courtyard-necessary",
+   "text": "Two adjectives, both necessary. That almost never happens.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 3,
+   "moment": "read"
+  },
+  {
+   "id": "courtyard-swallow",
+   "text": "A swallow over the pool, drinking on the wing. No wasted motion.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "courtyard-drafts",
+   "text": "This poet left no drafts. Only the right versions. Infuriating.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 3,
+   "moment": "read"
+  },
+  {
+   "id": "courtyard-calling",
+   "text": "A voice from far off, calling the evening in. The courtyard listens.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "courtyard-trade",
+   "text": "Long lines, short poem. A good trade.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 3,
+   "moment": "read"
+  },
+  {
+   "id": "courtyard-petal",
+   "text": "The rose by the wall has dropped one petal on the step. Precisely one.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "courtyard-ninth",
+   "text": "The poem turns in the ninth line, like someone at a door remembering one more thing.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 3,
+   "moment": "read"
+  },
+  {
+   "id": "courtyard-darker",
+   "text": "The pool is darker than the sky now. It got there first.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "courtyard-margins",
+   "text": "Wide margins. Somebody trusted the reader.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 3,
+   "moment": "read"
+  },
+  {
+   "id": "courtyard-radio",
+   "text": "A neighbour's radio, one wall away. Old songs. I know every word. I would cut most of them.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "courtyard-leaves",
+   "text": "Tea leaves at the bottom of the glass. A short paragraph.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "courtyard-question",
+   "text": "A question, and no answer after it. Brave. Correct.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 3,
+   "moment": "read"
+  },
+  {
+   "id": "courtyard-firststar",
+   "text": "The first star. It is in the right place.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "courtyard-swimming",
+   "text": "I am reading as a reader. I had forgotten how. It is like swimming.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 3,
+   "moment": "read"
+  },
+  {
+   "id": "courtyard-warmth",
+   "text": "The walls give up the last of their warmth slowly, line by line.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "courtyard-breathes",
+   "text": "This poem breathes where it should. Most people do not.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 3,
+   "moment": "read"
+  },
+  {
+   "id": "courtyard-nobody",
+   "text": "Nobody is talking. The best edit.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "courtyard-withoutword",
+   "text": "A love poem without the word love. Of course.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 3,
+   "moment": "read"
+  },
+  {
+   "id": "courtyard-apricot",
+   "text": "The apricot tree has said everything it has to say this year.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "courtyard-waits",
+   "text": "A sip between stanzas. The poem waits. It is used to it.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 3,
+   "moment": "read"
+  },
+  {
+   "id": "courtyard-ripples",
+   "text": "Small ripples. The pool is underlining something.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "courtyard-aloud",
+   "text": "I read it aloud, very low. The walls approve. They have heard worse.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 3,
+   "moment": "read"
+  },
+  {
+   "id": "courtyard-ending",
+   "text": "The light leaves the courtyard the way a good ending leaves: without a speech.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "courtyard-egg-manuscript",
+   "text": "On my desk a manuscript waits with a red mark on every page. Let it wait. It needs the rest as much as I do.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 1,
+   "moment": "read",
+   "rare": true
+  },
+  {
+   "id": "courtyard-egg-tile",
+   "text": "If this courtyard were a sentence I would not change a word. Perhaps one tile.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "courtyard-egg-dull",
+   "text": "I met the poet of this book once. A dull man. The poems were not.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 1,
+   "moment": "read",
+   "rare": true
+  },
+  {
+   "id": "courtyard-egg-misspelled",
+   "text": "The wind wrote my name on the pool once. I am fairly sure. It was misspelled.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "courtyard-egg-lips",
+   "text": "You, reading over my shoulder. Stay. But do not move your lips.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 1,
+   "moment": "read",
+   "rare": true
+  },
+  {
+   "id": "courtyard-egg-cat",
+   "text": "My aunt says I read the way a cat drinks: small, constant, judging.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "courtyard-white",
+   "text": "White space around the last stanza. The poem stands in it like someone in a doorway.",
+   "places": [
+    "courtyard"
+   ],
+   "weight": 3,
+   "moment": "read"
+  }
+ ]
+}

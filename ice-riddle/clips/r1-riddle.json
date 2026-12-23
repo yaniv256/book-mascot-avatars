@@ -1,0 +1,1131 @@
+{
+ "format": "bounce-clip/1",
+ "text": "Okay, riddle time. Almost everything gets heavier for its size when it freezes. Melted chocolate, melted wax, lava. Freeze them, and the solid sinks in its own liquid. But drop an ice cube in water, and it floats! Why does frozen water cheat?",
+ "audio": "r1-riddle.mp3",
+ "durationMs": 17470,
+ "voice": "babel3/bounce (DeepInfra chatterbox-turbo, realtimevoice.dev/bounce/speak)",
+ "segments": [
+  {
+   "text": "Okay, riddle time. Almost everything gets heavier for its size when it freezes. Melted chocolate, melted wax, lava. Freeze them, and the solid sinks in its own liquid. But drop an ice cube in water, and it floats! Why does frozen water cheat?",
+   "startMs": 0,
+   "pieces": [
+    {
+     "text": "Okay,",
+     "startMs": 0,
+     "endMs": 550,
+     "phonemes": [
+      {
+       "p": "OW2",
+       "startMs": 0,
+       "endMs": 226
+      },
+      {
+       "p": "K",
+       "startMs": 226,
+       "endMs": 340
+      },
+      {
+       "p": "EY1",
+       "startMs": 340,
+       "endMs": 550
+      }
+     ]
+    },
+    {
+     "text": "riddle",
+     "startMs": 550,
+     "endMs": 920,
+     "phonemes": [
+      {
+       "p": "R",
+       "startMs": 550,
+       "endMs": 624
+      },
+      {
+       "p": "IH1",
+       "startMs": 624,
+       "endMs": 710
+      },
+      {
+       "p": "D",
+       "startMs": 710,
+       "endMs": 777
+      },
+      {
+       "p": "AH0",
+       "startMs": 777,
+       "endMs": 846
+      },
+      {
+       "p": "L",
+       "startMs": 846,
+       "endMs": 920
+      }
+     ]
+    },
+    {
+     "text": "time.",
+     "startMs": 920,
+     "endMs": 1350,
+     "phonemes": [
+      {
+       "p": "T",
+       "startMs": 920,
+       "endMs": 1020
+      },
+      {
+       "p": "AY1",
+       "startMs": 1020,
+       "endMs": 1250
+      },
+      {
+       "p": "M",
+       "startMs": 1250,
+       "endMs": 1350
+      }
+     ]
+    },
+    {
+     "text": "Almost",
+     "startMs": 1900,
+     "endMs": 2340,
+     "phonemes": [
+      {
+       "p": "AO1",
+       "startMs": 1900,
+       "endMs": 1995
+      },
+      {
+       "p": "L",
+       "startMs": 1995,
+       "endMs": 2043
+      },
+      {
+       "p": "M",
+       "startMs": 2043,
+       "endMs": 2094
+      },
+      {
+       "p": "OW2",
+       "startMs": 2094,
+       "endMs": 2205
+      },
+      {
+       "p": "S",
+       "startMs": 2205,
+       "endMs": 2288
+      },
+      {
+       "p": "T",
+       "startMs": 2288,
+       "endMs": 2340
+      }
+     ]
+    },
+    {
+     "text": "everything",
+     "startMs": 2340,
+     "endMs": 2840,
+     "phonemes": [
+      {
+       "p": "EH1",
+       "startMs": 2340,
+       "endMs": 2428
+      },
+      {
+       "p": "V",
+       "startMs": 2428,
+       "endMs": 2482
+      },
+      {
+       "p": "R",
+       "startMs": 2482,
+       "endMs": 2541
+      },
+      {
+       "p": "IY0",
+       "startMs": 2541,
+       "endMs": 2615
+      },
+      {
+       "p": "TH",
+       "startMs": 2615,
+       "endMs": 2703
+      },
+      {
+       "p": "IH2",
+       "startMs": 2703,
+       "endMs": 2771
+      },
+      {
+       "p": "NG",
+       "startMs": 2771,
+       "endMs": 2840
+      }
+     ]
+    },
+    {
+     "text": "gets",
+     "startMs": 2840,
+     "endMs": 3040,
+     "phonemes": [
+      {
+       "p": "G",
+       "startMs": 2840,
+       "endMs": 2878
+      },
+      {
+       "p": "EH1",
+       "startMs": 2878,
+       "endMs": 2934
+      },
+      {
+       "p": "T",
+       "startMs": 2934,
+       "endMs": 2974
+      },
+      {
+       "p": "S",
+       "startMs": 2974,
+       "endMs": 3040
+      }
+     ]
+    },
+    {
+     "text": "heavier",
+     "startMs": 3040,
+     "endMs": 3430,
+     "phonemes": [
+      {
+       "p": "HH",
+       "startMs": 3040,
+       "endMs": 3105
+      },
+      {
+       "p": "EH1",
+       "startMs": 3105,
+       "endMs": 3201
+      },
+      {
+       "p": "V",
+       "startMs": 3201,
+       "endMs": 3261
+      },
+      {
+       "p": "IY0",
+       "startMs": 3261,
+       "endMs": 3341
+      },
+      {
+       "p": "ER0",
+       "startMs": 3341,
+       "endMs": 3430
+      }
+     ]
+    },
+    {
+     "text": "for",
+     "startMs": 3430,
+     "endMs": 3640,
+     "phonemes": [
+      {
+       "p": "F",
+       "startMs": 3430,
+       "endMs": 3500
+      },
+      {
+       "p": "AO1",
+       "startMs": 3500,
+       "endMs": 3593
+      },
+      {
+       "p": "R",
+       "startMs": 3593,
+       "endMs": 3640
+      }
+     ]
+    },
+    {
+     "text": "its",
+     "startMs": 3640,
+     "endMs": 3800,
+     "phonemes": [
+      {
+       "p": "IH1",
+       "startMs": 3640,
+       "endMs": 3687
+      },
+      {
+       "p": "T",
+       "startMs": 3687,
+       "endMs": 3730
+      },
+      {
+       "p": "S",
+       "startMs": 3730,
+       "endMs": 3800
+      }
+     ]
+    },
+    {
+     "text": "size",
+     "startMs": 3800,
+     "endMs": 4190,
+     "phonemes": [
+      {
+       "p": "S",
+       "startMs": 3800,
+       "endMs": 3922
+      },
+      {
+       "p": "AY1",
+       "startMs": 3922,
+       "endMs": 4097
+      },
+      {
+       "p": "Z",
+       "startMs": 4097,
+       "endMs": 4190
+      }
+     ]
+    },
+    {
+     "text": "when",
+     "startMs": 4190,
+     "endMs": 4310,
+     "phonemes": [
+      {
+       "p": "W",
+       "startMs": 4190,
+       "endMs": 4224
+      },
+      {
+       "p": "EH1",
+       "startMs": 4224,
+       "endMs": 4276
+      },
+      {
+       "p": "N",
+       "startMs": 4276,
+       "endMs": 4310
+      }
+     ]
+    },
+    {
+     "text": "it",
+     "startMs": 4310,
+     "endMs": 4410,
+     "phonemes": [
+      {
+       "p": "IH1",
+       "startMs": 4310,
+       "endMs": 4362
+      },
+      {
+       "p": "T",
+       "startMs": 4362,
+       "endMs": 4410
+      }
+     ]
+    },
+    {
+     "text": "freezes.",
+     "startMs": 4410,
+     "endMs": 5070,
+     "phonemes": [
+      {
+       "p": "F",
+       "startMs": 4410,
+       "endMs": 4538
+      },
+      {
+       "p": "R",
+       "startMs": 4538,
+       "endMs": 4624
+      },
+      {
+       "p": "IY1",
+       "startMs": 4624,
+       "endMs": 4767
+      },
+      {
+       "p": "Z",
+       "startMs": 4767,
+       "endMs": 4881
+      },
+      {
+       "p": "IH0",
+       "startMs": 4881,
+       "endMs": 4956
+      },
+      {
+       "p": "Z",
+       "startMs": 4956,
+       "endMs": 5070
+      }
+     ]
+    },
+    {
+     "text": "Melted",
+     "startMs": 5530,
+     "endMs": 5930,
+     "phonemes": [
+      {
+       "p": "M",
+       "startMs": 5530,
+       "endMs": 5596
+      },
+      {
+       "p": "EH1",
+       "startMs": 5596,
+       "endMs": 5688
+      },
+      {
+       "p": "L",
+       "startMs": 5688,
+       "endMs": 5750
+      },
+      {
+       "p": "T",
+       "startMs": 5750,
+       "endMs": 5816
+      },
+      {
+       "p": "AH0",
+       "startMs": 5816,
+       "endMs": 5874
+      },
+      {
+       "p": "D",
+       "startMs": 5874,
+       "endMs": 5930
+      }
+     ]
+    },
+    {
+     "text": "chocolate,",
+     "startMs": 5930,
+     "endMs": 6420,
+     "phonemes": [
+      {
+       "p": "CH",
+       "startMs": 5930,
+       "endMs": 6034
+      },
+      {
+       "p": "AO1",
+       "startMs": 6034,
+       "endMs": 6159
+      },
+      {
+       "p": "K",
+       "startMs": 6159,
+       "endMs": 6232
+      },
+      {
+       "p": "L",
+       "startMs": 6232,
+       "endMs": 6294
+      },
+      {
+       "p": "AH0",
+       "startMs": 6294,
+       "endMs": 6352
+      },
+      {
+       "p": "T",
+       "startMs": 6352,
+       "endMs": 6420
+      }
+     ]
+    },
+    {
+     "text": "melted",
+     "startMs": 6730,
+     "endMs": 7220,
+     "phonemes": [
+      {
+       "p": "M",
+       "startMs": 6730,
+       "endMs": 6811
+      },
+      {
+       "p": "EH1",
+       "startMs": 6811,
+       "endMs": 6924
+      },
+      {
+       "p": "L",
+       "startMs": 6924,
+       "endMs": 6999
+      },
+      {
+       "p": "T",
+       "startMs": 6999,
+       "endMs": 7081
+      },
+      {
+       "p": "AH0",
+       "startMs": 7081,
+       "endMs": 7151
+      },
+      {
+       "p": "D",
+       "startMs": 7151,
+       "endMs": 7220
+      }
+     ]
+    },
+    {
+     "text": "wax,",
+     "startMs": 7220,
+     "endMs": 7710,
+     "phonemes": [
+      {
+       "p": "W",
+       "startMs": 7220,
+       "endMs": 7302
+      },
+      {
+       "p": "AE1",
+       "startMs": 7302,
+       "endMs": 7472
+      },
+      {
+       "p": "K",
+       "startMs": 7472,
+       "endMs": 7567
+      },
+      {
+       "p": "S",
+       "startMs": 7567,
+       "endMs": 7710
+      }
+     ]
+    },
+    {
+     "text": "lava.",
+     "startMs": 7710,
+     "endMs": 8280,
+     "phonemes": [
+      {
+       "p": "L",
+       "startMs": 7710,
+       "endMs": 7827
+      },
+      {
+       "p": "AA1",
+       "startMs": 7827,
+       "endMs": 8062
+      },
+      {
+       "p": "V",
+       "startMs": 8062,
+       "endMs": 8170
+      },
+      {
+       "p": "AH0",
+       "startMs": 8170,
+       "endMs": 8280
+      }
+     ]
+    },
+    {
+     "text": "Freeze",
+     "startMs": 8780,
+     "endMs": 9190,
+     "phonemes": [
+      {
+       "p": "F",
+       "startMs": 8780,
+       "endMs": 8892
+      },
+      {
+       "p": "R",
+       "startMs": 8892,
+       "endMs": 8966
+      },
+      {
+       "p": "IY1",
+       "startMs": 8966,
+       "endMs": 9091
+      },
+      {
+       "p": "Z",
+       "startMs": 9091,
+       "endMs": 9190
+      }
+     ]
+    },
+    {
+     "text": "them,",
+     "startMs": 9190,
+     "endMs": 9440,
+     "phonemes": [
+      {
+       "p": "DH",
+       "startMs": 9190,
+       "endMs": 9241
+      },
+      {
+       "p": "EH1",
+       "startMs": 9241,
+       "endMs": 9357
+      },
+      {
+       "p": "M",
+       "startMs": 9357,
+       "endMs": 9440
+      }
+     ]
+    },
+    {
+     "text": "and",
+     "startMs": 9440,
+     "endMs": 9800,
+     "phonemes": [
+      {
+       "p": "AH0",
+       "startMs": 9440,
+       "endMs": 9552
+      },
+      {
+       "p": "N",
+       "startMs": 9552,
+       "endMs": 9672
+      },
+      {
+       "p": "D",
+       "startMs": 9672,
+       "endMs": 9782
+      }
+     ]
+    },
+    {
+     "text": "the",
+     "startMs": 9800,
+     "endMs": 9860,
+     "phonemes": [
+      {
+       "p": "DH",
+       "startMs": 9800,
+       "endMs": 9825
+      },
+      {
+       "p": "AH0",
+       "startMs": 9825,
+       "endMs": 9860
+      }
+     ]
+    },
+    {
+     "text": "solid",
+     "startMs": 9860,
+     "endMs": 10350,
+     "phonemes": [
+      {
+       "p": "S",
+       "startMs": 9860,
+       "endMs": 9990
+      },
+      {
+       "p": "AA1",
+       "startMs": 9990,
+       "endMs": 10138
+      },
+      {
+       "p": "L",
+       "startMs": 10138,
+       "endMs": 10212
+      },
+      {
+       "p": "AH0",
+       "startMs": 10212,
+       "endMs": 10282
+      },
+      {
+       "p": "D",
+       "startMs": 10282,
+       "endMs": 10350
+      }
+     ]
+    },
+    {
+     "text": "sinks",
+     "startMs": 10350,
+     "endMs": 10890,
+     "phonemes": [
+      {
+       "p": "S",
+       "startMs": 10350,
+       "endMs": 10485
+      },
+      {
+       "p": "IH1",
+       "startMs": 10485,
+       "endMs": 10575
+      },
+      {
+       "p": "NG",
+       "startMs": 10575,
+       "endMs": 10665
+      },
+      {
+       "p": "K",
+       "startMs": 10665,
+       "endMs": 10755
+      },
+      {
+       "p": "S",
+       "startMs": 10755,
+       "endMs": 10890
+      }
+     ]
+    },
+    {
+     "text": "in",
+     "startMs": 10890,
+     "endMs": 11040,
+     "phonemes": [
+      {
+       "p": "IH0",
+       "startMs": 10890,
+       "endMs": 10960
+      },
+      {
+       "p": "N",
+       "startMs": 10960,
+       "endMs": 11040
+      }
+     ]
+    },
+    {
+     "text": "its",
+     "startMs": 11040,
+     "endMs": 11210,
+     "phonemes": [
+      {
+       "p": "IH1",
+       "startMs": 11040,
+       "endMs": 11090
+      },
+      {
+       "p": "T",
+       "startMs": 11090,
+       "endMs": 11136
+      },
+      {
+       "p": "S",
+       "startMs": 11136,
+       "endMs": 11210
+      }
+     ]
+    },
+    {
+     "text": "own",
+     "startMs": 11210,
+     "endMs": 11460,
+     "phonemes": [
+      {
+       "p": "OW1",
+       "startMs": 11210,
+       "endMs": 11385
+      },
+      {
+       "p": "N",
+       "startMs": 11385,
+       "endMs": 11460
+      }
+     ]
+    },
+    {
+     "text": "liquid.",
+     "startMs": 11460,
+     "endMs": 11900,
+     "phonemes": [
+      {
+       "p": "L",
+       "startMs": 11460,
+       "endMs": 11531
+      },
+      {
+       "p": "IH1",
+       "startMs": 11531,
+       "endMs": 11614
+      },
+      {
+       "p": "K",
+       "startMs": 11614,
+       "endMs": 11697
+      },
+      {
+       "p": "W",
+       "startMs": 11697,
+       "endMs": 11768
+      },
+      {
+       "p": "AH0",
+       "startMs": 11768,
+       "endMs": 11835
+      },
+      {
+       "p": "D",
+       "startMs": 11835,
+       "endMs": 11900
+      }
+     ]
+    },
+    {
+     "text": "But",
+     "startMs": 12310,
+     "endMs": 12480,
+     "phonemes": [
+      {
+       "p": "B",
+       "startMs": 12310,
+       "endMs": 12361
+      },
+      {
+       "p": "AH1",
+       "startMs": 12361,
+       "endMs": 12425
+      },
+      {
+       "p": "T",
+       "startMs": 12425,
+       "endMs": 12480
+      }
+     ]
+    },
+    {
+     "text": "drop",
+     "startMs": 12480,
+     "endMs": 12740,
+     "phonemes": [
+      {
+       "p": "D",
+       "startMs": 12480,
+       "endMs": 12526
+      },
+      {
+       "p": "R",
+       "startMs": 12526,
+       "endMs": 12576
+      },
+      {
+       "p": "AA1",
+       "startMs": 12576,
+       "endMs": 12677
+      },
+      {
+       "p": "P",
+       "startMs": 12677,
+       "endMs": 12740
+      }
+     ]
+    },
+    {
+     "text": "an",
+     "startMs": 12740,
+     "endMs": 12840,
+     "phonemes": [
+      {
+       "p": "AE1",
+       "startMs": 12740,
+       "endMs": 12808
+      },
+      {
+       "p": "N",
+       "startMs": 12808,
+       "endMs": 12840
+      }
+     ]
+    },
+    {
+     "text": "ice",
+     "startMs": 12840,
+     "endMs": 13070,
+     "phonemes": [
+      {
+       "p": "AY1",
+       "startMs": 12840,
+       "endMs": 12975
+      },
+      {
+       "p": "S",
+       "startMs": 12975,
+       "endMs": 13070
+      }
+     ]
+    },
+    {
+     "text": "cube",
+     "startMs": 13070,
+     "endMs": 13370,
+     "phonemes": [
+      {
+       "p": "K",
+       "startMs": 13070,
+       "endMs": 13141
+      },
+      {
+       "p": "Y",
+       "startMs": 13141,
+       "endMs": 13197
+      },
+      {
+       "p": "UW1",
+       "startMs": 13197,
+       "endMs": 13309
+      },
+      {
+       "p": "B",
+       "startMs": 13309,
+       "endMs": 13370
+      }
+     ]
+    },
+    {
+     "text": "in",
+     "startMs": 13370,
+     "endMs": 13460,
+     "phonemes": [
+      {
+       "p": "IH0",
+       "startMs": 13370,
+       "endMs": 13412
+      },
+      {
+       "p": "N",
+       "startMs": 13412,
+       "endMs": 13460
+      }
+     ]
+    },
+    {
+     "text": "water,",
+     "startMs": 13460,
+     "endMs": 13920,
+     "phonemes": [
+      {
+       "p": "W",
+       "startMs": 13460,
+       "endMs": 13544
+      },
+      {
+       "p": "AO1",
+       "startMs": 13544,
+       "endMs": 13713
+      },
+      {
+       "p": "T",
+       "startMs": 13713,
+       "endMs": 13804
+      },
+      {
+       "p": "ER0",
+       "startMs": 13804,
+       "endMs": 13920
+      }
+     ]
+    },
+    {
+     "text": "and",
+     "startMs": 13920,
+     "endMs": 14120,
+     "phonemes": [
+      {
+       "p": "AH0",
+       "startMs": 13920,
+       "endMs": 13986
+      },
+      {
+       "p": "N",
+       "startMs": 13986,
+       "endMs": 14056
+      },
+      {
+       "p": "D",
+       "startMs": 14056,
+       "endMs": 14120
+      }
+     ]
+    },
+    {
+     "text": "it",
+     "startMs": 14120,
+     "endMs": 14280,
+     "phonemes": [
+      {
+       "p": "IH1",
+       "startMs": 14120,
+       "endMs": 14203
+      },
+      {
+       "p": "T",
+       "startMs": 14203,
+       "endMs": 14280
+      }
+     ]
+    },
+    {
+     "text": "floats!",
+     "startMs": 14280,
+     "endMs": 15040,
+     "phonemes": [
+      {
+       "p": "F",
+       "startMs": 14280,
+       "endMs": 14429
+      },
+      {
+       "p": "L",
+       "startMs": 14429,
+       "endMs": 14528
+      },
+      {
+       "p": "OW1",
+       "startMs": 14528,
+       "endMs": 14759
+      },
+      {
+       "p": "T",
+       "startMs": 14759,
+       "endMs": 14867
+      },
+      {
+       "p": "S",
+       "startMs": 14867,
+       "endMs": 15040
+      }
+     ]
+    },
+    {
+     "text": "Why",
+     "startMs": 15470,
+     "endMs": 15700,
+     "phonemes": [
+      {
+       "p": "W",
+       "startMs": 15470,
+       "endMs": 15536
+      },
+      {
+       "p": "AY1",
+       "startMs": 15536,
+       "endMs": 15700
+      }
+     ]
+    },
+    {
+     "text": "does",
+     "startMs": 15700,
+     "endMs": 15880,
+     "phonemes": [
+      {
+       "p": "D",
+       "startMs": 15700,
+       "endMs": 15747
+      },
+      {
+       "p": "AH1",
+       "startMs": 15747,
+       "endMs": 15811
+      },
+      {
+       "p": "Z",
+       "startMs": 15811,
+       "endMs": 15880
+      }
+     ]
+    },
+    {
+     "text": "frozen",
+     "startMs": 15880,
+     "endMs": 16320,
+     "phonemes": [
+      {
+       "p": "F",
+       "startMs": 15880,
+       "endMs": 15961
+      },
+      {
+       "p": "R",
+       "startMs": 15961,
+       "endMs": 16016
+      },
+      {
+       "p": "OW1",
+       "startMs": 16016,
+       "endMs": 16142
+      },
+      {
+       "p": "Z",
+       "startMs": 16142,
+       "endMs": 16215
+      },
+      {
+       "p": "AH0",
+       "startMs": 16215,
+       "endMs": 16266
+      },
+      {
+       "p": "N",
+       "startMs": 16266,
+       "endMs": 16320
+      }
+     ]
+    },
+    {
+     "text": "water",
+     "startMs": 16320,
+     "endMs": 16700,
+     "phonemes": [
+      {
+       "p": "W",
+       "startMs": 16320,
+       "endMs": 16390
+      },
+      {
+       "p": "AO1",
+       "startMs": 16390,
+       "endMs": 16529
+      },
+      {
+       "p": "T",
+       "startMs": 16529,
+       "endMs": 16604
+      },
+      {
+       "p": "ER0",
+       "startMs": 16604,
+       "endMs": 16700
+      }
+     ]
+    },
+    {
+     "text": "cheat?",
+     "startMs": 16700,
+     "endMs": 17210,
+     "phonemes": [
+      {
+       "p": "CH",
+       "startMs": 16700,
+       "endMs": 16892
+      },
+      {
+       "p": "IY1",
+       "startMs": 16892,
+       "endMs": 17085
+      },
+      {
+       "p": "T",
+       "startMs": 17085,
+       "endMs": 17210
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

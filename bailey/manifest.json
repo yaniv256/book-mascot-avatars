@@ -1,0 +1,28 @@
+{
+ "id": "bailey",
+ "name": "Bailey the Beaver 0.6.1",
+ "version": "0.6.1",
+ "entry": "frame.html",
+ "sandbox": "allow-scripts",
+ "needs": [
+  "voice"
+ ],
+ "optional": [
+  "events"
+ ],
+ "size": 300,
+ "protocol": "b3plugin/0",
+ "features": [
+  "voice"
+ ],
+ "description": "Bailey the Beaver, the mascot of Dan McCreary's Ecology textbook. His own drawing with a drawn mouth and eyelids: ten mouth shapes chosen by the times of the sounds, still front teeth, nods on stressed words, blinks, a head tilt on questions and a hop on a sentence that ends in an exclamation mark. Three gestures started by words he says: arms wide with laughing eyes, a raised open hand, hands on his hips. The tail doesn't move yet.",
+ "credit": "Character and drawing: Dan McCreary, github.com/dmccreary/book-mascots, CC BY-NC-SA 4.0. Mouth, eyelids, gestures and movement: added for this avatar; same licence. Voice sample: the sound of a clip generated with Seedance 2.5 from the drawing.",
+ "license": "CC-BY-NC-SA-4.0",
+ "voice": {
+  "file": "voice.wav"
+ },
+ "sha256": {
+  "frame.html": "bcb12dcab471bcbc1ea1407a9d37ae3417e97ecbd97a3df7c13a99bf691d8003",
+  "voice.wav": "7d5269799f942363d3f8bcb55fc7ed59d4fba906bc240e5c35b5a59e22cfa5b4"
+ }
+}

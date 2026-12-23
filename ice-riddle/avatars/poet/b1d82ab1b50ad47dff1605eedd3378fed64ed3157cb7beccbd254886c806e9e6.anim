@@ -1,0 +1,826 @@
+{
+ "kind": "thoughts",
+ "place": "window",
+ "label": "Written in his voice by the face's maker. Text only: the page shows it, or reads it in an inner voice made by a speech model.",
+ "thoughts": [
+  {
+   "id": "window-wrong",
+   "text": "One word. Wrong in a way I like.",
+   "places": [
+    "window"
+   ],
+   "weight": 6,
+   "moment": "write"
+  },
+  {
+   "id": "window-first",
+   "text": "The moon's still waiting for me to say goodnight first.",
+   "places": [
+    "window"
+   ],
+   "weight": 6,
+   "moment": "glance"
+  },
+  {
+   "id": "window-curtain",
+   "text": "The curtain's at my shoulder again. Go on, say it.",
+   "places": [
+    "window"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "window-tea",
+   "text": "Tea's gone cold. It was always going to.",
+   "places": [
+    "window"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "window-crossing",
+   "text": "Crossed it out. Kept the crossing out.",
+   "places": [
+    "window"
+   ],
+   "weight": 3,
+   "moment": "write"
+  },
+  {
+   "id": "window-polite",
+   "text": "Very polite, the moon. Very low.",
+   "places": [
+    "window"
+   ],
+   "weight": 6,
+   "moment": "glance"
+  },
+  {
+   "id": "window-slate",
+   "text": "Salt and wet slate. The harbour's still up.",
+   "places": [
+    "window"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "window-turf",
+   "text": "Somebody's turf fire, two streets over. Lucky them.",
+   "places": [
+    "window"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "window-bridge",
+   "text": "Half a line since the bridge. Still half.",
+   "places": [
+    "window"
+   ],
+   "weight": 6,
+   "moment": "write"
+  },
+  {
+   "id": "window-yoofirst",
+   "text": "Goodnight, so. No. You first.",
+   "places": [
+    "window"
+   ],
+   "weight": 6,
+   "moment": "glance"
+  },
+  {
+   "id": "window-rumour",
+   "text": "The morning is a rumour.",
+   "places": [
+    "window"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "window-daylight",
+   "text": "That's a rhyme I'd be ashamed of in daylight.",
+   "places": [
+    "window"
+   ],
+   "weight": 3,
+   "moment": "write"
+  },
+  {
+   "id": "window-flights",
+   "text": "Four flights up, and the whole town underneath minding itself.",
+   "places": [
+    "window"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "window-gull",
+   "text": "A gull, out late as well. We don't speak.",
+   "places": [
+    "window"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "window-others",
+   "text": "The others will be singing by now. Badly.",
+   "places": [
+    "window"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "window-home",
+   "text": "I always come home. It's a flaw.",
+   "places": [
+    "window"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "window-pencil",
+   "text": "The pencil knows. I'm only holding it.",
+   "places": [
+    "window"
+   ],
+   "weight": 3,
+   "moment": "write"
+  },
+  {
+   "id": "window-cloud",
+   "text": "One cloud, trying to look busy.",
+   "places": [
+    "window"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "window-office",
+   "text": "Knees up. Notebook on them. The whole office.",
+   "places": [
+    "window"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "window-asked",
+   "text": "Nothing is asked of me till morning.",
+   "places": [
+    "window"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "window-different",
+   "text": "Better. No. Different.",
+   "places": [
+    "window"
+   ],
+   "weight": 3,
+   "moment": "write"
+  },
+  {
+   "id": "window-sash",
+   "text": "The sash rattles when a lorry goes by on the quay.",
+   "places": [
+    "window"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "window-slates",
+   "text": "Moon on the slates, like it lost something there.",
+   "places": [
+    "window"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "window-light",
+   "text": "Put the light on and the window turns into me.",
+   "places": [
+    "window"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "window-room",
+   "text": "Short word. Big room around it.",
+   "places": [
+    "window"
+   ],
+   "weight": 3,
+   "moment": "write"
+  },
+  {
+   "id": "window-wait",
+   "text": "Breathe. The line will wait. Lines are good at that.",
+   "places": [
+    "window"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "window-pair",
+   "text": "Bad at goodbyes, the pair of us.",
+   "places": [
+    "window"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "window-patience",
+   "text": "Cold tea is a kind of patience.",
+   "places": [
+    "window"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "window-egg-shoulder",
+   "text": "Somebody's reading over my shoulder. Ah. Only the curtain.",
+   "places": [
+    "window"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "window-egg-letters",
+   "text": "My grandmother said the moon keeps every letter nobody sent.",
+   "places": [
+    "window"
+   ],
+   "weight": 1,
+   "moment": "glance",
+   "rare": true
+  },
+  {
+   "id": "window-egg-stranger",
+   "text": "Some day a stranger will say this line and not know it was mine. Grand.",
+   "places": [
+    "window"
+   ],
+   "weight": 1,
+   "moment": "write",
+   "rare": true
+  },
+  {
+   "id": "window-borrowed",
+   "text": "Every word I own is borrowed. I'll give them back improved.",
+   "places": [
+    "window"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "window-margin",
+   "text": "The best line tonight is in the margin. Typical.",
+   "places": [
+    "window"
+   ],
+   "weight": 6,
+   "moment": "write"
+  },
+  {
+   "id": "window-chimney",
+   "text": "The moon's sat on the chimney pot now. Making itself at home.",
+   "places": [
+    "window"
+   ],
+   "weight": 6,
+   "moment": "glance"
+  },
+  {
+   "id": "window-bell",
+   "text": "A bell on a boat in the harbour. Nobody ringing it. The water is.",
+   "places": [
+    "window"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "window-kneesasleep",
+   "text": "Knees have gone to sleep. Lucky knees.",
+   "places": [
+    "window"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "window-verb",
+   "text": "Needs a verb. Something that walks, not runs.",
+   "places": [
+    "window"
+   ],
+   "weight": 6,
+   "moment": "write"
+  },
+  {
+   "id": "window-nolamp",
+   "text": "No lamp. The moon has the job and does it better.",
+   "places": [
+    "window"
+   ],
+   "weight": 6,
+   "moment": "glance"
+  },
+  {
+   "id": "window-tide",
+   "text": "Tide's turning. You can hear the harbour change its mind.",
+   "places": [
+    "window"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "window-syllables",
+   "text": "Count the syllables. Then ignore them.",
+   "places": [
+    "window"
+   ],
+   "weight": 6,
+   "moment": "write"
+  },
+  {
+   "id": "window-leaning",
+   "text": "The moon's lower now. Leaning in to read.",
+   "places": [
+    "window"
+   ],
+   "weight": 6,
+   "moment": "glance"
+  },
+  {
+   "id": "window-lips",
+   "text": "Salt on my lips from the walk home.",
+   "places": [
+    "window"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "window-curtainstill",
+   "text": "The curtain's gone still. Must have said its piece.",
+   "places": [
+    "window"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "window-sulking",
+   "text": "Four lines in. The fifth is sulking.",
+   "places": [
+    "window"
+   ],
+   "weight": 3,
+   "moment": "write"
+  },
+  {
+   "id": "window-sleeve",
+   "text": "Still the smell of the bar on my sleeve. Stout and lemons.",
+   "places": [
+    "window"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "window-glasses",
+   "text": "Washed a hundred glasses tonight. Not one of them rhymed.",
+   "places": [
+    "window"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "window-choir",
+   "text": "Chimneys in a row like a choir that forgot the words.",
+   "places": [
+    "window"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "window-rubbed",
+   "text": "Rubbed it out so hard the page went soft.",
+   "places": [
+    "window"
+   ],
+   "weight": 3,
+   "moment": "write"
+  },
+  {
+   "id": "window-count",
+   "text": "Four flights. I count them going up. Never coming down.",
+   "places": [
+    "window"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "window-rent",
+   "text": "Next door's cat walks the gutter like it pays rent on it.",
+   "places": [
+    "window"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "window-onestar",
+   "text": "One star out over the quay. Brave of it.",
+   "places": [
+    "window"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "window-title",
+   "text": "No title yet. Titles come last, like the bill.",
+   "places": [
+    "window"
+   ],
+   "weight": 3,
+   "moment": "write"
+  },
+  {
+   "id": "window-seniority",
+   "text": "Should make fresh tea. Won't. The cold one has seniority.",
+   "places": [
+    "window"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "window-fog",
+   "text": "Fog coming in off the water, taking the boats one by one.",
+   "places": [
+    "window"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "window-ring",
+   "text": "A ring round the moon. Rain by morning, they say. They're always saying.",
+   "places": [
+    "window"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "window-ink",
+   "text": "Pencil, because ink is a promise.",
+   "places": [
+    "window"
+   ],
+   "weight": 3,
+   "moment": "write"
+  },
+  {
+   "id": "window-ferry",
+   "text": "The late ferry's horn. Somebody going somewhere at this hour.",
+   "places": [
+    "window"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "window-adjectives",
+   "text": "Two adjectives. One has to go. Neither will.",
+   "places": [
+    "window"
+   ],
+   "weight": 3,
+   "moment": "write"
+  },
+  {
+   "id": "window-forecast",
+   "text": "The landlady's radio below me. The shipping forecast, low, like a prayer for boats.",
+   "places": [
+    "window"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "window-silver",
+   "text": "All the roofs silver. Every one of them pretending it's the sea.",
+   "places": [
+    "window"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "window-nail",
+   "text": "There's a nail in the sill that catches my sleeve every night. We're old friends now.",
+   "places": [
+    "window"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "window-whisper",
+   "text": "Read it out in a whisper. Whispered, it nearly works.",
+   "places": [
+    "window"
+   ],
+   "weight": 3,
+   "moment": "write"
+  },
+  {
+   "id": "window-coat",
+   "text": "Coat still on. I'm not staying up, I'm only sitting.",
+   "places": [
+    "window"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "window-shy",
+   "text": "Moon went behind a cloud. Shy, or bored of me.",
+   "places": [
+    "window"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "window-commas",
+   "text": "Took out the commas. Now it runs like it's late for something.",
+   "places": [
+    "window"
+   ],
+   "weight": 3,
+   "moment": "write"
+  },
+  {
+   "id": "window-lads",
+   "text": "Two lads on the quay, singing the wrong words with great conviction.",
+   "places": [
+    "window"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "window-breathglass",
+   "text": "Breath on the glass. Wrote nothing in it. Restraint.",
+   "places": [
+    "window"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "window-beermat",
+   "text": "My father wrote one poem in his life, on a beer mat. Better than mine.",
+   "places": [
+    "window"
+   ],
+   "weight": 3,
+   "moment": "write"
+  },
+  {
+   "id": "window-lighthouse",
+   "text": "The light on the point goes round. Every few seconds it remembers me.",
+   "places": [
+    "window"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "window-feet",
+   "text": "Cold feet. Warm notebook. A fair trade.",
+   "places": [
+    "window"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "window-ending",
+   "text": "I have the ending. I need the whole rest of it.",
+   "places": [
+    "window"
+   ],
+   "weight": 3,
+   "moment": "write"
+  },
+  {
+   "id": "window-keys",
+   "text": "The wind's trying every slate on the roof like a man looking for his keys.",
+   "places": [
+    "window"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "window-plane",
+   "text": "A plane's light crossing the moon. Didn't even slow down.",
+   "places": [
+    "window"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "window-cheese",
+   "text": "Heel of the bread and the end of the cheese. Supper of champions.",
+   "places": [
+    "window"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "window-smallpoem",
+   "text": "Small poem. It knows it.",
+   "places": [
+    "window"
+   ],
+   "weight": 3,
+   "moment": "write"
+  },
+  {
+   "id": "window-churches",
+   "text": "Two church clocks across the water, a minute apart. They'll never agree.",
+   "places": [
+    "window"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "window-harbourword",
+   "text": "\"Harbour\" again. I'm not allowed harbour twice in one week.",
+   "places": [
+    "window"
+   ],
+   "weight": 3,
+   "moment": "write"
+  },
+  {
+   "id": "window-drying",
+   "text": "Slates drying in patches. The moon gets the dry ones first.",
+   "places": [
+    "window"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "window-paper",
+   "text": "So quiet I can hear the paper take the pencil.",
+   "places": [
+    "window"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "window-halves",
+   "text": "Tired from the shoulders down. Awake from the eyebrows up.",
+   "places": [
+    "window"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "window-weather",
+   "text": "Every poem is a small lie about the weather.",
+   "places": [
+    "window"
+   ],
+   "weight": 3,
+   "moment": "write"
+  },
+  {
+   "id": "window-boats",
+   "text": "The boats all facing one way. The tide told them.",
+   "places": [
+    "window"
+   ],
+   "weight": 3,
+   "moment": "glance"
+  },
+  {
+   "id": "window-across",
+   "text": "Window across the street just went dark. That's them away to bed.",
+   "places": [
+    "window"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "window-hate",
+   "text": "I'll read it in the morning and hate it. That's how I'll know it's mine.",
+   "places": [
+    "window"
+   ],
+   "weight": 3,
+   "moment": "write"
+  },
+  {
+   "id": "window-egg-embarrassed",
+   "text": "One night I'll write the moon a proper poem and it'll set out of embarrassment.",
+   "places": [
+    "window"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "window-egg-wave",
+   "text": "I waved at the moon once, when I was nine. It never waved back. I've been working on it since.",
+   "places": [
+    "window"
+   ],
+   "weight": 1,
+   "moment": "glance",
+   "rare": true
+  },
+  {
+   "id": "window-egg-gull",
+   "text": "A gull once took a whole sonnet off this sill. It was a better sonnet in the gull.",
+   "places": [
+    "window"
+   ],
+   "weight": 1,
+   "moment": "write",
+   "rare": true
+  },
+  {
+   "id": "window-egg-listening",
+   "text": "If anyone's listening: this is the good part. Nothing happens and I get to watch it.",
+   "places": [
+    "window"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "window-egg-windows",
+   "text": "Somewhere in this town every lit window is a poet at this hour. Mine's the one with the cold tea.",
+   "places": [
+    "window"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "window-egg-lastword",
+   "text": "Some nights the last word comes first and sits there waiting for the rest of us.",
+   "places": [
+    "window"
+   ],
+   "weight": 1,
+   "moment": "write",
+   "rare": true
+  }
+ ]
+}

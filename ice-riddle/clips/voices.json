@@ -1,0 +1,54 @@
+{
+ "bounce": {
+  "dir": "clips/",
+  "made": "babel3 'bounce' voice: DeepInfra chatterbox-turbo cloned from bounce-avatar voice.wav (sha256 d18844d0...), Babel3 alignment, via realtimevoice.dev/bounce/speak"
+ },
+ "botanist": {
+  "dir": "clips/botanist/",
+  "made": "babel3 'botanist' voice: DeepInfra chatterbox-turbo cloned from its Babel3 avatar sample (release 168, bounce-avatar server/voices.json), Babel3 alignment, via realtimevoice.dev/bounce/speak"
+ },
+ "comedian": {
+  "dir": "clips/comedian/",
+  "made": "babel3 'comedian' voice: DeepInfra chatterbox-turbo cloned from its Babel3 avatar sample (release 168, bounce-avatar server/voices.json), Babel3 alignment, via realtimevoice.dev/bounce/speak"
+ },
+ "editor": {
+  "dir": "clips/editor/",
+  "made": "babel3 'editor' voice: DeepInfra chatterbox-turbo cloned from its Babel3 avatar sample (release 168, bounce-avatar server/voices.json), Babel3 alignment, via realtimevoice.dev/bounce/speak"
+ },
+ "firefighter": {
+  "dir": "clips/firefighter/",
+  "made": "babel3 'firefighter' voice: DeepInfra chatterbox-turbo cloned from its Babel3 avatar sample (release 168, bounce-avatar server/voices.json), Babel3 alignment, via realtimevoice.dev/bounce/speak"
+ },
+ "gamedev": {
+  "dir": "clips/gamedev/",
+  "made": "babel3 'gamedev' voice: DeepInfra chatterbox-turbo cloned from its Babel3 avatar sample (release 168, bounce-avatar server/voices.json), Babel3 alignment, via realtimevoice.dev/bounce/speak"
+ },
+ "listener": {
+  "dir": "clips/listener/",
+  "made": "babel3 'listener' voice: DeepInfra chatterbox-turbo cloned from its Babel3 avatar sample (release 168, bounce-avatar server/voices.json), Babel3 alignment, via realtimevoice.dev/bounce/speak"
+ },
+ "mathematician": {
+  "dir": "clips/mathematician/",
+  "made": "babel3 'mathematician' voice: DeepInfra chatterbox-turbo cloned from its Babel3 avatar sample (release 168, bounce-avatar server/voices.json), Babel3 alignment, via realtimevoice.dev/bounce/speak"
+ },
+ "philosopher": {
+  "dir": "clips/philosopher/",
+  "made": "babel3 'philosopher' voice: DeepInfra chatterbox-turbo cloned from its Babel3 avatar sample (release 168, bounce-avatar server/voices.json), Babel3 alignment, via realtimevoice.dev/bounce/speak"
+ },
+ "poet": {
+  "dir": "clips/poet/",
+  "made": "babel3 'poet' voice: DeepInfra chatterbox-turbo cloned from its Babel3 avatar sample (release 168, bounce-avatar server/voices.json), Babel3 alignment, via realtimevoice.dev/bounce/speak"
+ },
+ "professor": {
+  "dir": "clips/professor/",
+  "made": "babel3 'professor' voice: DeepInfra chatterbox-turbo cloned from its Babel3 avatar sample (release 168, bounce-avatar server/voices.json), Babel3 alignment, via realtimevoice.dev/bounce/speak"
+ },
+ "singer": {
+  "dir": "clips/singer/",
+  "made": "babel3 'singer' voice: DeepInfra chatterbox-turbo cloned from its Babel3 avatar sample (release 168, bounce-avatar server/voices.json), Babel3 alignment, via realtimevoice.dev/bounce/speak"
+ },
+ "violinist": {
+  "dir": "clips/violinist/",
+  "made": "babel3 'violinist' voice: DeepInfra chatterbox-turbo cloned from its Babel3 avatar sample (release 168, bounce-avatar server/voices.json), Babel3 alignment, via realtimevoice.dev/bounce/speak"
+ }
+}

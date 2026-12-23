@@ -1,0 +1,826 @@
+{
+ "kind": "thoughts",
+ "place": "kitchen",
+ "label": "Written in her voice by the face's maker. Text only: the page shows it, or reads it in an inner voice made by a speech model.",
+ "thoughts": [
+  {
+   "id": "kitchen-twocups",
+   "text": "Two cups again. My hands have not been told.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-polite",
+   "text": "The second cup is not sad. It is only polite.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-clock",
+   "text": "The clock says it again. It does not want an answer.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-leanback",
+   "text": "All day I lean in. Here I lean back.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-door",
+   "text": "The door can close now. Nobody is holding it.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-oilcloth",
+   "text": "The sun lies on the oilcloth like a cat.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-again",
+   "text": "Again, says the clock. Again. I know.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-stove",
+   "text": "The stove is still talking after the fire went out. People do that.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-tap",
+   "text": "The tap stopped dripping in the spring. I still listen for it.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-nobody",
+   "text": "Nobody is coming. That is the whole point.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-heard",
+   "text": "I heard it. I always hear it.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-shake",
+   "text": "The pendulum shakes its head. It has heard this one.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-quiet",
+   "text": "This silence asks nothing of me. I could get used to it.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-hands",
+   "text": "My hands in my lap, for once with nothing to hold.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-light",
+   "text": "The light has moved a hand's width. That is how I know.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-second",
+   "text": "One more second. The clock is sure of it.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-breath",
+   "text": "In, and out. Nobody is waiting for the next word.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-plates",
+   "text": "The plates on the shelf have heard everything. Not one has told.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-hour",
+   "text": "This hour belongs to me. I do not lend it out.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-underneath",
+   "text": "Under what people say, there is what they mean. Not today.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-chair",
+   "text": "The chair creaks when I lean back. It approves.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-repeat",
+   "text": "The clock repeats itself. It is not wrong to.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-work",
+   "text": "Listening is work. This is the hour off.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-forty",
+   "text": "Forty years of the other chair. It is empty, and that is fine.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-slow",
+   "text": "Slower. Nothing in this room is in a hurry.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-stone",
+   "text": "The stone keeps the cold. The sun keeps trying.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-answer",
+   "text": "Nobody asked me anything. I have no answer ready.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-tick",
+   "text": "Tick. Then nothing. Then tick. A good rhythm for thinking.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-face",
+   "text": "My face can rest. Nobody is reading it.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-enough",
+   "text": "Enough said, today. By everyone.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-spoon",
+   "text": "The spoon chimed once. I let it.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-knot",
+   "text": "My hair is pulled back. The day is not.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-look",
+   "text": "I do not have to look at anyone. I look at the table.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-turn",
+   "text": "I turn the cup a little. No reason. A good reason.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-evening",
+   "text": "The evening is coming in sideways, like the sun.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 6,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-mother",
+   "text": "My mother poured two, as well. For my father, who was there.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-lastpart",
+   "text": "The last part is always the true part. They say it on the way out.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-kind",
+   "text": "You can be kind and still say it. That took me years.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-pause",
+   "text": "The pause before someone answers. I know every length of it.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-nod",
+   "text": "I nod at the clock. It does not need me to.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-thursday",
+   "text": "The woman who came every week never touched her cup. I miss that.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-hear",
+   "text": "Not for me. For them. I heard it the first time.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-lean",
+   "text": "My shoulders still lean forward a little. They forget it is evening.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-room",
+   "text": "A room is mostly what nobody says in it.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-warm",
+   "text": "The cup is still warm under my fingers. A small company.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-sit",
+   "text": "Sit. That is half of it. The other half is staying.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-teacher",
+   "text": "My teacher said: listen with your back as well. I do.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-crack",
+   "text": "There is a crack in the second cup. I turn it away from me.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-story",
+   "text": "The pendulum has heard this story before. So have I. I still listen.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-nothing",
+   "text": "Nothing happens here. I have looked forward to it all week.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-silence",
+   "text": "They always fill the silence. I leave it on the table.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-sun",
+   "text": "The sun reaches the second cup. Someone should drink it.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-patient",
+   "text": "Patient is not the same as slow. The clock knows.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-heavy",
+   "text": "My eyes are heavy. Let them be.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-shelf",
+   "text": "The blue plate, second from the left. It has been there longer than me.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-twice",
+   "text": "People say a thing twice before they hear it. Once for me.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-tired",
+   "text": "My voice is resting. It did its share today.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-wall",
+   "text": "The whitewash on the wall is older than my listening.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-winter",
+   "text": "Winter light is honest. It shows the dust.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-lid",
+   "text": "A blink, a long one. Nobody minded.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-unsaid",
+   "text": "Some things are better left on the table, under the saucer.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-kettle",
+   "text": "The kettle is resting too. It earned it.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-knees",
+   "text": "My knees remind me how long I have been sitting with people.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-stop",
+   "text": "A good listener knows when to stop. So does the light.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-shadow",
+   "text": "The shadow of the window crosses the floor. It takes its time.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-man",
+   "text": "The man who never sat down. I wonder if he sits now.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-close",
+   "text": "I listen closely all day. Here I listen far.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-clockface",
+   "text": "The clock has no numbers. It does not need them. Neither do I.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-deserve",
+   "text": "Everyone deserves to be heard once, properly. Including the clock.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-fingers",
+   "text": "My fingers find the handle by themselves. Old habit.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-true",
+   "text": "What is true usually comes out quietly. I keep my ears low.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-warmth",
+   "text": "The iron cools in small clicks, like a clock with no hands.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-sideways",
+   "text": "The best things are said sideways. So is this light.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-old",
+   "text": "Sixty-two. The chair and I have agreed on it.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-cups",
+   "text": "Two cups is a habit. One cup would be a decision.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-calm",
+   "text": "Calm is a door you hold open from the inside.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-unhurried",
+   "text": "Unhurried. I like the word. It takes its time too.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-window",
+   "text": "The window is cold to the touch and warm to the eye.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-wait",
+   "text": "I am not waiting for anyone. It feels different from waiting.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-swing",
+   "text": "Left, and right. The clock has made up its mind and unmade it.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-tap2",
+   "text": "Every tap in the house is quiet. I checked them all, years ago.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 3,
+   "moment": "any"
+  },
+  {
+   "id": "kitchen-drink",
+   "text": "At six I drink the second cup. That ends the day's listening.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "kitchen-replied",
+   "text": "Once the clock stopped. I said: go on. It did.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "kitchen-whose",
+   "text": "I never asked whose cup it is. That is how I know it is mine.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "kitchen-myself",
+   "text": "Say that last part again. Not for them. For me.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "kitchen-forgot",
+   "text": "I forgot to listen to myself for forty years. I am starting.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "kitchen-everyone",
+   "text": "Everyone I ever listened to is a little bit in this kitchen.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "kitchen-ears",
+   "text": "My ears are off duty. They are listening anyway.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "kitchen-nobodysaid",
+   "text": "Nobody said anything for an hour. It was the best thing I heard today.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  },
+  {
+   "id": "kitchen-clocktold",
+   "text": "The clock told me something. I will not repeat it.",
+   "places": [
+    "kitchen"
+   ],
+   "weight": 1,
+   "moment": "any",
+   "rare": true
+  }
+ ]
+}

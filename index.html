@@ -1,0 +1,62 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Book Mascot Avatars — live demo</title>
+<style>
+body{font:16px/1.45 system-ui,sans-serif;margin:0 auto;padding:16px;max-width:560px;color:#222;background:#fffaf0}
+h1{font-size:1.4em;margin:.2em 0}iframe{width:100%;aspect-ratio:1.4;border:0;display:block;background:#fff;border-radius:12px}
+.row{display:flex;gap:8px;margin:10px 0}input{flex:1;font:inherit;padding:8px;border:1px solid #ccc;border-radius:8px}
+button{font:inherit;padding:8px 14px;border:0;border-radius:8px;background:#e8452c;color:#fff}small,#log{color:#666}
+textarea{width:100%;box-sizing:border-box;font:13px/1.4 ui-monospace,monospace;padding:8px;border:1px solid #ccc;border-radius:8px}code{background:#f1ece2;padding:0 3px}summary{cursor:pointer;margin:8px 0}
+</style></head><body>
+<h1>Book Mascot Avatars</h1>
+<p>Pick a mascot, type a line, and press <b>Speak</b>. To change which words cue a gesture, edit the JSON below and press <b>Apply</b> before speaking.</p>
+<p><label for="mascot">Mascot</label> <select id="mascot"><option value="bounce">Bounce</option><option value="bailey">Bailey the Beaver</option></select>
+ · <a href="https://github.com/yaniv256/book-mascot-avatars">GitHub</a>
+ · <a href="https://github.com/yaniv256/book-mascot-avatars/blob/main/INSTRUCTIONS.md">Illustrated gesture guide</a></p>
+<iframe id="b" sandbox="allow-scripts" title="Mascot"></iframe>
+<label for="t">What should the mascot say?</label>
+<div class="row"><input id="t" maxlength="400"><button id="go">Speak</button> <button id="download-clip" type="button" disabled>Download playable HTML</button></div>
+<fieldset id="via" style="border:1px solid #ddd;border-radius:8px;margin:10px 0"><legend><b>Voice source</b></legend>
+<label id="local-source" hidden><input type="radio" name="via" value="local" disabled> <b>Local models</b>: speech and lip sync run on this computer. The first generation loads or downloads model weights.</label>
+<label><input type="radio" name="via" value="api" checked> <b>API</b>: speech from DeepInfra, lip-sync times from Babel3's API, through the hosted service.</label><br>
+<label data-bounce-only><input type="radio" name="via" value="device"> <b>This device</b>: everything runs in your browser, nothing leaves it. Downloads about 500 MB once; needs Chrome or Edge with WebGPU. Slow the first time.</label><br>
+<label data-bounce-only><input type="radio" name="via" value="host" disabled> <b>Our host</b>: speech and lip sync on our own GPU server, no outside services.<span class="soon"> <i>Turned off on this site by its host.</i></span></label><br>
+<label><input type="radio" name="via" value="none"> <b>No voice</b>: made-up times, silent.</label>
+</fieldset>
+<p id="log" role="status"></p>
+<details><summary>Play a recorded example (no speech service)</summary><div id="sample" class="bounce-player"></div></details>
+<details id="rules" open><summary><b>Edit the gesture map</b></summary>
+<p>Edit the JSON and press Apply before speaking. Each rule links <code>words</code> (lowercase words separated by <code>|</code>) to an existing pose <code>name</code>. Available poses: <span id="poses">think, delight, thumbsup, point, up, side, left, push, dribble, smile, hop, look</span>. This replaces the entire cue list. Use [] to keep only automatic motion.</p>
+<textarea id="lib" spellcheck="false" rows="14" aria-label="Rule file"></textarea>
+<div class="row"><button id="apply">Apply</button><button id="reset" style="background:#777">Reset</button><button id="share" style="background:#555">Copy link</button></div>
+<p id="libmsg"><small></small></p></details>
+
+<p><small>Character and drawing: <b>Dan McCreary</b> (<a href="https://github.com/dmccreary/book-mascots">book mascots</a>),
+CC BY-NC-SA 4.0. This avatar's artwork is a derivative under the same licence (<a href="LICENSE-ART">LICENSE-ART</a>);
+its code is Apache-2.0 (<a href="LICENSE-CODE">LICENSE-CODE</a>). Source: <a href="https://github.com/yaniv256/book-mascot-avatars">github.com/yaniv256/book-mascot-avatars</a>.
+Made with <a href="https://oncejs.org/">Once.js</a>. Voice: Chatterbox Turbo (Resemble AI). Lip-sync times: Babel3 (API), or Babel3's open-source browser engines on your device (Apache-2.0).</small></p>
+<script>
+(() => {
+  const url = new URL(location.href), id = url.searchParams.get('avatar') === 'bailey' ? 'bailey' : 'bounce';
+  const picker = document.getElementById('mascot'), frame = document.getElementById('b');
+  document.body.dataset.voice = picker.value = id;
+  frame.title = id === 'bailey' ? 'Bailey the Beaver' : 'Bounce';
+  frame.src = id + '/frame.html';
+  const sample = document.getElementById('sample');
+  sample.dataset.clip = (id === 'bailey' ? 'bailey' : 'demo') + '/clips/hello.json';
+  sample.dataset.frame = frame.src; sample.dataset.title = frame.title;
+  if (id === 'bailey') {
+    frame.style.aspectRatio = '1';
+    for (const option of document.querySelectorAll('[data-bounce-only]')) { option.hidden = true; option.firstElementChild.disabled = true; }
+  }
+  document.getElementById('t').value = id === 'bailey' ? 'Hello, builders. One dam can make a wetland.' : "Hmm, let me think. Whoa, that's great!";
+  picker.addEventListener('change', () => {
+    url.searchParams.set('avatar', picker.value); url.hash = ''; location.assign(url);
+  });
+})();
+</script>
+<script src="player.js" defer></script>
+<script src="device.js"></script>
+<script src="host.js"></script>
+<script src="gesture-runtime.js"></script>
+<script src="rules.js"></script>
+</body></html>

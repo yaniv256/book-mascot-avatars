@@ -1,0 +1,756 @@
+{
+ "format": "bounce-clip/1",
+ "text": "Hint two. Picture a crowded dance floor. When the music is wild, everyone bumps around and squeezes close. Slide the temperature down and watch what the dancers do.",
+ "audio": "h2-dance.mp3",
+ "durationMs": 11850,
+ "voice": "babel3/singer (DeepInfra chatterbox-turbo, realtimevoice.dev/bounce/speak)",
+ "segments": [
+  {
+   "text": "Hint two. Picture a crowded dance floor. When the music is wild, everyone bumps around and squeezes close. Slide the temperature down and watch what the dancers do.",
+   "startMs": 0,
+   "pieces": [
+    {
+     "text": "Hint",
+     "startMs": 0,
+     "endMs": 650,
+     "phonemes": [
+      {
+       "p": "HH",
+       "startMs": 0,
+       "endMs": 120
+      },
+      {
+       "p": "IH1",
+       "startMs": 120,
+       "endMs": 260
+      },
+      {
+       "p": "N",
+       "startMs": 260,
+       "endMs": 380
+      },
+      {
+       "p": "T",
+       "startMs": 380,
+       "endMs": 510
+      }
+     ]
+    },
+    {
+     "text": "two.",
+     "startMs": 650,
+     "endMs": 1120,
+     "phonemes": [
+      {
+       "p": "T",
+       "startMs": 650,
+       "endMs": 780
+      },
+      {
+       "p": "UW1",
+       "startMs": 780,
+       "endMs": 1000
+      }
+     ]
+    },
+    {
+     "text": "Picture",
+     "startMs": 1650,
+     "endMs": 2010,
+     "phonemes": [
+      {
+       "p": "P",
+       "startMs": 1650,
+       "endMs": 1718
+      },
+      {
+       "p": "IH1",
+       "startMs": 1718,
+       "endMs": 1781
+      },
+      {
+       "p": "K",
+       "startMs": 1781,
+       "endMs": 1845
+      },
+      {
+       "p": "CH",
+       "startMs": 1845,
+       "endMs": 1935
+      },
+      {
+       "p": "ER0",
+       "startMs": 1935,
+       "endMs": 2010
+      }
+     ]
+    },
+    {
+     "text": "a",
+     "startMs": 2010,
+     "endMs": 2050,
+     "phonemes": [
+      {
+       "p": "AH0",
+       "startMs": 2010,
+       "endMs": 2050
+      }
+     ]
+    },
+    {
+     "text": "crowded",
+     "startMs": 2050,
+     "endMs": 2450,
+     "phonemes": [
+      {
+       "p": "K",
+       "startMs": 2050,
+       "endMs": 2111
+      },
+      {
+       "p": "R",
+       "startMs": 2111,
+       "endMs": 2164
+      },
+      {
+       "p": "AW1",
+       "startMs": 2164,
+       "endMs": 2304
+      },
+      {
+       "p": "D",
+       "startMs": 2304,
+       "endMs": 2352
+      },
+      {
+       "p": "AH0",
+       "startMs": 2352,
+       "endMs": 2402
+      },
+      {
+       "p": "D",
+       "startMs": 2402,
+       "endMs": 2450
+      }
+     ]
+    },
+    {
+     "text": "dance",
+     "startMs": 2450,
+     "endMs": 2770,
+     "phonemes": [
+      {
+       "p": "D",
+       "startMs": 2450,
+       "endMs": 2501
+      },
+      {
+       "p": "AE1",
+       "startMs": 2501,
+       "endMs": 2617
+      },
+      {
+       "p": "N",
+       "startMs": 2617,
+       "endMs": 2673
+      },
+      {
+       "p": "S",
+       "startMs": 2673,
+       "endMs": 2770
+      }
+     ]
+    },
+    {
+     "text": "floor.",
+     "startMs": 2770,
+     "endMs": 3190,
+     "phonemes": [
+      {
+       "p": "F",
+       "startMs": 2770,
+       "endMs": 2885
+      },
+      {
+       "p": "L",
+       "startMs": 2885,
+       "endMs": 2961
+      },
+      {
+       "p": "AO1",
+       "startMs": 2961,
+       "endMs": 3114
+      },
+      {
+       "p": "R",
+       "startMs": 3114,
+       "endMs": 3190
+      }
+     ]
+    },
+    {
+     "text": "When",
+     "startMs": 3690,
+     "endMs": 3860,
+     "phonemes": [
+      {
+       "p": "W",
+       "startMs": 3690,
+       "endMs": 3739
+      },
+      {
+       "p": "EH1",
+       "startMs": 3739,
+       "endMs": 3811
+      },
+      {
+       "p": "N",
+       "startMs": 3811,
+       "endMs": 3860
+      }
+     ]
+    },
+    {
+     "text": "the",
+     "startMs": 3860,
+     "endMs": 3930,
+     "phonemes": [
+      {
+       "p": "DH",
+       "startMs": 3860,
+       "endMs": 3889
+      },
+      {
+       "p": "AH0",
+       "startMs": 3889,
+       "endMs": 3930
+      }
+     ]
+    },
+    {
+     "text": "music",
+     "startMs": 3930,
+     "endMs": 4330,
+     "phonemes": [
+      {
+       "p": "M",
+       "startMs": 3930,
+       "endMs": 3990
+      },
+      {
+       "p": "Y",
+       "startMs": 3990,
+       "endMs": 4041
+      },
+      {
+       "p": "UW1",
+       "startMs": 4041,
+       "endMs": 4143
+      },
+      {
+       "p": "Z",
+       "startMs": 4143,
+       "endMs": 4217
+      },
+      {
+       "p": "IH0",
+       "startMs": 4217,
+       "endMs": 4265
+      },
+      {
+       "p": "K",
+       "startMs": 4265,
+       "endMs": 4330
+      }
+     ]
+    },
+    {
+     "text": "is",
+     "startMs": 4330,
+     "endMs": 4480,
+     "phonemes": [
+      {
+       "p": "IH1",
+       "startMs": 4330,
+       "endMs": 4400
+      },
+      {
+       "p": "Z",
+       "startMs": 4400,
+       "endMs": 4480
+      }
+     ]
+    },
+    {
+     "text": "wild,",
+     "startMs": 4480,
+     "endMs": 4990,
+     "phonemes": [
+      {
+       "p": "W",
+       "startMs": 4480,
+       "endMs": 4574
+      },
+      {
+       "p": "AY1",
+       "startMs": 4574,
+       "endMs": 4810
+      },
+      {
+       "p": "L",
+       "startMs": 4810,
+       "endMs": 4904
+      },
+      {
+       "p": "D",
+       "startMs": 4904,
+       "endMs": 4990
+      }
+     ]
+    },
+    {
+     "text": "everyone",
+     "startMs": 5110,
+     "endMs": 5590,
+     "phonemes": [
+      {
+       "p": "EH1",
+       "startMs": 5110,
+       "endMs": 5201
+      },
+      {
+       "p": "V",
+       "startMs": 5201,
+       "endMs": 5257
+      },
+      {
+       "p": "R",
+       "startMs": 5257,
+       "endMs": 5317
+      },
+      {
+       "p": "IY0",
+       "startMs": 5317,
+       "endMs": 5393
+      },
+      {
+       "p": "W",
+       "startMs": 5393,
+       "endMs": 5454
+      },
+      {
+       "p": "AH2",
+       "startMs": 5454,
+       "endMs": 5529
+      },
+      {
+       "p": "N",
+       "startMs": 5529,
+       "endMs": 5590
+      }
+     ]
+    },
+    {
+     "text": "bumps",
+     "startMs": 5590,
+     "endMs": 5950,
+     "phonemes": [
+      {
+       "p": "B",
+       "startMs": 5590,
+       "endMs": 5647
+      },
+      {
+       "p": "AH1",
+       "startMs": 5647,
+       "endMs": 5718
+      },
+      {
+       "p": "M",
+       "startMs": 5718,
+       "endMs": 5779
+      },
+      {
+       "p": "P",
+       "startMs": 5779,
+       "endMs": 5851
+      },
+      {
+       "p": "S",
+       "startMs": 5851,
+       "endMs": 5950
+      }
+     ]
+    },
+    {
+     "text": "around",
+     "startMs": 5950,
+     "endMs": 6420,
+     "phonemes": [
+      {
+       "p": "ER0",
+       "startMs": 5950,
+       "endMs": 6058
+      },
+      {
+       "p": "AW1",
+       "startMs": 6058,
+       "endMs": 6269
+      },
+      {
+       "p": "N",
+       "startMs": 6269,
+       "endMs": 6348
+      },
+      {
+       "p": "D",
+       "startMs": 6348,
+       "endMs": 6420
+      }
+     ]
+    },
+    {
+     "text": "and",
+     "startMs": 6420,
+     "endMs": 6610,
+     "phonemes": [
+      {
+       "p": "AH0",
+       "startMs": 6420,
+       "endMs": 6482
+      },
+      {
+       "p": "N",
+       "startMs": 6482,
+       "endMs": 6549
+      },
+      {
+       "p": "D",
+       "startMs": 6549,
+       "endMs": 6610
+      }
+     ]
+    },
+    {
+     "text": "squeezes",
+     "startMs": 6610,
+     "endMs": 7140,
+     "phonemes": [
+      {
+       "p": "S",
+       "startMs": 6610,
+       "endMs": 6712
+      },
+      {
+       "p": "K",
+       "startMs": 6712,
+       "endMs": 6779
+      },
+      {
+       "p": "W",
+       "startMs": 6779,
+       "endMs": 6837
+      },
+      {
+       "p": "IY1",
+       "startMs": 6837,
+       "endMs": 6934
+      },
+      {
+       "p": "Z",
+       "startMs": 6934,
+       "endMs": 7012
+      },
+      {
+       "p": "IH0",
+       "startMs": 7012,
+       "endMs": 7063
+      },
+      {
+       "p": "Z",
+       "startMs": 7063,
+       "endMs": 7140
+      }
+     ]
+    },
+    {
+     "text": "close.",
+     "startMs": 7140,
+     "endMs": 7740,
+     "phonemes": [
+      {
+       "p": "K",
+       "startMs": 7140,
+       "endMs": 7252
+      },
+      {
+       "p": "L",
+       "startMs": 7252,
+       "endMs": 7348
+      },
+      {
+       "p": "OW1",
+       "startMs": 7348,
+       "endMs": 7572
+      },
+      {
+       "p": "S",
+       "startMs": 7572,
+       "endMs": 7740
+      }
+     ]
+    },
+    {
+     "text": "Slide",
+     "startMs": 8270,
+     "endMs": 8680,
+     "phonemes": [
+      {
+       "p": "S",
+       "startMs": 8270,
+       "endMs": 8386
+      },
+      {
+       "p": "L",
+       "startMs": 8386,
+       "endMs": 8453
+      },
+      {
+       "p": "AY1",
+       "startMs": 8453,
+       "endMs": 8619
+      },
+      {
+       "p": "D",
+       "startMs": 8619,
+       "endMs": 8680
+      }
+     ]
+    },
+    {
+     "text": "the",
+     "startMs": 8680,
+     "endMs": 8760,
+     "phonemes": [
+      {
+       "p": "DH",
+       "startMs": 8680,
+       "endMs": 8713
+      },
+      {
+       "p": "AH0",
+       "startMs": 8713,
+       "endMs": 8760
+      }
+     ]
+    },
+    {
+     "text": "temperature",
+     "startMs": 8760,
+     "endMs": 9310,
+     "phonemes": [
+      {
+       "p": "T",
+       "startMs": 8760,
+       "endMs": 8820
+      },
+      {
+       "p": "EH1",
+       "startMs": 8820,
+       "endMs": 8904
+      },
+      {
+       "p": "M",
+       "startMs": 8904,
+       "endMs": 8964
+      },
+      {
+       "p": "P",
+       "startMs": 8964,
+       "endMs": 9033
+      },
+      {
+       "p": "R",
+       "startMs": 9033,
+       "endMs": 9089
+      },
+      {
+       "p": "AH0",
+       "startMs": 9089,
+       "endMs": 9141
+      },
+      {
+       "p": "CH",
+       "startMs": 9141,
+       "endMs": 9234
+      },
+      {
+       "p": "ER0",
+       "startMs": 9234,
+       "endMs": 9310
+      }
+     ]
+    },
+    {
+     "text": "down",
+     "startMs": 9310,
+     "endMs": 9800,
+     "phonemes": [
+      {
+       "p": "D",
+       "startMs": 9310,
+       "endMs": 9408
+      },
+      {
+       "p": "AW1",
+       "startMs": 9408,
+       "endMs": 9693
+      },
+      {
+       "p": "N",
+       "startMs": 9693,
+       "endMs": 9800
+      }
+     ]
+    },
+    {
+     "text": "and",
+     "startMs": 9800,
+     "endMs": 9970,
+     "phonemes": [
+      {
+       "p": "AH0",
+       "startMs": 9800,
+       "endMs": 9856
+      },
+      {
+       "p": "N",
+       "startMs": 9856,
+       "endMs": 9915
+      },
+      {
+       "p": "D",
+       "startMs": 9915,
+       "endMs": 9970
+      }
+     ]
+    },
+    {
+     "text": "watch",
+     "startMs": 9970,
+     "endMs": 10350,
+     "phonemes": [
+      {
+       "p": "W",
+       "startMs": 9970,
+       "endMs": 10051
+      },
+      {
+       "p": "AA1",
+       "startMs": 10051,
+       "endMs": 10214
+      },
+      {
+       "p": "CH",
+       "startMs": 10214,
+       "endMs": 10350
+      }
+     ]
+    },
+    {
+     "text": "what",
+     "startMs": 10350,
+     "endMs": 10490,
+     "phonemes": [
+      {
+       "p": "W",
+       "startMs": 10350,
+       "endMs": 10392
+      },
+      {
+       "p": "AH1",
+       "startMs": 10392,
+       "endMs": 10444
+      },
+      {
+       "p": "T",
+       "startMs": 10444,
+       "endMs": 10490
+      }
+     ]
+    },
+    {
+     "text": "the",
+     "startMs": 10490,
+     "endMs": 10580,
+     "phonemes": [
+      {
+       "p": "DH",
+       "startMs": 10490,
+       "endMs": 10527
+      },
+      {
+       "p": "AH0",
+       "startMs": 10527,
+       "endMs": 10580
+      }
+     ]
+    },
+    {
+     "text": "dancers",
+     "startMs": 10580,
+     "endMs": 11180,
+     "phonemes": [
+      {
+       "p": "D",
+       "startMs": 10580,
+       "endMs": 10645
+      },
+      {
+       "p": "AE1",
+       "startMs": 10645,
+       "endMs": 10793
+      },
+      {
+       "p": "N",
+       "startMs": 10793,
+       "endMs": 10864
+      },
+      {
+       "p": "S",
+       "startMs": 10864,
+       "endMs": 10988
+      },
+      {
+       "p": "ER0",
+       "startMs": 10988,
+       "endMs": 11085
+      },
+      {
+       "p": "Z",
+       "startMs": 11085,
+       "endMs": 11180
+      }
+     ]
+    },
+    {
+     "text": "do.",
+     "startMs": 11180,
+     "endMs": 11540,
+     "phonemes": [
+      {
+       "p": "D",
+       "startMs": 11180,
+       "endMs": 11290
+      },
+      {
+       "p": "UW1",
+       "startMs": 11290,
+       "endMs": 11510
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
