@@ -83,7 +83,11 @@ async function playWithTimes(text, wavBuf, words) {
 }
 // enable the sources this server offers
 // the server says which sources it offers, and why any is off (its config: BOUNCE_SOURCES, BOUNCE_OFF_<SOURCE>)
-fetch(speechBase + 'health').then((r) => r.json()).then((h) => {
+const voiceSourceReady = fetch(speechBase + 'health').then((r) => r.json()).then((h) => {
+  if (h.sources?.includes('local')) {
+    for (const el of document.querySelectorAll('#via input')) { el.disabled = el.value !== 'local'; el.checked = el.value === 'local'; if(el.value !== 'local') { el.parentElement.hidden = true; if(el.parentElement.nextElementSibling?.tagName === 'BR') el.parentElement.nextElementSibling.hidden = true; } }
+    document.getElementById('local-source').hidden = false;
+  }
   for (const s of h.sources || []) { const el = document.querySelector('input[name=via][value=' + s + ']'); if (el && !el.parentElement.hidden) { el.disabled = false; const n = el.parentElement.querySelector('.soon'); if (n) n.remove(); } }
   for (const [s, why] of Object.entries(h.off || {})) { const el = document.querySelector('input[name=via][value=' + s + ']'), n = el && el.parentElement.querySelector('.soon i'); if (n) n.textContent = 'Turned off on this site by its host: ' + why + '.'; }
 }).catch(() => {});
@@ -96,7 +100,9 @@ async function deviceReady() {
   device = true;
 }
 document.getElementById('go').onclick = async () => {
+  await voiceSourceReady;
   const text = document.getElementById('t').value, v = via();
+  if (v === 'local') { try { log('Generating on this computer…'); await speakReal(text, v); } catch (e) { log('Local speech unavailable: ' + e.message); } return; }
   if (v === 'device') { try { await deviceReady(); log('speaking on this device...'); const t = performance.now(); const r = await BounceDevice.speak(text); await playWithTimes(text, r.wav, r.words);
       log('spoken on this device in ' + ((performance.now() - t) / 1000).toFixed(1) + ' s (' + r.words.length + ' words aligned)'); return; } catch (e) { log('on-device voice failed: ' + e.message); return; } }
   if (v === 'api' || v === 'host') { try { log(v === 'api' ? 'asking the API...' : 'asking our host...'); await speakReal(text, v); return; } catch (e) { if (voice !== 'bounce') { log('Speech unavailable: ' + e.message); return; } log((v === 'api' ? 'API' : 'Host') + ' voice failed (' + e.message + '): made-up times, no sound'); } }

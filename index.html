@@ -16,6 +16,7 @@ textarea{width:100%;box-sizing:border-box;font:13px/1.4 ui-monospace,monospace;p
 <label for="t">What should the mascot say?</label>
 <div class="row"><input id="t" maxlength="400"><button id="go">Speak</button> <button id="download-clip" type="button" disabled>Download playable HTML</button></div>
 <fieldset id="via" style="border:1px solid #ddd;border-radius:8px;margin:10px 0"><legend><b>Voice source</b></legend>
+<label id="local-source" hidden><input type="radio" name="via" value="local" disabled> <b>Local models</b>: speech and lip sync run on this computer. The first generation loads or downloads model weights.</label>
 <label><input type="radio" name="via" value="api" checked> <b>API</b>: speech from DeepInfra, lip-sync times from Babel3's API, through the hosted service.</label><br>
 <label data-bounce-only><input type="radio" name="via" value="device"> <b>This device</b>: everything runs in your browser, nothing leaves it. Downloads about 500 MB once; needs Chrome or Edge with WebGPU. Slow the first time.</label><br>
 <label data-bounce-only><input type="radio" name="via" value="host" disabled> <b>Our host</b>: speech and lip sync on our own GPU server, no outside services.<span class="soon"> <i>Turned off on this site by its host.</i></span></label><br>
