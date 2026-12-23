@@ -38,4 +38,6 @@ The batch tool uses the same local models as the local demo and writes one playa
 
 Character art by Dan McCreary, from [book-mascots](https://github.com/dmccreary/book-mascots). The mascot artwork is [CC BY-NC-SA 4.0](LICENSE-ART); the code is [Apache-2.0](LICENSE-CODE). [How they were made](docs/HOW-THEY-WERE-MADE.md) shows each mascot's reference clip, generated with Seedance 2.5 by ByteDance, and how the voice and drawings came from it. See [The Ice Riddle](https://realtimevoice.dev/bounce/ice-riddle/) for a lesson using narrated clips.
 
+See the [additional permission for Dan McCreary](GRANT-dmccreary.md).
+
 If you want to modify the avatars, see [build and integration notes](DEVELOPING.md). You don't need them to use the demos or the batch tool.
