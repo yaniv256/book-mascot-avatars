@@ -40,6 +40,8 @@ jobs:
         run: node tests/align-unavailable.mjs
       - name: per-avatar voices (pinned table, register once, unknown 400, bad sample 503)
         run: node tests/voices.mjs
+      - name: the voice-id caches go to the state directory (read-only code under systemd), server/ only for local dev
+        run: node tests/state-dir.mjs
   deploy:
     needs: check
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
